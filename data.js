@@ -111,7 +111,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/adisuja/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/adi.jpg?v=20261130175029"
+   "avatar": "media/avatars/adi.jpg?v=20261130180228"
   },
   {
    "id": "tantra",
@@ -123,7 +123,7 @@ window.STUDIO = {
    "tz_label": "ET",
    "time": "10:30",
    "avatar_ok": true,
-   "avatar": "media/avatars/tantra.jpg?v=20261130175029"
+   "avatar": "media/avatars/tantra.jpg?v=20261130180228"
   },
   {
    "id": "nelbin",
@@ -138,7 +138,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "NJ",
    "avatar_ok": true,
-   "avatar": "media/avatars/nelbin.jpg?v=20261130175029"
+   "avatar": "media/avatars/nelbin.jpg?v=20261130180228"
   },
   {
    "id": "bharath",
@@ -153,7 +153,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "BK",
    "avatar_ok": true,
-   "avatar": "media/avatars/bharath.jpg?v=20261130175029"
+   "avatar": "media/avatars/bharath.jpg?v=20261130180228"
   },
   {
    "id": "bhaskar",
@@ -168,7 +168,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "BD",
    "avatar_ok": true,
-   "avatar": "media/avatars/bhaskar.jpg?v=20261130175029"
+   "avatar": "media/avatars/bhaskar.jpg?v=20261130180228"
   },
   {
    "id": "aquila",
@@ -182,7 +182,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/aquilaeldho/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/aquila.jpg?v=20261130175029"
+   "avatar": "media/avatars/aquila.jpg?v=20261130180228"
   },
   {
    "id": "ben",
@@ -196,7 +196,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/ben-basil-tomy-5533b9218/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/ben.jpg?v=20261130175029"
+   "avatar": "media/avatars/ben.jpg?v=20261130180228"
   }
  ],
  "posts": [
@@ -226,10 +226,10 @@ window.STUDIO = {
     "title": "Adithya Murali walking alone down an empty street, black and white",
     "tall": false,
     "files": [
-     "media/batch-1/A1/image.jpg?v=20261130175029"
+     "media/batch-1/A1/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-1/A1/tantra-b1-A1-2026-10-26-adi.png?v=20261130175029",
+     "href": "media/batch-1/A1/tantra-b1-A1-2026-10-26-adi.png?v=20261130180228",
      "name": "tantra-b1-A1-2026-10-26-adi.png",
      "ext": "png",
      "bytes": 934557,
@@ -338,19 +338,19 @@ window.STUDIO = {
     "src": "batch-1/A2",
     "title": "The 8 decisions every page, email and invite depends on",
     "files": [
-     "media/batch-1/A2/p01.jpg?v=20261130175029",
-     "media/batch-1/A2/p02.jpg?v=20261130175029",
-     "media/batch-1/A2/p03.jpg?v=20261130175029",
-     "media/batch-1/A2/p04.jpg?v=20261130175029",
-     "media/batch-1/A2/p05.jpg?v=20261130175029",
-     "media/batch-1/A2/p06.jpg?v=20261130175029",
-     "media/batch-1/A2/p07.jpg?v=20261130175029",
-     "media/batch-1/A2/p08.jpg?v=20261130175029",
-     "media/batch-1/A2/p09.jpg?v=20261130175029",
-     "media/batch-1/A2/p10.jpg?v=20261130175029"
+     "media/batch-1/A2/p01.jpg?v=20261130180228",
+     "media/batch-1/A2/p02.jpg?v=20261130180228",
+     "media/batch-1/A2/p03.jpg?v=20261130180228",
+     "media/batch-1/A2/p04.jpg?v=20261130180228",
+     "media/batch-1/A2/p05.jpg?v=20261130180228",
+     "media/batch-1/A2/p06.jpg?v=20261130180228",
+     "media/batch-1/A2/p07.jpg?v=20261130180228",
+     "media/batch-1/A2/p08.jpg?v=20261130180228",
+     "media/batch-1/A2/p09.jpg?v=20261130180228",
+     "media/batch-1/A2/p10.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-1/A2/tantra-b1-A2-2026-10-27-adi.pdf?v=20261130175029",
+     "href": "media/batch-1/A2/tantra-b1-A2-2026-10-27-adi.pdf?v=20261130180228",
      "name": "tantra-b1-A2-2026-10-27-adi.pdf",
      "ext": "pdf",
      "bytes": 1839450,
@@ -458,19 +458,19 @@ window.STUDIO = {
     "src": "batch-1/A3",
     "title": "LinkedIn capped us at 100 invites a week",
     "files": [
-     "media/batch-1/A3/p01.jpg?v=20261130175029",
-     "media/batch-1/A3/p02.jpg?v=20261130175029",
-     "media/batch-1/A3/p03.jpg?v=20261130175029",
-     "media/batch-1/A3/p04.jpg?v=20261130175029",
-     "media/batch-1/A3/p05.jpg?v=20261130175029",
-     "media/batch-1/A3/p06.jpg?v=20261130175029",
-     "media/batch-1/A3/p07.jpg?v=20261130175029",
-     "media/batch-1/A3/p08.jpg?v=20261130175029",
-     "media/batch-1/A3/p09.jpg?v=20261130175029",
-     "media/batch-1/A3/p10.jpg?v=20261130175029"
+     "media/batch-1/A3/p01.jpg?v=20261130180228",
+     "media/batch-1/A3/p02.jpg?v=20261130180228",
+     "media/batch-1/A3/p03.jpg?v=20261130180228",
+     "media/batch-1/A3/p04.jpg?v=20261130180228",
+     "media/batch-1/A3/p05.jpg?v=20261130180228",
+     "media/batch-1/A3/p06.jpg?v=20261130180228",
+     "media/batch-1/A3/p07.jpg?v=20261130180228",
+     "media/batch-1/A3/p08.jpg?v=20261130180228",
+     "media/batch-1/A3/p09.jpg?v=20261130180228",
+     "media/batch-1/A3/p10.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-1/A3/tantra-b1-A3-2026-10-28-adi.pdf?v=20261130175029",
+     "href": "media/batch-1/A3/tantra-b1-A3-2026-10-28-adi.pdf?v=20261130180228",
      "name": "tantra-b1-A3-2026-10-28-adi.pdf",
      "ext": "pdf",
      "bytes": 10241254,
@@ -581,17 +581,17 @@ window.STUDIO = {
     "src": "batch-1/A4",
     "title": "One live session, 98,000 calendar invites",
     "files": [
-     "media/batch-1/A4/p01.jpg?v=20261130175029",
-     "media/batch-1/A4/p02.jpg?v=20261130175029",
-     "media/batch-1/A4/p03.jpg?v=20261130175029",
-     "media/batch-1/A4/p04.jpg?v=20261130175029",
-     "media/batch-1/A4/p05.jpg?v=20261130175029",
-     "media/batch-1/A4/p06.jpg?v=20261130175029",
-     "media/batch-1/A4/p07.jpg?v=20261130175029",
-     "media/batch-1/A4/p08.jpg?v=20261130175029"
+     "media/batch-1/A4/p01.jpg?v=20261130180228",
+     "media/batch-1/A4/p02.jpg?v=20261130180228",
+     "media/batch-1/A4/p03.jpg?v=20261130180228",
+     "media/batch-1/A4/p04.jpg?v=20261130180228",
+     "media/batch-1/A4/p05.jpg?v=20261130180228",
+     "media/batch-1/A4/p06.jpg?v=20261130180228",
+     "media/batch-1/A4/p07.jpg?v=20261130180228",
+     "media/batch-1/A4/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-1/A4/tantra-b1-A4-2026-10-29-adi.pdf?v=20261130175029",
+     "href": "media/batch-1/A4/tantra-b1-A4-2026-10-29-adi.pdf?v=20261130180228",
      "name": "tantra-b1-A4-2026-10-29-adi.pdf",
      "ext": "pdf",
      "bytes": 4774619,
@@ -706,10 +706,10 @@ window.STUDIO = {
     "title": "Quote: 'Wow, I wouldn't have written them myself.'",
     "tall": false,
     "files": [
-     "media/batch-1/A5/image.jpg?v=20261130175029"
+     "media/batch-1/A5/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-1/A5/tantra-b1-A5-2026-10-30-adi.png?v=20261130175029",
+     "href": "media/batch-1/A5/tantra-b1-A5-2026-10-30-adi.png?v=20261130180228",
      "name": "tantra-b1-A5-2026-10-30-adi.png",
      "ext": "png",
      "bytes": 411865,
@@ -820,19 +820,19 @@ window.STUDIO = {
     "src": "batch-2/T1",
     "title": "Old way vs new way: the leak between marketing and sales",
     "files": [
-     "media/batch-2/T1/p01.jpg?v=20261130175029",
-     "media/batch-2/T1/p02.jpg?v=20261130175029",
-     "media/batch-2/T1/p03.jpg?v=20261130175029",
-     "media/batch-2/T1/p04.jpg?v=20261130175029",
-     "media/batch-2/T1/p05.jpg?v=20261130175029",
-     "media/batch-2/T1/p06.jpg?v=20261130175029",
-     "media/batch-2/T1/p07.jpg?v=20261130175029",
-     "media/batch-2/T1/p08.jpg?v=20261130175029",
-     "media/batch-2/T1/p09.jpg?v=20261130175029",
-     "media/batch-2/T1/p10.jpg?v=20261130175029"
+     "media/batch-2/T1/p01.jpg?v=20261130180228",
+     "media/batch-2/T1/p02.jpg?v=20261130180228",
+     "media/batch-2/T1/p03.jpg?v=20261130180228",
+     "media/batch-2/T1/p04.jpg?v=20261130180228",
+     "media/batch-2/T1/p05.jpg?v=20261130180228",
+     "media/batch-2/T1/p06.jpg?v=20261130180228",
+     "media/batch-2/T1/p07.jpg?v=20261130180228",
+     "media/batch-2/T1/p08.jpg?v=20261130180228",
+     "media/batch-2/T1/p09.jpg?v=20261130180228",
+     "media/batch-2/T1/p10.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T1/tantra-b2-T1-2026-10-27-tantra.pdf?v=20261130175029",
+     "href": "media/batch-2/T1/tantra-b2-T1-2026-10-27-tantra.pdf?v=20261130180228",
      "name": "tantra-b2-T1-2026-10-27-tantra.pdf",
      "ext": "pdf",
      "bytes": 4429940,
@@ -957,10 +957,10 @@ window.STUDIO = {
     "title": "Six stages, four layers: the map of a revenue engine",
     "tall": false,
     "files": [
-     "media/batch-2/T10/image.jpg?v=20261130175029"
+     "media/batch-2/T10/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T10/tantra-b2-T10-2026-10-26-tantra.png?v=20261130175029",
+     "href": "media/batch-2/T10/tantra-b2-T10-2026-10-26-tantra.png?v=20261130180228",
      "name": "tantra-b2-T10-2026-10-26-tantra.png",
      "ext": "png",
      "bytes": 384713,
@@ -1083,17 +1083,17 @@ window.STUDIO = {
     "src": "batch-2/T2",
     "title": "Webinar, challenge or reverse squeeze: pick by belief",
     "files": [
-     "media/batch-2/T2/p01.jpg?v=20261130175029",
-     "media/batch-2/T2/p02.jpg?v=20261130175029",
-     "media/batch-2/T2/p03.jpg?v=20261130175029",
-     "media/batch-2/T2/p04.jpg?v=20261130175029",
-     "media/batch-2/T2/p05.jpg?v=20261130175029",
-     "media/batch-2/T2/p06.jpg?v=20261130175029",
-     "media/batch-2/T2/p07.jpg?v=20261130175029",
-     "media/batch-2/T2/p08.jpg?v=20261130175029"
+     "media/batch-2/T2/p01.jpg?v=20261130180228",
+     "media/batch-2/T2/p02.jpg?v=20261130180228",
+     "media/batch-2/T2/p03.jpg?v=20261130180228",
+     "media/batch-2/T2/p04.jpg?v=20261130180228",
+     "media/batch-2/T2/p05.jpg?v=20261130180228",
+     "media/batch-2/T2/p06.jpg?v=20261130180228",
+     "media/batch-2/T2/p07.jpg?v=20261130180228",
+     "media/batch-2/T2/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T2/tantra-b2-T2-2026-10-29-tantra.pdf?v=20261130175029",
+     "href": "media/batch-2/T2/tantra-b2-T2-2026-10-29-tantra.pdf?v=20261130180228",
      "name": "tantra-b2-T2-2026-10-29-tantra.pdf",
      "ext": "pdf",
      "bytes": 6189087,
@@ -1217,18 +1217,18 @@ window.STUDIO = {
     "src": "batch-2/T3",
     "title": "13 messages: 6 get them in the room, 7 follow up",
     "files": [
-     "media/batch-2/T3/p01.jpg?v=20261130175029",
-     "media/batch-2/T3/p02.jpg?v=20261130175029",
-     "media/batch-2/T3/p03.jpg?v=20261130175029",
-     "media/batch-2/T3/p04.jpg?v=20261130175029",
-     "media/batch-2/T3/p05.jpg?v=20261130175029",
-     "media/batch-2/T3/p06.jpg?v=20261130175029",
-     "media/batch-2/T3/p07.jpg?v=20261130175029",
-     "media/batch-2/T3/p08.jpg?v=20261130175029",
-     "media/batch-2/T3/p09.jpg?v=20261130175029"
+     "media/batch-2/T3/p01.jpg?v=20261130180228",
+     "media/batch-2/T3/p02.jpg?v=20261130180228",
+     "media/batch-2/T3/p03.jpg?v=20261130180228",
+     "media/batch-2/T3/p04.jpg?v=20261130180228",
+     "media/batch-2/T3/p05.jpg?v=20261130180228",
+     "media/batch-2/T3/p06.jpg?v=20261130180228",
+     "media/batch-2/T3/p07.jpg?v=20261130180228",
+     "media/batch-2/T3/p08.jpg?v=20261130180228",
+     "media/batch-2/T3/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T3/tantra-b2-T3-2026-11-02-tantra.pdf?v=20261130175029",
+     "href": "media/batch-2/T3/tantra-b2-T3-2026-11-02-tantra.pdf?v=20261130180228",
      "name": "tantra-b2-T3-2026-11-02-tantra.pdf",
      "ext": "pdf",
      "bytes": 1719797,
@@ -1352,17 +1352,17 @@ window.STUDIO = {
     "src": "batch-2/T4",
     "title": "Stop, fix or scale: the weekly channel check",
     "files": [
-     "media/batch-2/T4/p01.jpg?v=20261130175029",
-     "media/batch-2/T4/p02.jpg?v=20261130175029",
-     "media/batch-2/T4/p03.jpg?v=20261130175029",
-     "media/batch-2/T4/p04.jpg?v=20261130175029",
-     "media/batch-2/T4/p05.jpg?v=20261130175029",
-     "media/batch-2/T4/p06.jpg?v=20261130175029",
-     "media/batch-2/T4/p07.jpg?v=20261130175029",
-     "media/batch-2/T4/p08.jpg?v=20261130175029"
+     "media/batch-2/T4/p01.jpg?v=20261130180228",
+     "media/batch-2/T4/p02.jpg?v=20261130180228",
+     "media/batch-2/T4/p03.jpg?v=20261130180228",
+     "media/batch-2/T4/p04.jpg?v=20261130180228",
+     "media/batch-2/T4/p05.jpg?v=20261130180228",
+     "media/batch-2/T4/p06.jpg?v=20261130180228",
+     "media/batch-2/T4/p07.jpg?v=20261130180228",
+     "media/batch-2/T4/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T4/tantra-b2-T4-2026-11-04-tantra.pdf?v=20261130175029",
+     "href": "media/batch-2/T4/tantra-b2-T4-2026-11-04-tantra.pdf?v=20261130180228",
      "name": "tantra-b2-T4-2026-11-04-tantra.pdf",
      "ext": "pdf",
      "bytes": 1205777,
@@ -1486,17 +1486,17 @@ window.STUDIO = {
     "src": "batch-2/T5",
     "title": "Find the one step that leaks your funnel",
     "files": [
-     "media/batch-2/T5/p01.jpg?v=20261130175029",
-     "media/batch-2/T5/p02.jpg?v=20261130175029",
-     "media/batch-2/T5/p03.jpg?v=20261130175029",
-     "media/batch-2/T5/p04.jpg?v=20261130175029",
-     "media/batch-2/T5/p05.jpg?v=20261130175029",
-     "media/batch-2/T5/p06.jpg?v=20261130175029",
-     "media/batch-2/T5/p07.jpg?v=20261130175029",
-     "media/batch-2/T5/p08.jpg?v=20261130175029"
+     "media/batch-2/T5/p01.jpg?v=20261130180228",
+     "media/batch-2/T5/p02.jpg?v=20261130180228",
+     "media/batch-2/T5/p03.jpg?v=20261130180228",
+     "media/batch-2/T5/p04.jpg?v=20261130180228",
+     "media/batch-2/T5/p05.jpg?v=20261130180228",
+     "media/batch-2/T5/p06.jpg?v=20261130180228",
+     "media/batch-2/T5/p07.jpg?v=20261130180228",
+     "media/batch-2/T5/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T5/tantra-b2-T5-2026-11-05-tantra.pdf?v=20261130175029",
+     "href": "media/batch-2/T5/tantra-b2-T5-2026-11-05-tantra.pdf?v=20261130180228",
      "name": "tantra-b2-T5-2026-11-05-tantra.pdf",
      "ext": "pdf",
      "bytes": 4172544,
@@ -1621,18 +1621,18 @@ window.STUDIO = {
     "src": "batch-2/T6",
     "title": "Six guardrails for an AI agent that runs your funnel",
     "files": [
-     "media/batch-2/T6/p01.jpg?v=20261130175029",
-     "media/batch-2/T6/p02.jpg?v=20261130175029",
-     "media/batch-2/T6/p03.jpg?v=20261130175029",
-     "media/batch-2/T6/p04.jpg?v=20261130175029",
-     "media/batch-2/T6/p05.jpg?v=20261130175029",
-     "media/batch-2/T6/p06.jpg?v=20261130175029",
-     "media/batch-2/T6/p07.jpg?v=20261130175029",
-     "media/batch-2/T6/p08.jpg?v=20261130175029",
-     "media/batch-2/T6/p09.jpg?v=20261130175029"
+     "media/batch-2/T6/p01.jpg?v=20261130180228",
+     "media/batch-2/T6/p02.jpg?v=20261130180228",
+     "media/batch-2/T6/p03.jpg?v=20261130180228",
+     "media/batch-2/T6/p04.jpg?v=20261130180228",
+     "media/batch-2/T6/p05.jpg?v=20261130180228",
+     "media/batch-2/T6/p06.jpg?v=20261130180228",
+     "media/batch-2/T6/p07.jpg?v=20261130180228",
+     "media/batch-2/T6/p08.jpg?v=20261130180228",
+     "media/batch-2/T6/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T6/tantra-b2-T6-2026-11-06-tantra.pdf?v=20261130175029",
+     "href": "media/batch-2/T6/tantra-b2-T6-2026-11-06-tantra.pdf?v=20261130180228",
      "name": "tantra-b2-T6-2026-11-06-tantra.pdf",
      "ext": "pdf",
      "bytes": 2101753,
@@ -1757,10 +1757,10 @@ window.STUDIO = {
     "title": "The offer sentence, slot by slot",
     "tall": false,
     "files": [
-     "media/batch-2/T7/image.jpg?v=20261130175029"
+     "media/batch-2/T7/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T7/tantra-b2-T7-2026-10-28-tantra.png?v=20261130175029",
+     "href": "media/batch-2/T7/tantra-b2-T7-2026-10-28-tantra.png?v=20261130180228",
      "name": "tantra-b2-T7-2026-10-28-tantra.png",
      "ext": "png",
      "bytes": 390264,
@@ -1885,10 +1885,10 @@ window.STUDIO = {
     "title": "Size your list backwards from revenue",
     "tall": false,
     "files": [
-     "media/batch-2/T8/image.jpg?v=20261130175029"
+     "media/batch-2/T8/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T8/tantra-b2-T8-2026-10-30-tantra.png?v=20261130175029",
+     "href": "media/batch-2/T8/tantra-b2-T8-2026-10-30-tantra.png?v=20261130180228",
      "name": "tantra-b2-T8-2026-10-30-tantra.png",
      "ext": "png",
      "bytes": 327529,
@@ -2012,10 +2012,10 @@ window.STUDIO = {
     "title": "Score every application before anyone gets on a call",
     "tall": false,
     "files": [
-     "media/batch-2/T9/image.jpg?v=20261130175029"
+     "media/batch-2/T9/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-2/T9/tantra-b2-T9-2026-11-03-tantra.png?v=20261130175029",
+     "href": "media/batch-2/T9/tantra-b2-T9-2026-11-03-tantra.png?v=20261130180228",
      "name": "tantra-b2-T9-2026-11-03-tantra.png",
      "ext": "png",
      "bytes": 1168748,
@@ -2139,19 +2139,19 @@ window.STUDIO = {
     "src": "batch-3/AC1",
     "title": "11 webinars in 9 slides",
     "files": [
-     "media/batch-3/AC1/p01.jpg?v=20261130175029",
-     "media/batch-3/AC1/p02.jpg?v=20261130175029",
-     "media/batch-3/AC1/p03.jpg?v=20261130175029",
-     "media/batch-3/AC1/p04.jpg?v=20261130175029",
-     "media/batch-3/AC1/p05.jpg?v=20261130175029",
-     "media/batch-3/AC1/p06.jpg?v=20261130175029",
-     "media/batch-3/AC1/p07.jpg?v=20261130175029",
-     "media/batch-3/AC1/p08.jpg?v=20261130175029",
-     "media/batch-3/AC1/p09.jpg?v=20261130175029",
-     "media/batch-3/AC1/p10.jpg?v=20261130175029"
+     "media/batch-3/AC1/p01.jpg?v=20261130180228",
+     "media/batch-3/AC1/p02.jpg?v=20261130180228",
+     "media/batch-3/AC1/p03.jpg?v=20261130180228",
+     "media/batch-3/AC1/p04.jpg?v=20261130180228",
+     "media/batch-3/AC1/p05.jpg?v=20261130180228",
+     "media/batch-3/AC1/p06.jpg?v=20261130180228",
+     "media/batch-3/AC1/p07.jpg?v=20261130180228",
+     "media/batch-3/AC1/p08.jpg?v=20261130180228",
+     "media/batch-3/AC1/p09.jpg?v=20261130180228",
+     "media/batch-3/AC1/p10.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-3/AC1/tantra-b3-AC1-2026-11-17-adi.pdf?v=20261130175029",
+     "href": "media/batch-3/AC1/tantra-b3-AC1-2026-11-17-adi.pdf?v=20261130180228",
      "name": "tantra-b3-AC1-2026-11-17-adi.pdf",
      "ext": "pdf",
      "bytes": 17346136,
@@ -2279,17 +2279,17 @@ window.STUDIO = {
     "src": "batch-3/AC3",
     "title": "The old way vs the new way of filling a pipeline",
     "files": [
-     "media/batch-3/AC3/p01.jpg?v=20261130175029",
-     "media/batch-3/AC3/p02.jpg?v=20261130175029",
-     "media/batch-3/AC3/p03.jpg?v=20261130175029",
-     "media/batch-3/AC3/p04.jpg?v=20261130175029",
-     "media/batch-3/AC3/p05.jpg?v=20261130175029",
-     "media/batch-3/AC3/p06.jpg?v=20261130175029",
-     "media/batch-3/AC3/p07.jpg?v=20261130175029",
-     "media/batch-3/AC3/p08.jpg?v=20261130175029"
+     "media/batch-3/AC3/p01.jpg?v=20261130180228",
+     "media/batch-3/AC3/p02.jpg?v=20261130180228",
+     "media/batch-3/AC3/p03.jpg?v=20261130180228",
+     "media/batch-3/AC3/p04.jpg?v=20261130180228",
+     "media/batch-3/AC3/p05.jpg?v=20261130180228",
+     "media/batch-3/AC3/p06.jpg?v=20261130180228",
+     "media/batch-3/AC3/p07.jpg?v=20261130180228",
+     "media/batch-3/AC3/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-3/AC3/tantra-b3-AC3-2026-11-20-adi.pdf?v=20261130175029",
+     "href": "media/batch-3/AC3/tantra-b3-AC3-2026-11-20-adi.pdf?v=20261130180228",
      "name": "tantra-b3-AC3-2026-11-20-adi.pdf",
      "ext": "pdf",
      "bytes": 3038677,
@@ -2408,17 +2408,17 @@ window.STUDIO = {
     "src": "batch-3/AC4",
     "title": "3 jobs your sales call can't do",
     "files": [
-     "media/batch-3/AC4/p01.jpg?v=20261130175029",
-     "media/batch-3/AC4/p02.jpg?v=20261130175029",
-     "media/batch-3/AC4/p03.jpg?v=20261130175029",
-     "media/batch-3/AC4/p04.jpg?v=20261130175029",
-     "media/batch-3/AC4/p05.jpg?v=20261130175029",
-     "media/batch-3/AC4/p06.jpg?v=20261130175029",
-     "media/batch-3/AC4/p07.jpg?v=20261130175029",
-     "media/batch-3/AC4/p08.jpg?v=20261130175029"
+     "media/batch-3/AC4/p01.jpg?v=20261130180228",
+     "media/batch-3/AC4/p02.jpg?v=20261130180228",
+     "media/batch-3/AC4/p03.jpg?v=20261130180228",
+     "media/batch-3/AC4/p04.jpg?v=20261130180228",
+     "media/batch-3/AC4/p05.jpg?v=20261130180228",
+     "media/batch-3/AC4/p06.jpg?v=20261130180228",
+     "media/batch-3/AC4/p07.jpg?v=20261130180228",
+     "media/batch-3/AC4/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-3/AC4/tantra-b3-AC4-2026-11-24-adi.pdf?v=20261130175029",
+     "href": "media/batch-3/AC4/tantra-b3-AC4-2026-11-24-adi.pdf?v=20261130180228",
      "name": "tantra-b3-AC4-2026-11-24-adi.pdf",
      "ext": "pdf",
      "bytes": 5091456,
@@ -2541,20 +2541,20 @@ window.STUDIO = {
     "src": "batch-3/AG1",
     "title": "The calendar invite blueprint",
     "files": [
-     "media/batch-3/AG1/poster.jpg?v=20261130175029"
+     "media/batch-3/AG1/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261130175029",
+    "video": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261130175029",
+      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261130180228",
       "name": "tantra-b3-AG1-2026-11-19-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 678022
      },
      {
-      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261130175029",
+      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261130180228",
       "name": "tantra-b3-AG1-2026-11-19-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -2693,20 +2693,20 @@ window.STUDIO = {
     "src": "batch-3/AG2",
     "title": "Your funnel is one line of maths",
     "files": [
-     "media/batch-3/AG2/poster.jpg?v=20261130175029"
+     "media/batch-3/AG2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261130175029",
+    "video": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261130175029",
+      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261130180228",
       "name": "tantra-b3-AG2-2026-11-16-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 412017
      },
      {
-      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261130175029",
+      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261130180228",
       "name": "tantra-b3-AG2-2026-11-16-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -2844,20 +2844,20 @@ window.STUDIO = {
     "src": "batch-3/AG3",
     "title": "250+ real funnel elements, 7 prompts",
     "files": [
-     "media/batch-3/AG3/poster.jpg?v=20261130175029"
+     "media/batch-3/AG3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261130175029",
+    "video": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261130175029",
+      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261130180228",
       "name": "tantra-b3-AG3-2026-11-18-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 634601
      },
      {
-      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261130175029",
+      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261130180228",
       "name": "tantra-b3-AG3-2026-11-18-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3000,20 +3000,20 @@ window.STUDIO = {
     "src": "batch-3/AG5",
     "title": "5 emails, 13 days, 1 subject line",
     "files": [
-     "media/batch-3/AG5/poster.jpg?v=20261130175029"
+     "media/batch-3/AG5/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261130175029",
+    "video": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261130175029",
+      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261130180228",
       "name": "tantra-b3-AG5-2026-11-23-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 821707
      },
      {
-      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261130175029",
+      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261130180228",
       "name": "tantra-b3-AG5-2026-11-23-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3151,20 +3151,20 @@ window.STUDIO = {
     "src": "batch-3/AG6",
     "title": "Your persona from 20 customers",
     "files": [
-     "media/batch-3/AG6/poster.jpg?v=20261130175029"
+     "media/batch-3/AG6/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261130175029",
+    "video": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261130175029",
+      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261130180228",
       "name": "tantra-b3-AG6-2026-11-25-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 864397
      },
      {
-      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261130175029",
+      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261130180228",
       "name": "tantra-b3-AG6-2026-11-25-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3300,17 +3300,17 @@ window.STUDIO = {
     "src": "batch-3/TC3",
     "title": "Your funnel before AI and after AI",
     "files": [
-     "media/batch-3/TC3/p01.jpg?v=20261130175029",
-     "media/batch-3/TC3/p02.jpg?v=20261130175029",
-     "media/batch-3/TC3/p03.jpg?v=20261130175029",
-     "media/batch-3/TC3/p04.jpg?v=20261130175029",
-     "media/batch-3/TC3/p05.jpg?v=20261130175029",
-     "media/batch-3/TC3/p06.jpg?v=20261130175029",
-     "media/batch-3/TC3/p07.jpg?v=20261130175029",
-     "media/batch-3/TC3/p08.jpg?v=20261130175029"
+     "media/batch-3/TC3/p01.jpg?v=20261130180228",
+     "media/batch-3/TC3/p02.jpg?v=20261130180228",
+     "media/batch-3/TC3/p03.jpg?v=20261130180228",
+     "media/batch-3/TC3/p04.jpg?v=20261130180228",
+     "media/batch-3/TC3/p05.jpg?v=20261130180228",
+     "media/batch-3/TC3/p06.jpg?v=20261130180228",
+     "media/batch-3/TC3/p07.jpg?v=20261130180228",
+     "media/batch-3/TC3/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-3/TC3/tantra-b3-TC3-2026-11-18-tantra.pdf?v=20261130175029",
+     "href": "media/batch-3/TC3/tantra-b3-TC3-2026-11-18-tantra.pdf?v=20261130180228",
      "name": "tantra-b3-TC3-2026-11-18-tantra.pdf",
      "ext": "pdf",
      "bytes": 1062991,
@@ -3452,10 +3452,10 @@ window.STUDIO = {
     "title": "The 8-part prompt skeleton",
     "tall": false,
     "files": [
-     "media/batch-3/TG1/image.jpg?v=20261130175029"
+     "media/batch-3/TG1/image.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-3/TG1/tantra-b3-TG1-2026-11-16-tantra.png?v=20261130175029",
+     "href": "media/batch-3/TG1/tantra-b3-TG1-2026-11-16-tantra.png?v=20261130180228",
      "name": "tantra-b3-TG1-2026-11-16-tantra.png",
      "ext": "png",
      "bytes": 343366,
@@ -3605,20 +3605,20 @@ window.STUDIO = {
     "src": "batch-3/TG2",
     "title": "The registration page in 9 blocks",
     "files": [
-     "media/batch-3/TG2/poster.jpg?v=20261130175029"
+     "media/batch-3/TG2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261130175029",
+    "video": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261130175029",
+      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261130180228",
       "name": "tantra-b3-TG2-2026-11-17-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 747908
      },
      {
-      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261130175029",
+      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261130180228",
       "name": "tantra-b3-TG2-2026-11-17-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3768,20 +3768,20 @@ window.STUDIO = {
     "src": "batch-3/TG3",
     "title": "Every outreach limit on one card",
     "files": [
-     "media/batch-3/TG3/poster.jpg?v=20261130175029"
+     "media/batch-3/TG3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261130175029",
+    "video": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261130175029",
+      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261130180228",
       "name": "tantra-b3-TG3-2026-11-19-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 585593
      },
      {
-      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261130175029",
+      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261130180228",
       "name": "tantra-b3-TG3-2026-11-19-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3930,20 +3930,20 @@ window.STUDIO = {
     "src": "batch-3/TG4",
     "title": "A clock on every pipeline stage",
     "files": [
-     "media/batch-3/TG4/poster.jpg?v=20261130175029"
+     "media/batch-3/TG4/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261130175029",
+    "video": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261130175029",
+      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261130180228",
       "name": "tantra-b3-TG4-2026-11-20-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 1009604
      },
      {
-      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.gif?v=20261130175029",
+      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.gif?v=20261130180228",
       "name": "tantra-b3-TG4-2026-11-20-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4100,20 +4100,20 @@ window.STUDIO = {
     "src": "batch-3/TG6",
     "title": "Keep outreach off your main domain",
     "files": [
-     "media/batch-3/TG6/poster.jpg?v=20261130175029"
+     "media/batch-3/TG6/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261130175029",
+    "video": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261130175029",
+      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261130180228",
       "name": "tantra-b3-TG6-2026-11-23-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 261330
      },
      {
-      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261130175029",
+      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261130180228",
       "name": "tantra-b3-TG6-2026-11-23-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4262,20 +4262,20 @@ window.STUDIO = {
     "src": "batch-4/EA1",
     "title": "The 4-Number Revenue Equation Sheet",
     "files": [
-     "media/batch-4/EA1/poster.jpg?v=20261130175029"
+     "media/batch-4/EA1/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261130175029",
+    "video": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261130175029",
+      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261130180228",
       "name": "tantra-b4-EA1-2026-11-26-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 350924
      },
      {
-      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.gif?v=20261130175029",
+      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.gif?v=20261130180228",
       "name": "tantra-b4-EA1-2026-11-26-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4414,20 +4414,20 @@ window.STUDIO = {
     "src": "batch-4/EA2",
     "title": "The 8-Part Prompt Skeleton",
     "files": [
-     "media/batch-4/EA2/poster.jpg?v=20261130175029"
+     "media/batch-4/EA2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261130175029",
+    "video": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261130175029",
+      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261130180228",
       "name": "tantra-b4-EA2-2026-12-01-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 250027
      },
      {
-      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.gif?v=20261130175029",
+      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.gif?v=20261130180228",
       "name": "tantra-b4-EA2-2026-12-01-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4564,20 +4564,20 @@ window.STUDIO = {
     "src": "batch-4/EA3",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/EA3/poster.jpg?v=20261130175029"
+     "media/batch-4/EA3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261130175029",
+    "video": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261130175029",
+      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261130180228",
       "name": "tantra-b4-EA3-2026-12-03-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 381457
      },
      {
-      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.gif?v=20261130175029",
+      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.gif?v=20261130180228",
       "name": "tantra-b4-EA3-2026-12-03-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4717,20 +4717,20 @@ window.STUDIO = {
     "src": "batch-4/EA4",
     "title": "The Calendar Invite Blueprint",
     "files": [
-     "media/batch-4/EA4/poster.jpg?v=20261130175029"
+     "media/batch-4/EA4/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261130175029",
+    "video": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261130175029",
+      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261130180228",
       "name": "tantra-b4-EA4-2026-12-08-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 401590
      },
      {
-      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.gif?v=20261130175029",
+      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.gif?v=20261130180228",
       "name": "tantra-b4-EA4-2026-12-08-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4869,18 +4869,18 @@ window.STUDIO = {
     "src": "batch-4/EC1",
     "title": "Draft a Whole Funnel From One Brief",
     "files": [
-     "media/batch-4/EC1/p01.jpg?v=20261130175029",
-     "media/batch-4/EC1/p02.jpg?v=20261130175029",
-     "media/batch-4/EC1/p03.jpg?v=20261130175029",
-     "media/batch-4/EC1/p04.jpg?v=20261130175029",
-     "media/batch-4/EC1/p05.jpg?v=20261130175029",
-     "media/batch-4/EC1/p06.jpg?v=20261130175029",
-     "media/batch-4/EC1/p07.jpg?v=20261130175029",
-     "media/batch-4/EC1/p08.jpg?v=20261130175029",
-     "media/batch-4/EC1/p09.jpg?v=20261130175029"
+     "media/batch-4/EC1/p01.jpg?v=20261130180228",
+     "media/batch-4/EC1/p02.jpg?v=20261130180228",
+     "media/batch-4/EC1/p03.jpg?v=20261130180228",
+     "media/batch-4/EC1/p04.jpg?v=20261130180228",
+     "media/batch-4/EC1/p05.jpg?v=20261130180228",
+     "media/batch-4/EC1/p06.jpg?v=20261130180228",
+     "media/batch-4/EC1/p07.jpg?v=20261130180228",
+     "media/batch-4/EC1/p08.jpg?v=20261130180228",
+     "media/batch-4/EC1/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/EC1/tantra-b4-EC1-2026-11-25-ben.pdf?v=20261130175029",
+     "href": "media/batch-4/EC1/tantra-b4-EC1-2026-11-25-ben.pdf?v=20261130180228",
      "name": "tantra-b4-EC1-2026-11-25-ben.pdf",
      "ext": "pdf",
      "bytes": 5292298,
@@ -5005,17 +5005,17 @@ window.STUDIO = {
     "src": "batch-4/EC2",
     "title": "Count Every Sign-Up Once",
     "files": [
-     "media/batch-4/EC2/p01.jpg?v=20261130175029",
-     "media/batch-4/EC2/p02.jpg?v=20261130175029",
-     "media/batch-4/EC2/p03.jpg?v=20261130175029",
-     "media/batch-4/EC2/p04.jpg?v=20261130175029",
-     "media/batch-4/EC2/p05.jpg?v=20261130175029",
-     "media/batch-4/EC2/p06.jpg?v=20261130175029",
-     "media/batch-4/EC2/p07.jpg?v=20261130175029",
-     "media/batch-4/EC2/p08.jpg?v=20261130175029"
+     "media/batch-4/EC2/p01.jpg?v=20261130180228",
+     "media/batch-4/EC2/p02.jpg?v=20261130180228",
+     "media/batch-4/EC2/p03.jpg?v=20261130180228",
+     "media/batch-4/EC2/p04.jpg?v=20261130180228",
+     "media/batch-4/EC2/p05.jpg?v=20261130180228",
+     "media/batch-4/EC2/p06.jpg?v=20261130180228",
+     "media/batch-4/EC2/p07.jpg?v=20261130180228",
+     "media/batch-4/EC2/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/EC2/tantra-b4-EC2-2026-12-02-ben.pdf?v=20261130175029",
+     "href": "media/batch-4/EC2/tantra-b4-EC2-2026-12-02-ben.pdf?v=20261130180228",
      "name": "tantra-b4-EC2-2026-12-02-ben.pdf",
      "ext": "pdf",
      "bytes": 2411302,
@@ -5141,17 +5141,17 @@ window.STUDIO = {
     "src": "batch-4/EC3",
     "title": "Pro AI Prompts for Funnel Pages",
     "files": [
-     "media/batch-4/EC3/p01.jpg?v=20261130175029",
-     "media/batch-4/EC3/p02.jpg?v=20261130175029",
-     "media/batch-4/EC3/p03.jpg?v=20261130175029",
-     "media/batch-4/EC3/p04.jpg?v=20261130175029",
-     "media/batch-4/EC3/p05.jpg?v=20261130175029",
-     "media/batch-4/EC3/p06.jpg?v=20261130175029",
-     "media/batch-4/EC3/p07.jpg?v=20261130175029",
-     "media/batch-4/EC3/p08.jpg?v=20261130175029"
+     "media/batch-4/EC3/p01.jpg?v=20261130180228",
+     "media/batch-4/EC3/p02.jpg?v=20261130180228",
+     "media/batch-4/EC3/p03.jpg?v=20261130180228",
+     "media/batch-4/EC3/p04.jpg?v=20261130180228",
+     "media/batch-4/EC3/p05.jpg?v=20261130180228",
+     "media/batch-4/EC3/p06.jpg?v=20261130180228",
+     "media/batch-4/EC3/p07.jpg?v=20261130180228",
+     "media/batch-4/EC3/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/EC3/tantra-b4-EC3-2026-12-09-ben.pdf?v=20261130175029",
+     "href": "media/batch-4/EC3/tantra-b4-EC3-2026-12-09-ben.pdf?v=20261130180228",
      "name": "tantra-b4-EC3-2026-12-09-ben.pdf",
      "ext": "pdf",
      "bytes": 3304547,
@@ -5279,17 +5279,17 @@ window.STUDIO = {
     "src": "batch-4/EC4",
     "title": "Four Automations Behind a Flat Sign-up Rate",
     "files": [
-     "media/batch-4/EC4/p01.jpg?v=20261130175029",
-     "media/batch-4/EC4/p02.jpg?v=20261130175029",
-     "media/batch-4/EC4/p03.jpg?v=20261130175029",
-     "media/batch-4/EC4/p04.jpg?v=20261130175029",
-     "media/batch-4/EC4/p05.jpg?v=20261130175029",
-     "media/batch-4/EC4/p06.jpg?v=20261130175029",
-     "media/batch-4/EC4/p07.jpg?v=20261130175029",
-     "media/batch-4/EC4/p08.jpg?v=20261130175029"
+     "media/batch-4/EC4/p01.jpg?v=20261130180228",
+     "media/batch-4/EC4/p02.jpg?v=20261130180228",
+     "media/batch-4/EC4/p03.jpg?v=20261130180228",
+     "media/batch-4/EC4/p04.jpg?v=20261130180228",
+     "media/batch-4/EC4/p05.jpg?v=20261130180228",
+     "media/batch-4/EC4/p06.jpg?v=20261130180228",
+     "media/batch-4/EC4/p07.jpg?v=20261130180228",
+     "media/batch-4/EC4/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/EC4/tantra-b4-EC4-2026-12-10-ben.pdf?v=20261130175029",
+     "href": "media/batch-4/EC4/tantra-b4-EC4-2026-12-10-ben.pdf?v=20261130180228",
      "name": "tantra-b4-EC4-2026-12-10-ben.pdf",
      "ext": "pdf",
      "bytes": 3779382,
@@ -5415,20 +5415,20 @@ window.STUDIO = {
     "src": "batch-4/EG3",
     "title": "The Book-a-Call Page (With Case Studies)",
     "files": [
-     "media/batch-4/EG3/poster.jpg?v=20261130175029"
+     "media/batch-4/EG3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261130175029",
+    "video": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261130175029",
+      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261130180228",
       "name": "tantra-b4-EG3-2026-11-24-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 599423
      },
      {
-      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.gif?v=20261130175029",
+      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.gif?v=20261130180228",
       "name": "tantra-b4-EG3-2026-11-24-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -5568,18 +5568,18 @@ window.STUDIO = {
     "src": "batch-4/HC1",
     "title": "5 Traffic Channels You Can Switch On",
     "files": [
-     "media/batch-4/HC1/p01.jpg?v=20261130175029",
-     "media/batch-4/HC1/p02.jpg?v=20261130175029",
-     "media/batch-4/HC1/p03.jpg?v=20261130175029",
-     "media/batch-4/HC1/p04.jpg?v=20261130175029",
-     "media/batch-4/HC1/p05.jpg?v=20261130175029",
-     "media/batch-4/HC1/p06.jpg?v=20261130175029",
-     "media/batch-4/HC1/p07.jpg?v=20261130175029",
-     "media/batch-4/HC1/p08.jpg?v=20261130175029",
-     "media/batch-4/HC1/p09.jpg?v=20261130175029"
+     "media/batch-4/HC1/p01.jpg?v=20261130180228",
+     "media/batch-4/HC1/p02.jpg?v=20261130180228",
+     "media/batch-4/HC1/p03.jpg?v=20261130180228",
+     "media/batch-4/HC1/p04.jpg?v=20261130180228",
+     "media/batch-4/HC1/p05.jpg?v=20261130180228",
+     "media/batch-4/HC1/p06.jpg?v=20261130180228",
+     "media/batch-4/HC1/p07.jpg?v=20261130180228",
+     "media/batch-4/HC1/p08.jpg?v=20261130180228",
+     "media/batch-4/HC1/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/HC1/tantra-b4-HC1-2026-11-25-bhaskar.pdf?v=20261130175029",
+     "href": "media/batch-4/HC1/tantra-b4-HC1-2026-11-25-bhaskar.pdf?v=20261130180228",
      "name": "tantra-b4-HC1-2026-11-25-bhaskar.pdf",
      "ext": "pdf",
      "bytes": 1788365,
@@ -5707,17 +5707,17 @@ window.STUDIO = {
     "src": "batch-4/HC3",
     "title": "The Old vs the New Way to Fill a Sales Calendar",
     "files": [
-     "media/batch-4/HC3/p01.jpg?v=20261130175029",
-     "media/batch-4/HC3/p02.jpg?v=20261130175029",
-     "media/batch-4/HC3/p03.jpg?v=20261130175029",
-     "media/batch-4/HC3/p04.jpg?v=20261130175029",
-     "media/batch-4/HC3/p05.jpg?v=20261130175029",
-     "media/batch-4/HC3/p06.jpg?v=20261130175029",
-     "media/batch-4/HC3/p07.jpg?v=20261130175029",
-     "media/batch-4/HC3/p08.jpg?v=20261130175029"
+     "media/batch-4/HC3/p01.jpg?v=20261130180228",
+     "media/batch-4/HC3/p02.jpg?v=20261130180228",
+     "media/batch-4/HC3/p03.jpg?v=20261130180228",
+     "media/batch-4/HC3/p04.jpg?v=20261130180228",
+     "media/batch-4/HC3/p05.jpg?v=20261130180228",
+     "media/batch-4/HC3/p06.jpg?v=20261130180228",
+     "media/batch-4/HC3/p07.jpg?v=20261130180228",
+     "media/batch-4/HC3/p08.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/HC3/tantra-b4-HC3-2026-12-02-bhaskar.pdf?v=20261130175029",
+     "href": "media/batch-4/HC3/tantra-b4-HC3-2026-12-02-bhaskar.pdf?v=20261130180228",
      "name": "tantra-b4-HC3-2026-12-02-bhaskar.pdf",
      "ext": "pdf",
      "bytes": 1357408,
@@ -5838,20 +5838,20 @@ window.STUDIO = {
     "src": "batch-4/HG1",
     "title": "The Event Countdown Content Calendar",
     "files": [
-     "media/batch-4/HG1/poster.jpg?v=20261130175029"
+     "media/batch-4/HG1/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261130175029",
+    "video": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261130175029",
+      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261130180228",
       "name": "tantra-b4-HG1-2026-11-24-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 349482
      },
      {
-      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.gif?v=20261130175029",
+      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.gif?v=20261130180228",
       "name": "tantra-b4-HG1-2026-11-24-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -5991,20 +5991,20 @@ window.STUDIO = {
     "src": "batch-4/HG2",
     "title": "The Value Equation Scorecard",
     "files": [
-     "media/batch-4/HG2/poster.jpg?v=20261130175029"
+     "media/batch-4/HG2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261130175029",
+    "video": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261130175029",
+      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261130180228",
       "name": "tantra-b4-HG2-2026-11-26-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 350158
      },
      {
-      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.gif?v=20261130175029",
+      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.gif?v=20261130180228",
       "name": "tantra-b4-HG2-2026-11-26-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6145,20 +6145,20 @@ window.STUDIO = {
     "src": "batch-4/HG3",
     "title": "The Offer Ladder Worksheet",
     "files": [
-     "media/batch-4/HG3/poster.jpg?v=20261130175029"
+     "media/batch-4/HG3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261130175029",
+    "video": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261130175029",
+      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261130180228",
       "name": "tantra-b4-HG3-2026-12-01-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 488400
      },
      {
-      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.gif?v=20261130175029",
+      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.gif?v=20261130180228",
       "name": "tantra-b4-HG3-2026-12-01-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6298,20 +6298,20 @@ window.STUDIO = {
     "src": "batch-4/HG6",
     "title": "The 1-in-5 Post and DM Flow",
     "files": [
-     "media/batch-4/HG6/poster.jpg?v=20261130175029"
+     "media/batch-4/HG6/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261130175029",
+    "video": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261130175029",
+      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261130180228",
       "name": "tantra-b4-HG6-2026-12-03-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 421321
      },
      {
-      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.gif?v=20261130175029",
+      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.gif?v=20261130180228",
       "name": "tantra-b4-HG6-2026-12-03-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6450,20 +6450,20 @@ window.STUDIO = {
     "src": "batch-4/NA1",
     "title": "The Calendar Invite Blueprint",
     "files": [
-     "media/batch-4/NA1/poster.jpg?v=20261130175029"
+     "media/batch-4/NA1/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261130175029",
+    "video": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261130175029",
+      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261130180228",
       "name": "tantra-b4-NA1-2026-11-24-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 426301
      },
      {
-      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.gif?v=20261130175029",
+      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.gif?v=20261130180228",
       "name": "tantra-b4-NA1-2026-11-24-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6603,20 +6603,20 @@ window.STUDIO = {
     "src": "batch-4/NA2",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/NA2/poster.jpg?v=20261130175029"
+     "media/batch-4/NA2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261130175029",
+    "video": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261130175029",
+      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261130180228",
       "name": "tantra-b4-NA2-2026-11-26-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 204207
      },
      {
-      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.gif?v=20261130175029",
+      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.gif?v=20261130180228",
       "name": "tantra-b4-NA2-2026-11-26-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6756,20 +6756,20 @@ window.STUDIO = {
     "src": "batch-4/NA3",
     "title": "The Outreach Limits Cheat Sheet",
     "files": [
-     "media/batch-4/NA3/poster.jpg?v=20261130175029"
+     "media/batch-4/NA3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261130175029",
+    "video": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261130175029",
+      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261130180228",
       "name": "tantra-b4-NA3-2026-12-01-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 330050
      },
      {
-      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.gif?v=20261130175029",
+      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.gif?v=20261130180228",
       "name": "tantra-b4-NA3-2026-12-01-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6908,20 +6908,20 @@ window.STUDIO = {
     "src": "batch-4/NA4",
     "title": "The Omni-Channel Outreach System",
     "files": [
-     "media/batch-4/NA4/poster.jpg?v=20261130175029"
+     "media/batch-4/NA4/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261130175029",
+    "video": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261130175029",
+      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261130180228",
       "name": "tantra-b4-NA4-2026-12-03-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 196316
      },
      {
-      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.gif?v=20261130175029",
+      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.gif?v=20261130180228",
       "name": "tantra-b4-NA4-2026-12-03-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7060,20 +7060,20 @@ window.STUDIO = {
     "src": "batch-4/QA1",
     "title": "The AI Webinar Funnel System",
     "files": [
-     "media/batch-4/QA1/poster.jpg?v=20261130175029"
+     "media/batch-4/QA1/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261130175029",
+    "video": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261130175029",
+      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261130180228",
       "name": "tantra-b4-QA1-2026-11-26-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 394956
      },
      {
-      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.gif?v=20261130175029",
+      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.gif?v=20261130180228",
       "name": "tantra-b4-QA1-2026-11-26-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7213,20 +7213,20 @@ window.STUDIO = {
     "src": "batch-4/QA2",
     "title": "The 13-Day Cold Email Thread",
     "files": [
-     "media/batch-4/QA2/poster.jpg?v=20261130175029"
+     "media/batch-4/QA2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261130175029",
+    "video": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261130175029",
+      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261130180228",
       "name": "tantra-b4-QA2-2026-12-01-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 227655
      },
      {
-      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.gif?v=20261130175029",
+      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.gif?v=20261130180228",
       "name": "tantra-b4-QA2-2026-12-01-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7364,20 +7364,20 @@ window.STUDIO = {
     "src": "batch-4/QA3",
     "title": "The Sales Call System",
     "files": [
-     "media/batch-4/QA3/poster.jpg?v=20261130175029"
+     "media/batch-4/QA3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261130175029",
+    "video": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261130175029",
+      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261130180228",
       "name": "tantra-b4-QA3-2026-12-03-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 403147
      },
      {
-      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.gif?v=20261130175029",
+      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.gif?v=20261130180228",
       "name": "tantra-b4-QA3-2026-12-03-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7517,20 +7517,20 @@ window.STUDIO = {
     "src": "batch-4/QA4",
     "title": "The 20-Customer Persona Scorecard",
     "files": [
-     "media/batch-4/QA4/poster.jpg?v=20261130175029"
+     "media/batch-4/QA4/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261130175029",
+    "video": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261130175029",
+      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261130180228",
       "name": "tantra-b4-QA4-2026-12-08-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 756872
      },
      {
-      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.gif?v=20261130175029",
+      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.gif?v=20261130180228",
       "name": "tantra-b4-QA4-2026-12-08-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7671,18 +7671,18 @@ window.STUDIO = {
     "src": "batch-4/QC1",
     "title": "6 Pipeline Rules To Stop Deals Going Quiet",
     "files": [
-     "media/batch-4/QC1/p01.jpg?v=20261130175029",
-     "media/batch-4/QC1/p02.jpg?v=20261130175029",
-     "media/batch-4/QC1/p03.jpg?v=20261130175029",
-     "media/batch-4/QC1/p04.jpg?v=20261130175029",
-     "media/batch-4/QC1/p05.jpg?v=20261130175029",
-     "media/batch-4/QC1/p06.jpg?v=20261130175029",
-     "media/batch-4/QC1/p07.jpg?v=20261130175029",
-     "media/batch-4/QC1/p08.jpg?v=20261130175029",
-     "media/batch-4/QC1/p09.jpg?v=20261130175029"
+     "media/batch-4/QC1/p01.jpg?v=20261130180228",
+     "media/batch-4/QC1/p02.jpg?v=20261130180228",
+     "media/batch-4/QC1/p03.jpg?v=20261130180228",
+     "media/batch-4/QC1/p04.jpg?v=20261130180228",
+     "media/batch-4/QC1/p05.jpg?v=20261130180228",
+     "media/batch-4/QC1/p06.jpg?v=20261130180228",
+     "media/batch-4/QC1/p07.jpg?v=20261130180228",
+     "media/batch-4/QC1/p08.jpg?v=20261130180228",
+     "media/batch-4/QC1/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/QC1/tantra-b4-QC1-2026-11-25-aquila.pdf?v=20261130175029",
+     "href": "media/batch-4/QC1/tantra-b4-QC1-2026-11-25-aquila.pdf?v=20261130180228",
      "name": "tantra-b4-QC1-2026-11-25-aquila.pdf",
      "ext": "pdf",
      "bytes": 1754700,
@@ -7809,18 +7809,18 @@ window.STUDIO = {
     "src": "batch-4/QC3",
     "title": "7 Things To Do In The First 48 Hours After A Client Pays",
     "files": [
-     "media/batch-4/QC3/p01.jpg?v=20261130175029",
-     "media/batch-4/QC3/p02.jpg?v=20261130175029",
-     "media/batch-4/QC3/p03.jpg?v=20261130175029",
-     "media/batch-4/QC3/p04.jpg?v=20261130175029",
-     "media/batch-4/QC3/p05.jpg?v=20261130175029",
-     "media/batch-4/QC3/p06.jpg?v=20261130175029",
-     "media/batch-4/QC3/p07.jpg?v=20261130175029",
-     "media/batch-4/QC3/p08.jpg?v=20261130175029",
-     "media/batch-4/QC3/p09.jpg?v=20261130175029"
+     "media/batch-4/QC3/p01.jpg?v=20261130180228",
+     "media/batch-4/QC3/p02.jpg?v=20261130180228",
+     "media/batch-4/QC3/p03.jpg?v=20261130180228",
+     "media/batch-4/QC3/p04.jpg?v=20261130180228",
+     "media/batch-4/QC3/p05.jpg?v=20261130180228",
+     "media/batch-4/QC3/p06.jpg?v=20261130180228",
+     "media/batch-4/QC3/p07.jpg?v=20261130180228",
+     "media/batch-4/QC3/p08.jpg?v=20261130180228",
+     "media/batch-4/QC3/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/QC3/tantra-b4-QC3-2026-12-02-aquila.pdf?v=20261130175029",
+     "href": "media/batch-4/QC3/tantra-b4-QC3-2026-12-02-aquila.pdf?v=20261130180228",
      "name": "tantra-b4-QC3-2026-12-02-aquila.pdf",
      "ext": "pdf",
      "bytes": 1825386,
@@ -7944,18 +7944,18 @@ window.STUDIO = {
     "src": "batch-4/QC4",
     "title": "Two Types Of Automated Funnels: Autopilot And Assisted",
     "files": [
-     "media/batch-4/QC4/p01.jpg?v=20261130175029",
-     "media/batch-4/QC4/p02.jpg?v=20261130175029",
-     "media/batch-4/QC4/p03.jpg?v=20261130175029",
-     "media/batch-4/QC4/p04.jpg?v=20261130175029",
-     "media/batch-4/QC4/p05.jpg?v=20261130175029",
-     "media/batch-4/QC4/p06.jpg?v=20261130175029",
-     "media/batch-4/QC4/p07.jpg?v=20261130175029",
-     "media/batch-4/QC4/p08.jpg?v=20261130175029",
-     "media/batch-4/QC4/p09.jpg?v=20261130175029"
+     "media/batch-4/QC4/p01.jpg?v=20261130180228",
+     "media/batch-4/QC4/p02.jpg?v=20261130180228",
+     "media/batch-4/QC4/p03.jpg?v=20261130180228",
+     "media/batch-4/QC4/p04.jpg?v=20261130180228",
+     "media/batch-4/QC4/p05.jpg?v=20261130180228",
+     "media/batch-4/QC4/p06.jpg?v=20261130180228",
+     "media/batch-4/QC4/p07.jpg?v=20261130180228",
+     "media/batch-4/QC4/p08.jpg?v=20261130180228",
+     "media/batch-4/QC4/p09.jpg?v=20261130180228"
     ],
     "download": {
-     "href": "media/batch-4/QC4/tantra-b4-QC4-2026-12-09-aquila.pdf?v=20261130175029",
+     "href": "media/batch-4/QC4/tantra-b4-QC4-2026-12-09-aquila.pdf?v=20261130180228",
      "name": "tantra-b4-QC4-2026-12-09-aquila.pdf",
      "ext": "pdf",
      "bytes": 1949334,
@@ -8079,20 +8079,20 @@ window.STUDIO = {
     "src": "batch-4/QG5",
     "title": "The 7-Day Proposal Follow-Up",
     "files": [
-     "media/batch-4/QG5/poster.jpg?v=20261130175029"
+     "media/batch-4/QG5/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261130175029",
+    "video": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261130175029",
+      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261130180228",
       "name": "tantra-b4-QG5-2026-11-24-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 330702
      },
      {
-      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.gif?v=20261130175029",
+      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.gif?v=20261130180228",
       "name": "tantra-b4-QG5-2026-11-24-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8233,20 +8233,20 @@ window.STUDIO = {
     "src": "batch-4/RA1",
     "title": "The Clean Domain Sending Checklist",
     "files": [
-     "media/batch-4/RA1/poster.jpg?v=20261130175029"
+     "media/batch-4/RA1/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261130175029",
+    "video": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261130175029",
+      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261130180228",
       "name": "tantra-b4-RA1-2026-11-26-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 290264
      },
      {
-      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.gif?v=20261130175029",
+      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.gif?v=20261130180228",
       "name": "tantra-b4-RA1-2026-11-26-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8385,20 +8385,20 @@ window.STUDIO = {
     "src": "batch-4/RA2",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/RA2/poster.jpg?v=20261130175029"
+     "media/batch-4/RA2/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261130175029",
+    "video": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261130175029",
+      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261130180228",
       "name": "tantra-b4-RA2-2026-12-01-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 232347
      },
      {
-      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.gif?v=20261130175029",
+      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.gif?v=20261130180228",
       "name": "tantra-b4-RA2-2026-12-01-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8538,20 +8538,20 @@ window.STUDIO = {
     "src": "batch-4/RA3",
     "title": "The Claude Funnel Prompt Pack",
     "files": [
-     "media/batch-4/RA3/poster.jpg?v=20261130175029"
+     "media/batch-4/RA3/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261130175029",
+    "video": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261130175029",
+      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261130180228",
       "name": "tantra-b4-RA3-2026-12-03-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 262898
      },
      {
-      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.gif?v=20261130175029",
+      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.gif?v=20261130180228",
       "name": "tantra-b4-RA3-2026-12-03-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8688,20 +8688,20 @@ window.STUDIO = {
     "src": "batch-4/RA4",
     "title": "The 9-Block Registration Page Blueprint",
     "files": [
-     "media/batch-4/RA4/poster.jpg?v=20261130175029"
+     "media/batch-4/RA4/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261130175029",
+    "video": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261130175029",
+      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261130180228",
       "name": "tantra-b4-RA4-2026-12-08-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 336335
      },
      {
-      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.gif?v=20261130175029",
+      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.gif?v=20261130180228",
       "name": "tantra-b4-RA4-2026-12-08-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8840,20 +8840,20 @@ window.STUDIO = {
     "src": "batch-4/RG6",
     "title": "The Segment Map",
     "files": [
-     "media/batch-4/RG6/poster.jpg?v=20261130175029"
+     "media/batch-4/RG6/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261130175029",
+    "video": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261130175029",
+      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261130180228",
       "name": "tantra-b4-RG6-2026-11-24-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 639220
      },
      {
-      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.gif?v=20261130175029",
+      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.gif?v=20261130180228",
       "name": "tantra-b4-RG6-2026-11-24-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8993,20 +8993,20 @@ window.STUDIO = {
     "src": "batch-5/AG7",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-5/AG7/poster.jpg?v=20261130175029"
+     "media/batch-5/AG7/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261130175029",
+    "video": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261130175029",
+      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261130180228",
       "name": "tantra-b5-AG7-2026-12-01-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 742058
      },
      {
-      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.gif?v=20261130175029",
+      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.gif?v=20261130180228",
       "name": "tantra-b5-AG7-2026-12-01-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -9157,20 +9157,20 @@ window.STUDIO = {
     "title": "One AI, four channels",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMA/poster.jpg?v=20261130175029"
+     "media/batch-7/CMA/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261130175029",
+    "video": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261130175029",
+      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261130180228",
       "name": "tantra-b7-CMA-2026-11-30-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 4864628
      },
      {
-      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261130175029",
+      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261130180228",
       "name": "tantra-b7-CMA-2026-11-30-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9190,7 +9190,7 @@ window.STUDIO = {
     "50% off Tantra today only: confirm the checkout price and whether it is the first month or longer"
    ],
    "flags": [
-    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the deals page, deals.usetantra.com, where the 50% discount applies (Adi, 30 Nov 2026).",
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page) (Adi, 30 Nov 2026).",
     "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
     "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
     "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
@@ -9208,9 +9208,9 @@ window.STUDIO = {
    "resource": {
     "name": "Tantra at 50% off (Cyber Monday)",
     "keyword": "OMNI",
-    "what": "The Cyber Monday offer link (opens the deals page, deals.usetantra.com, where the 50% discount applies), tracked per post in the CRM",
+    "what": "The Cyber Monday offer link (opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page)), tracked per post in the CRM",
     "url": "https://webinar.sellwithtantra.com/go/cm-omni",
-    "preview": "https://deals.usetantra.com/",
+    "preview": "https://monday.usetantra.com/",
     "noframe": true
    },
    "dm": {
@@ -9311,20 +9311,20 @@ window.STUDIO = {
     "title": "Everything in Tantra, 50% off",
     "gif_first": true,
     "files": [
-     "media/batch-7/CME/poster.jpg?v=20261130175029"
+     "media/batch-7/CME/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261130175029",
+    "video": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261130175029",
+      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261130180228",
       "name": "tantra-b7-CME-2026-11-30-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1133276
      },
      {
-      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261130175029",
+      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261130180228",
       "name": "tantra-b7-CME-2026-11-30-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9343,7 +9343,7 @@ window.STUDIO = {
     "Unlimited mailboxes and contacts on every plan (usetantra.com/pricing)"
    ],
    "flags": [
-    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the deals page, deals.usetantra.com, where the 50% discount applies (Adi, 30 Nov 2026).",
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page) (Adi, 30 Nov 2026).",
     "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
     "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
     "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
@@ -9360,9 +9360,9 @@ window.STUDIO = {
    "resource": {
     "name": "Tantra at 50% off (Cyber Monday)",
     "keyword": "CYBER",
-    "what": "The Cyber Monday offer link (opens the deals page, deals.usetantra.com, where the 50% discount applies), tracked per post in the CRM",
+    "what": "The Cyber Monday offer link (opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page)), tracked per post in the CRM",
     "url": "https://webinar.sellwithtantra.com/go/cm-cyber",
-    "preview": "https://deals.usetantra.com/",
+    "preview": "https://monday.usetantra.com/",
     "noframe": true
    },
    "dm": {
@@ -9463,20 +9463,20 @@ window.STUDIO = {
     "title": "The RevOps Playbook, free today",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMH/poster.jpg?v=20261130175029"
+     "media/batch-7/CMH/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261130175029",
+    "video": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261130175029",
+      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261130180228",
       "name": "tantra-b7-CMH-2026-11-30-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 723686
      },
      {
-      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261130175029",
+      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261130180228",
       "name": "tantra-b7-CMH-2026-11-30-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9496,7 +9496,7 @@ window.STUDIO = {
     "The playbook page is password gated (bonuses.sellwithtantra.com); the same bonus and link as the Enterprise webinar, now behind the tracked link cm-playbook"
    ],
    "flags": [
-    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the deals page, deals.usetantra.com, where the 50% discount applies (Adi, 30 Nov 2026).",
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page) (Adi, 30 Nov 2026).",
     "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
     "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
     "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
@@ -9616,20 +9616,20 @@ window.STUDIO = {
     "title": "99,859 reached for one webinar",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMN/poster.jpg?v=20261130175029"
+     "media/batch-7/CMN/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261130175029",
+    "video": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261130175029",
+      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261130180228",
       "name": "tantra-b7-CMN-2026-11-30-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1270345
      },
      {
-      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261130175029",
+      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261130180228",
       "name": "tantra-b7-CMN-2026-11-30-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9649,7 +9649,7 @@ window.STUDIO = {
     "Growth Idea named once (cleared client, RULES.md 2). The channel tiers are the stack we run now; only the calendar invite count is measured for that webinar."
    ],
    "flags": [
-    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the deals page, deals.usetantra.com, where the 50% discount applies (Adi, 30 Nov 2026).",
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page) (Adi, 30 Nov 2026).",
     "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
     "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
     "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
@@ -9668,9 +9668,9 @@ window.STUDIO = {
    "resource": {
     "name": "Tantra at 50% off (Cyber Monday)",
     "keyword": "WEBINAR",
-    "what": "The Cyber Monday offer link (opens the deals page, deals.usetantra.com, where the 50% discount applies), tracked per post in the CRM",
+    "what": "The Cyber Monday offer link (opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page)), tracked per post in the CRM",
     "url": "https://webinar.sellwithtantra.com/go/cm-webinar",
-    "preview": "https://deals.usetantra.com/",
+    "preview": "https://monday.usetantra.com/",
     "noframe": true
    },
    "dm": {
@@ -9771,20 +9771,20 @@ window.STUDIO = {
     "title": "WhatsApp without the Business API",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMQ/poster.jpg?v=20261130175029"
+     "media/batch-7/CMQ/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261130175029",
+    "video": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261130175029",
+      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261130180228",
       "name": "tantra-b7-CMQ-2026-11-30-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 2003918
      },
      {
-      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261130175029",
+      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261130180228",
       "name": "tantra-b7-CMQ-2026-11-30-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9803,7 +9803,7 @@ window.STUDIO = {
     "EW-44 (our own method): no WhatsApp step on a cold list, WhatsApp only with consent. The post shows WhatsApp after email and LinkedIn contact; confirm you are happy with that framing."
    ],
    "flags": [
-    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the deals page, deals.usetantra.com, where the 50% discount applies (Adi, 30 Nov 2026).",
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page) (Adi, 30 Nov 2026).",
     "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
     "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
     "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
@@ -9822,9 +9822,9 @@ window.STUDIO = {
    "resource": {
     "name": "Tantra at 50% off (Cyber Monday)",
     "keyword": "WHATSAPP",
-    "what": "The Cyber Monday offer link (opens the deals page, deals.usetantra.com, where the 50% discount applies), tracked per post in the CRM",
+    "what": "The Cyber Monday offer link (opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page)), tracked per post in the CRM",
     "url": "https://webinar.sellwithtantra.com/go/cm-whatsapp",
-    "preview": "https://deals.usetantra.com/",
+    "preview": "https://monday.usetantra.com/",
     "noframe": true
    },
    "dm": {
@@ -9925,20 +9925,20 @@ window.STUDIO = {
     "title": "AI calendar invites",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMR/poster.jpg?v=20261130175029"
+     "media/batch-7/CMR/poster.jpg?v=20261130180228"
     ],
-    "video": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261130175029",
+    "video": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261130180228",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261130175029",
+      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261130180228",
       "name": "tantra-b7-CMR-2026-11-30-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1657935
      },
      {
-      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261130175029",
+      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261130180228",
       "name": "tantra-b7-CMR-2026-11-30-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9958,7 +9958,7 @@ window.STUDIO = {
     "12,480 on the asset is an example list size, labelled as example"
    ],
    "flags": [
-    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the deals page, deals.usetantra.com, where the 50% discount applies (Adi, 30 Nov 2026).",
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. Every offer link opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page) (Adi, 30 Nov 2026).",
     "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
     "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
     "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
@@ -9975,9 +9975,9 @@ window.STUDIO = {
    "resource": {
     "name": "Tantra at 50% off (Cyber Monday)",
     "keyword": "INVITE",
-    "what": "The Cyber Monday offer link (opens the deals page, deals.usetantra.com, where the 50% discount applies), tracked per post in the CRM",
+    "what": "The Cyber Monday offer link (opens the Cyber Monday page, monday.usetantra.com (24 hour countdown, same Dodo checkout and TANTRA50 code as the deals page)), tracked per post in the CRM",
     "url": "https://webinar.sellwithtantra.com/go/cm-invite",
-    "preview": "https://deals.usetantra.com/",
+    "preview": "https://monday.usetantra.com/",
     "noframe": true
    },
    "dm": {
