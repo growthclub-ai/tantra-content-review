@@ -203,14 +203,16 @@
     const files = (r.files || []).map((f) => `<a class="btn ghost" href="${esc(f.href)}" target="_blank" rel="noopener">Download ${esc(f.label)}</a>`).join("");
     const box = (k, title, note) => `<div class="msg"><div class="msgh"><b>${title}</b><button class="btn ghost" data-copym="${k}">Copy</button></div><pre data-msg="${k}">${esc(dmText(p, k))}</pre>${note ? `<div class="dlm">${note}</div>` : ""}</div>`;
     return `<section class="dl res"><div class="resh"><b>Resource we send</b><span>${esc(r.name || "")}${r.pages ? ` · ${r.pages} page${r.pages === 1 ? "" : "s"}` : ""}</span></div>
-      <div class="resw"><iframe class="resf" src="${esc(r.preview || r.url)}" title="${esc(r.name || "Resource")}" loading="lazy"></iframe></div>
-      <div class="dlm">Scroll inside the preview. This is the page your commenters open${r.preview ? `, at ${esc(r.url)}` : ""}.</div>
+      ${r.noframe ? `<div class="dlm">${esc(r.what || "")}. Tracked link: ${esc(r.url)}</div>` : `<div class="resw"><iframe class="resf" src="${esc(r.preview || r.url)}" title="${esc(r.name || "Resource")}" loading="lazy"></iframe></div>
+      <div class="dlm">Scroll inside the preview. This is the page your commenters open${r.preview ? `, at ${esc(r.url)}` : ""}.</div>`}
       <div class="dlrow"><a class="btn dlb" href="${esc(r.preview || r.url)}" target="_blank" rel="noopener">Open the resource</a><button class="btn ghost" data-copym="url">Copy link</button>${files}</div></section>
-    ${d ? `<section class="dl res"><div class="resh"><b>Messages that deliver it</b><span>Sent from Adi's profile to everyone who comments ${esc(r.keyword || "")}</span></div>
+    ${d ? `<section class="dl res"><div class="resh"><b>Messages that deliver it</b><span>Sent from ${esc(((prof(p.profile) || {}).name || "Adi").split(" ")[0])}'s profile to everyone who comments ${esc(r.keyword || "")}${d.likers ? ", likes or comments" : ""}</span></div>
       <label class="plink"><span>Live post link (goes into the email)</span><input data-plink placeholder="Paste the LinkedIn post link once it is live" value="${esc(localStorage.getItem(PLKEY(p)) || "")}"></label>
       ${box("message", "1. LinkedIn message", "For people already connected.")}
       ${box("connect", "2. Connection request", `For people not connected yet · ${d.connect.length} of 300 characters`)}
-      ${box("email", "3. Email", "For commenters whose email we have.")}</section>` : ""}`;
+      ${box("email", "3. Email", "For commenters whose email we have.")}
+      ${d.likers ? box("likers", "4. Follow-up to people who liked the post", "LinkedIn message, for likers who are connected.") : ""}
+      ${d.commenters ? box("commenters", "5. Follow-up to people who commented without the keyword", "After replying to their comment on the post.") : ""}</section>` : ""}`;
   }
   const RESW = 520, RESH = 480;
   const fitRes = new ResizeObserver((es) => es.forEach((e) => { const w = e.contentRect.width, f = e.target.firstElementChild; if (!w || !f) return;
@@ -255,7 +257,7 @@
     main.innerHTML = batches().filter((bt) => String(bt.id) === active).map((bt) => {
       const bid = String(bt.id), profs = profsOf(bid);
       return `<section class="batch" id="batch-${esc(bid)}">
-      <div class="bhead"><h1>${esc(bt.title || "Batch " + bid)}</h1><p>${esc(bt.dates || "")} · ${S.posts.filter((p) => bOf(p) === bid).length} posts across ${profs.length} profile${profs.length === 1 ? "" : "s"}${bt.platform === "x" ? " · X (Twitter)" : ""}</p></div>
+      <div class="bhead${bt.theme ? " th-" + esc(bt.theme) : ""}">${bt.theme === "cyber-monday" ? `<div class="cmband"><span class="cmb">⚡ Cyber Monday</span><span>50% off Tantra · today only · every post carries the offer and its own tracked link</span></div>` : ""}<h1>${esc(bt.title || "Batch " + bid)}</h1><p>${esc(bt.dates || "")} · ${S.posts.filter((p) => bOf(p) === bid).length} posts across ${profs.length} profile${profs.length === 1 ? "" : "s"}${bt.platform === "x" ? " · X (Twitter)" : ""}</p></div>
       ${profs.map((pr, i, all) => {
         const posts = postsOf(bid, pr.id);
         return `<section class="profile" id="b${esc(bid)}-profile-${esc(pr.id)}">

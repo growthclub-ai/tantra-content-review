@@ -199,3 +199,9 @@ details.info .vcopy{margin:4px 0 0;padding-left:18px}details.info .vcopy li{marg
 
 .lc-cmts{background:#fff;border-top:1px solid rgba(0,0,0,.08);padding-bottom:10px}
 .li-stats{background:#fff;padding:8px 12px 6px}
+
+/* Cyber Monday batch (batch 7): themed header */
+.bhead.th-cyber-monday{background:linear-gradient(120deg,#0B0A12 0%,#1A1233 60%,#3A1A0A 100%);color:#F4F2FF;border-radius:18px;padding:18px 22px;margin-bottom:14px}
+.bhead.th-cyber-monday h1{color:#fff}.bhead.th-cyber-monday p{color:#C9C3E6}
+.cmband{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:600 13px/1.3 Inter,system-ui,sans-serif;color:#FFB27A;margin-bottom:8px;letter-spacing:.02em}
+.cmband .cmb{background:#FF7A2F;color:#fff;border-radius:999px;padding:5px 12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}

@@ -90,6 +90,12 @@ window.STUDIO = {
     "content": "id"
    },
    "_note_sample": "Adi 2026-11-13: one content piece per new sample he sends, built to check the sample workflow. AG7 = sample AH01."
+  },
+  {
+   "id": "7",
+   "title": "Cyber Monday batch",
+   "dates": "Mon 30 Nov 2026 · one post per teammate · 50% off for 24 hours",
+   "theme": "cyber-monday"
   }
  ],
  "profiles": [
@@ -105,7 +111,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/adisuja/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/adi.jpg?v=20261113224534"
+   "avatar": "media/avatars/adi.jpg?v=20261130172432"
   },
   {
    "id": "tantra",
@@ -117,7 +123,7 @@ window.STUDIO = {
    "tz_label": "ET",
    "time": "10:30",
    "avatar_ok": true,
-   "avatar": "media/avatars/tantra.jpg?v=20261113224534"
+   "avatar": "media/avatars/tantra.jpg?v=20261130172432"
   },
   {
    "id": "nelbin",
@@ -132,7 +138,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "NJ",
    "avatar_ok": true,
-   "avatar": "media/avatars/nelbin.jpg?v=20261113224534"
+   "avatar": "media/avatars/nelbin.jpg?v=20261130172432"
   },
   {
    "id": "bharath",
@@ -147,7 +153,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "BK",
    "avatar_ok": true,
-   "avatar": "media/avatars/bharath.jpg?v=20261113224534"
+   "avatar": "media/avatars/bharath.jpg?v=20261130172432"
   },
   {
    "id": "bhaskar",
@@ -162,7 +168,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "BD",
    "avatar_ok": true,
-   "avatar": "media/avatars/bhaskar.jpg?v=20261113224534"
+   "avatar": "media/avatars/bhaskar.jpg?v=20261130172432"
   },
   {
    "id": "aquila",
@@ -176,7 +182,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/aquilaeldho/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/aquila.jpg?v=20261113224534"
+   "avatar": "media/avatars/aquila.jpg?v=20261130172432"
   },
   {
    "id": "ben",
@@ -190,7 +196,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/ben-basil-tomy-5533b9218/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/ben.jpg?v=20261113224534"
+   "avatar": "media/avatars/ben.jpg?v=20261130172432"
   }
  ],
  "posts": [
@@ -220,10 +226,10 @@ window.STUDIO = {
     "title": "Adithya Murali walking alone down an empty street, black and white",
     "tall": false,
     "files": [
-     "media/batch-1/A1/image.jpg?v=20261113224534"
+     "media/batch-1/A1/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-1/A1/tantra-b1-A1-2026-10-26-adi.png?v=20261113224534",
+     "href": "media/batch-1/A1/tantra-b1-A1-2026-10-26-adi.png?v=20261130172432",
      "name": "tantra-b1-A1-2026-10-26-adi.png",
      "ext": "png",
      "bytes": 934557,
@@ -332,19 +338,19 @@ window.STUDIO = {
     "src": "batch-1/A2",
     "title": "The 8 decisions every page, email and invite depends on",
     "files": [
-     "media/batch-1/A2/p01.jpg?v=20261113224534",
-     "media/batch-1/A2/p02.jpg?v=20261113224534",
-     "media/batch-1/A2/p03.jpg?v=20261113224534",
-     "media/batch-1/A2/p04.jpg?v=20261113224534",
-     "media/batch-1/A2/p05.jpg?v=20261113224534",
-     "media/batch-1/A2/p06.jpg?v=20261113224534",
-     "media/batch-1/A2/p07.jpg?v=20261113224534",
-     "media/batch-1/A2/p08.jpg?v=20261113224534",
-     "media/batch-1/A2/p09.jpg?v=20261113224534",
-     "media/batch-1/A2/p10.jpg?v=20261113224534"
+     "media/batch-1/A2/p01.jpg?v=20261130172432",
+     "media/batch-1/A2/p02.jpg?v=20261130172432",
+     "media/batch-1/A2/p03.jpg?v=20261130172432",
+     "media/batch-1/A2/p04.jpg?v=20261130172432",
+     "media/batch-1/A2/p05.jpg?v=20261130172432",
+     "media/batch-1/A2/p06.jpg?v=20261130172432",
+     "media/batch-1/A2/p07.jpg?v=20261130172432",
+     "media/batch-1/A2/p08.jpg?v=20261130172432",
+     "media/batch-1/A2/p09.jpg?v=20261130172432",
+     "media/batch-1/A2/p10.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-1/A2/tantra-b1-A2-2026-10-27-adi.pdf?v=20261113224534",
+     "href": "media/batch-1/A2/tantra-b1-A2-2026-10-27-adi.pdf?v=20261130172432",
      "name": "tantra-b1-A2-2026-10-27-adi.pdf",
      "ext": "pdf",
      "bytes": 1839450,
@@ -452,19 +458,19 @@ window.STUDIO = {
     "src": "batch-1/A3",
     "title": "LinkedIn capped us at 100 invites a week",
     "files": [
-     "media/batch-1/A3/p01.jpg?v=20261113224534",
-     "media/batch-1/A3/p02.jpg?v=20261113224534",
-     "media/batch-1/A3/p03.jpg?v=20261113224534",
-     "media/batch-1/A3/p04.jpg?v=20261113224534",
-     "media/batch-1/A3/p05.jpg?v=20261113224534",
-     "media/batch-1/A3/p06.jpg?v=20261113224534",
-     "media/batch-1/A3/p07.jpg?v=20261113224534",
-     "media/batch-1/A3/p08.jpg?v=20261113224534",
-     "media/batch-1/A3/p09.jpg?v=20261113224534",
-     "media/batch-1/A3/p10.jpg?v=20261113224534"
+     "media/batch-1/A3/p01.jpg?v=20261130172432",
+     "media/batch-1/A3/p02.jpg?v=20261130172432",
+     "media/batch-1/A3/p03.jpg?v=20261130172432",
+     "media/batch-1/A3/p04.jpg?v=20261130172432",
+     "media/batch-1/A3/p05.jpg?v=20261130172432",
+     "media/batch-1/A3/p06.jpg?v=20261130172432",
+     "media/batch-1/A3/p07.jpg?v=20261130172432",
+     "media/batch-1/A3/p08.jpg?v=20261130172432",
+     "media/batch-1/A3/p09.jpg?v=20261130172432",
+     "media/batch-1/A3/p10.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-1/A3/tantra-b1-A3-2026-10-28-adi.pdf?v=20261113224534",
+     "href": "media/batch-1/A3/tantra-b1-A3-2026-10-28-adi.pdf?v=20261130172432",
      "name": "tantra-b1-A3-2026-10-28-adi.pdf",
      "ext": "pdf",
      "bytes": 10241254,
@@ -575,17 +581,17 @@ window.STUDIO = {
     "src": "batch-1/A4",
     "title": "One live session, 98,000 calendar invites",
     "files": [
-     "media/batch-1/A4/p01.jpg?v=20261113224534",
-     "media/batch-1/A4/p02.jpg?v=20261113224534",
-     "media/batch-1/A4/p03.jpg?v=20261113224534",
-     "media/batch-1/A4/p04.jpg?v=20261113224534",
-     "media/batch-1/A4/p05.jpg?v=20261113224534",
-     "media/batch-1/A4/p06.jpg?v=20261113224534",
-     "media/batch-1/A4/p07.jpg?v=20261113224534",
-     "media/batch-1/A4/p08.jpg?v=20261113224534"
+     "media/batch-1/A4/p01.jpg?v=20261130172432",
+     "media/batch-1/A4/p02.jpg?v=20261130172432",
+     "media/batch-1/A4/p03.jpg?v=20261130172432",
+     "media/batch-1/A4/p04.jpg?v=20261130172432",
+     "media/batch-1/A4/p05.jpg?v=20261130172432",
+     "media/batch-1/A4/p06.jpg?v=20261130172432",
+     "media/batch-1/A4/p07.jpg?v=20261130172432",
+     "media/batch-1/A4/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-1/A4/tantra-b1-A4-2026-10-29-adi.pdf?v=20261113224534",
+     "href": "media/batch-1/A4/tantra-b1-A4-2026-10-29-adi.pdf?v=20261130172432",
      "name": "tantra-b1-A4-2026-10-29-adi.pdf",
      "ext": "pdf",
      "bytes": 4774619,
@@ -700,10 +706,10 @@ window.STUDIO = {
     "title": "Quote: 'Wow, I wouldn't have written them myself.'",
     "tall": false,
     "files": [
-     "media/batch-1/A5/image.jpg?v=20261113224534"
+     "media/batch-1/A5/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-1/A5/tantra-b1-A5-2026-10-30-adi.png?v=20261113224534",
+     "href": "media/batch-1/A5/tantra-b1-A5-2026-10-30-adi.png?v=20261130172432",
      "name": "tantra-b1-A5-2026-10-30-adi.png",
      "ext": "png",
      "bytes": 411865,
@@ -814,19 +820,19 @@ window.STUDIO = {
     "src": "batch-2/T1",
     "title": "Old way vs new way: the leak between marketing and sales",
     "files": [
-     "media/batch-2/T1/p01.jpg?v=20261113224534",
-     "media/batch-2/T1/p02.jpg?v=20261113224534",
-     "media/batch-2/T1/p03.jpg?v=20261113224534",
-     "media/batch-2/T1/p04.jpg?v=20261113224534",
-     "media/batch-2/T1/p05.jpg?v=20261113224534",
-     "media/batch-2/T1/p06.jpg?v=20261113224534",
-     "media/batch-2/T1/p07.jpg?v=20261113224534",
-     "media/batch-2/T1/p08.jpg?v=20261113224534",
-     "media/batch-2/T1/p09.jpg?v=20261113224534",
-     "media/batch-2/T1/p10.jpg?v=20261113224534"
+     "media/batch-2/T1/p01.jpg?v=20261130172432",
+     "media/batch-2/T1/p02.jpg?v=20261130172432",
+     "media/batch-2/T1/p03.jpg?v=20261130172432",
+     "media/batch-2/T1/p04.jpg?v=20261130172432",
+     "media/batch-2/T1/p05.jpg?v=20261130172432",
+     "media/batch-2/T1/p06.jpg?v=20261130172432",
+     "media/batch-2/T1/p07.jpg?v=20261130172432",
+     "media/batch-2/T1/p08.jpg?v=20261130172432",
+     "media/batch-2/T1/p09.jpg?v=20261130172432",
+     "media/batch-2/T1/p10.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T1/tantra-b2-T1-2026-10-27-tantra.pdf?v=20261113224534",
+     "href": "media/batch-2/T1/tantra-b2-T1-2026-10-27-tantra.pdf?v=20261130172432",
      "name": "tantra-b2-T1-2026-10-27-tantra.pdf",
      "ext": "pdf",
      "bytes": 4429940,
@@ -951,10 +957,10 @@ window.STUDIO = {
     "title": "Six stages, four layers: the map of a revenue engine",
     "tall": false,
     "files": [
-     "media/batch-2/T10/image.jpg?v=20261113224534"
+     "media/batch-2/T10/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T10/tantra-b2-T10-2026-10-26-tantra.png?v=20261113224534",
+     "href": "media/batch-2/T10/tantra-b2-T10-2026-10-26-tantra.png?v=20261130172432",
      "name": "tantra-b2-T10-2026-10-26-tantra.png",
      "ext": "png",
      "bytes": 384713,
@@ -1077,17 +1083,17 @@ window.STUDIO = {
     "src": "batch-2/T2",
     "title": "Webinar, challenge or reverse squeeze: pick by belief",
     "files": [
-     "media/batch-2/T2/p01.jpg?v=20261113224534",
-     "media/batch-2/T2/p02.jpg?v=20261113224534",
-     "media/batch-2/T2/p03.jpg?v=20261113224534",
-     "media/batch-2/T2/p04.jpg?v=20261113224534",
-     "media/batch-2/T2/p05.jpg?v=20261113224534",
-     "media/batch-2/T2/p06.jpg?v=20261113224534",
-     "media/batch-2/T2/p07.jpg?v=20261113224534",
-     "media/batch-2/T2/p08.jpg?v=20261113224534"
+     "media/batch-2/T2/p01.jpg?v=20261130172432",
+     "media/batch-2/T2/p02.jpg?v=20261130172432",
+     "media/batch-2/T2/p03.jpg?v=20261130172432",
+     "media/batch-2/T2/p04.jpg?v=20261130172432",
+     "media/batch-2/T2/p05.jpg?v=20261130172432",
+     "media/batch-2/T2/p06.jpg?v=20261130172432",
+     "media/batch-2/T2/p07.jpg?v=20261130172432",
+     "media/batch-2/T2/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T2/tantra-b2-T2-2026-10-29-tantra.pdf?v=20261113224534",
+     "href": "media/batch-2/T2/tantra-b2-T2-2026-10-29-tantra.pdf?v=20261130172432",
      "name": "tantra-b2-T2-2026-10-29-tantra.pdf",
      "ext": "pdf",
      "bytes": 6189087,
@@ -1211,18 +1217,18 @@ window.STUDIO = {
     "src": "batch-2/T3",
     "title": "13 messages: 6 get them in the room, 7 follow up",
     "files": [
-     "media/batch-2/T3/p01.jpg?v=20261113224534",
-     "media/batch-2/T3/p02.jpg?v=20261113224534",
-     "media/batch-2/T3/p03.jpg?v=20261113224534",
-     "media/batch-2/T3/p04.jpg?v=20261113224534",
-     "media/batch-2/T3/p05.jpg?v=20261113224534",
-     "media/batch-2/T3/p06.jpg?v=20261113224534",
-     "media/batch-2/T3/p07.jpg?v=20261113224534",
-     "media/batch-2/T3/p08.jpg?v=20261113224534",
-     "media/batch-2/T3/p09.jpg?v=20261113224534"
+     "media/batch-2/T3/p01.jpg?v=20261130172432",
+     "media/batch-2/T3/p02.jpg?v=20261130172432",
+     "media/batch-2/T3/p03.jpg?v=20261130172432",
+     "media/batch-2/T3/p04.jpg?v=20261130172432",
+     "media/batch-2/T3/p05.jpg?v=20261130172432",
+     "media/batch-2/T3/p06.jpg?v=20261130172432",
+     "media/batch-2/T3/p07.jpg?v=20261130172432",
+     "media/batch-2/T3/p08.jpg?v=20261130172432",
+     "media/batch-2/T3/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T3/tantra-b2-T3-2026-11-02-tantra.pdf?v=20261113224534",
+     "href": "media/batch-2/T3/tantra-b2-T3-2026-11-02-tantra.pdf?v=20261130172432",
      "name": "tantra-b2-T3-2026-11-02-tantra.pdf",
      "ext": "pdf",
      "bytes": 1719797,
@@ -1346,17 +1352,17 @@ window.STUDIO = {
     "src": "batch-2/T4",
     "title": "Stop, fix or scale: the weekly channel check",
     "files": [
-     "media/batch-2/T4/p01.jpg?v=20261113224534",
-     "media/batch-2/T4/p02.jpg?v=20261113224534",
-     "media/batch-2/T4/p03.jpg?v=20261113224534",
-     "media/batch-2/T4/p04.jpg?v=20261113224534",
-     "media/batch-2/T4/p05.jpg?v=20261113224534",
-     "media/batch-2/T4/p06.jpg?v=20261113224534",
-     "media/batch-2/T4/p07.jpg?v=20261113224534",
-     "media/batch-2/T4/p08.jpg?v=20261113224534"
+     "media/batch-2/T4/p01.jpg?v=20261130172432",
+     "media/batch-2/T4/p02.jpg?v=20261130172432",
+     "media/batch-2/T4/p03.jpg?v=20261130172432",
+     "media/batch-2/T4/p04.jpg?v=20261130172432",
+     "media/batch-2/T4/p05.jpg?v=20261130172432",
+     "media/batch-2/T4/p06.jpg?v=20261130172432",
+     "media/batch-2/T4/p07.jpg?v=20261130172432",
+     "media/batch-2/T4/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T4/tantra-b2-T4-2026-11-04-tantra.pdf?v=20261113224534",
+     "href": "media/batch-2/T4/tantra-b2-T4-2026-11-04-tantra.pdf?v=20261130172432",
      "name": "tantra-b2-T4-2026-11-04-tantra.pdf",
      "ext": "pdf",
      "bytes": 1205777,
@@ -1480,17 +1486,17 @@ window.STUDIO = {
     "src": "batch-2/T5",
     "title": "Find the one step that leaks your funnel",
     "files": [
-     "media/batch-2/T5/p01.jpg?v=20261113224534",
-     "media/batch-2/T5/p02.jpg?v=20261113224534",
-     "media/batch-2/T5/p03.jpg?v=20261113224534",
-     "media/batch-2/T5/p04.jpg?v=20261113224534",
-     "media/batch-2/T5/p05.jpg?v=20261113224534",
-     "media/batch-2/T5/p06.jpg?v=20261113224534",
-     "media/batch-2/T5/p07.jpg?v=20261113224534",
-     "media/batch-2/T5/p08.jpg?v=20261113224534"
+     "media/batch-2/T5/p01.jpg?v=20261130172432",
+     "media/batch-2/T5/p02.jpg?v=20261130172432",
+     "media/batch-2/T5/p03.jpg?v=20261130172432",
+     "media/batch-2/T5/p04.jpg?v=20261130172432",
+     "media/batch-2/T5/p05.jpg?v=20261130172432",
+     "media/batch-2/T5/p06.jpg?v=20261130172432",
+     "media/batch-2/T5/p07.jpg?v=20261130172432",
+     "media/batch-2/T5/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T5/tantra-b2-T5-2026-11-05-tantra.pdf?v=20261113224534",
+     "href": "media/batch-2/T5/tantra-b2-T5-2026-11-05-tantra.pdf?v=20261130172432",
      "name": "tantra-b2-T5-2026-11-05-tantra.pdf",
      "ext": "pdf",
      "bytes": 4172544,
@@ -1615,18 +1621,18 @@ window.STUDIO = {
     "src": "batch-2/T6",
     "title": "Six guardrails for an AI agent that runs your funnel",
     "files": [
-     "media/batch-2/T6/p01.jpg?v=20261113224534",
-     "media/batch-2/T6/p02.jpg?v=20261113224534",
-     "media/batch-2/T6/p03.jpg?v=20261113224534",
-     "media/batch-2/T6/p04.jpg?v=20261113224534",
-     "media/batch-2/T6/p05.jpg?v=20261113224534",
-     "media/batch-2/T6/p06.jpg?v=20261113224534",
-     "media/batch-2/T6/p07.jpg?v=20261113224534",
-     "media/batch-2/T6/p08.jpg?v=20261113224534",
-     "media/batch-2/T6/p09.jpg?v=20261113224534"
+     "media/batch-2/T6/p01.jpg?v=20261130172432",
+     "media/batch-2/T6/p02.jpg?v=20261130172432",
+     "media/batch-2/T6/p03.jpg?v=20261130172432",
+     "media/batch-2/T6/p04.jpg?v=20261130172432",
+     "media/batch-2/T6/p05.jpg?v=20261130172432",
+     "media/batch-2/T6/p06.jpg?v=20261130172432",
+     "media/batch-2/T6/p07.jpg?v=20261130172432",
+     "media/batch-2/T6/p08.jpg?v=20261130172432",
+     "media/batch-2/T6/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T6/tantra-b2-T6-2026-11-06-tantra.pdf?v=20261113224534",
+     "href": "media/batch-2/T6/tantra-b2-T6-2026-11-06-tantra.pdf?v=20261130172432",
      "name": "tantra-b2-T6-2026-11-06-tantra.pdf",
      "ext": "pdf",
      "bytes": 2101753,
@@ -1751,10 +1757,10 @@ window.STUDIO = {
     "title": "The offer sentence, slot by slot",
     "tall": false,
     "files": [
-     "media/batch-2/T7/image.jpg?v=20261113224534"
+     "media/batch-2/T7/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T7/tantra-b2-T7-2026-10-28-tantra.png?v=20261113224534",
+     "href": "media/batch-2/T7/tantra-b2-T7-2026-10-28-tantra.png?v=20261130172432",
      "name": "tantra-b2-T7-2026-10-28-tantra.png",
      "ext": "png",
      "bytes": 390264,
@@ -1879,10 +1885,10 @@ window.STUDIO = {
     "title": "Size your list backwards from revenue",
     "tall": false,
     "files": [
-     "media/batch-2/T8/image.jpg?v=20261113224534"
+     "media/batch-2/T8/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T8/tantra-b2-T8-2026-10-30-tantra.png?v=20261113224534",
+     "href": "media/batch-2/T8/tantra-b2-T8-2026-10-30-tantra.png?v=20261130172432",
      "name": "tantra-b2-T8-2026-10-30-tantra.png",
      "ext": "png",
      "bytes": 327529,
@@ -2006,10 +2012,10 @@ window.STUDIO = {
     "title": "Score every application before anyone gets on a call",
     "tall": false,
     "files": [
-     "media/batch-2/T9/image.jpg?v=20261113224534"
+     "media/batch-2/T9/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-2/T9/tantra-b2-T9-2026-11-03-tantra.png?v=20261113224534",
+     "href": "media/batch-2/T9/tantra-b2-T9-2026-11-03-tantra.png?v=20261130172432",
      "name": "tantra-b2-T9-2026-11-03-tantra.png",
      "ext": "png",
      "bytes": 1168748,
@@ -2133,19 +2139,19 @@ window.STUDIO = {
     "src": "batch-3/AC1",
     "title": "11 webinars in 9 slides",
     "files": [
-     "media/batch-3/AC1/p01.jpg?v=20261113224534",
-     "media/batch-3/AC1/p02.jpg?v=20261113224534",
-     "media/batch-3/AC1/p03.jpg?v=20261113224534",
-     "media/batch-3/AC1/p04.jpg?v=20261113224534",
-     "media/batch-3/AC1/p05.jpg?v=20261113224534",
-     "media/batch-3/AC1/p06.jpg?v=20261113224534",
-     "media/batch-3/AC1/p07.jpg?v=20261113224534",
-     "media/batch-3/AC1/p08.jpg?v=20261113224534",
-     "media/batch-3/AC1/p09.jpg?v=20261113224534",
-     "media/batch-3/AC1/p10.jpg?v=20261113224534"
+     "media/batch-3/AC1/p01.jpg?v=20261130172432",
+     "media/batch-3/AC1/p02.jpg?v=20261130172432",
+     "media/batch-3/AC1/p03.jpg?v=20261130172432",
+     "media/batch-3/AC1/p04.jpg?v=20261130172432",
+     "media/batch-3/AC1/p05.jpg?v=20261130172432",
+     "media/batch-3/AC1/p06.jpg?v=20261130172432",
+     "media/batch-3/AC1/p07.jpg?v=20261130172432",
+     "media/batch-3/AC1/p08.jpg?v=20261130172432",
+     "media/batch-3/AC1/p09.jpg?v=20261130172432",
+     "media/batch-3/AC1/p10.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-3/AC1/tantra-b3-AC1-2026-11-17-adi.pdf?v=20261113224534",
+     "href": "media/batch-3/AC1/tantra-b3-AC1-2026-11-17-adi.pdf?v=20261130172432",
      "name": "tantra-b3-AC1-2026-11-17-adi.pdf",
      "ext": "pdf",
      "bytes": 17346136,
@@ -2273,17 +2279,17 @@ window.STUDIO = {
     "src": "batch-3/AC3",
     "title": "The old way vs the new way of filling a pipeline",
     "files": [
-     "media/batch-3/AC3/p01.jpg?v=20261113224534",
-     "media/batch-3/AC3/p02.jpg?v=20261113224534",
-     "media/batch-3/AC3/p03.jpg?v=20261113224534",
-     "media/batch-3/AC3/p04.jpg?v=20261113224534",
-     "media/batch-3/AC3/p05.jpg?v=20261113224534",
-     "media/batch-3/AC3/p06.jpg?v=20261113224534",
-     "media/batch-3/AC3/p07.jpg?v=20261113224534",
-     "media/batch-3/AC3/p08.jpg?v=20261113224534"
+     "media/batch-3/AC3/p01.jpg?v=20261130172432",
+     "media/batch-3/AC3/p02.jpg?v=20261130172432",
+     "media/batch-3/AC3/p03.jpg?v=20261130172432",
+     "media/batch-3/AC3/p04.jpg?v=20261130172432",
+     "media/batch-3/AC3/p05.jpg?v=20261130172432",
+     "media/batch-3/AC3/p06.jpg?v=20261130172432",
+     "media/batch-3/AC3/p07.jpg?v=20261130172432",
+     "media/batch-3/AC3/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-3/AC3/tantra-b3-AC3-2026-11-20-adi.pdf?v=20261113224534",
+     "href": "media/batch-3/AC3/tantra-b3-AC3-2026-11-20-adi.pdf?v=20261130172432",
      "name": "tantra-b3-AC3-2026-11-20-adi.pdf",
      "ext": "pdf",
      "bytes": 3038677,
@@ -2402,17 +2408,17 @@ window.STUDIO = {
     "src": "batch-3/AC4",
     "title": "3 jobs your sales call can't do",
     "files": [
-     "media/batch-3/AC4/p01.jpg?v=20261113224534",
-     "media/batch-3/AC4/p02.jpg?v=20261113224534",
-     "media/batch-3/AC4/p03.jpg?v=20261113224534",
-     "media/batch-3/AC4/p04.jpg?v=20261113224534",
-     "media/batch-3/AC4/p05.jpg?v=20261113224534",
-     "media/batch-3/AC4/p06.jpg?v=20261113224534",
-     "media/batch-3/AC4/p07.jpg?v=20261113224534",
-     "media/batch-3/AC4/p08.jpg?v=20261113224534"
+     "media/batch-3/AC4/p01.jpg?v=20261130172432",
+     "media/batch-3/AC4/p02.jpg?v=20261130172432",
+     "media/batch-3/AC4/p03.jpg?v=20261130172432",
+     "media/batch-3/AC4/p04.jpg?v=20261130172432",
+     "media/batch-3/AC4/p05.jpg?v=20261130172432",
+     "media/batch-3/AC4/p06.jpg?v=20261130172432",
+     "media/batch-3/AC4/p07.jpg?v=20261130172432",
+     "media/batch-3/AC4/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-3/AC4/tantra-b3-AC4-2026-11-24-adi.pdf?v=20261113224534",
+     "href": "media/batch-3/AC4/tantra-b3-AC4-2026-11-24-adi.pdf?v=20261130172432",
      "name": "tantra-b3-AC4-2026-11-24-adi.pdf",
      "ext": "pdf",
      "bytes": 5091456,
@@ -2535,20 +2541,20 @@ window.STUDIO = {
     "src": "batch-3/AG1",
     "title": "The calendar invite blueprint",
     "files": [
-     "media/batch-3/AG1/poster.jpg?v=20261113224534"
+     "media/batch-3/AG1/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261113224534",
+    "video": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261113224534",
+      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261130172432",
       "name": "tantra-b3-AG1-2026-11-19-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 678022
      },
      {
-      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261113224534",
+      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261130172432",
       "name": "tantra-b3-AG1-2026-11-19-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -2687,20 +2693,20 @@ window.STUDIO = {
     "src": "batch-3/AG2",
     "title": "Your funnel is one line of maths",
     "files": [
-     "media/batch-3/AG2/poster.jpg?v=20261113224534"
+     "media/batch-3/AG2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261113224534",
+    "video": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261113224534",
+      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261130172432",
       "name": "tantra-b3-AG2-2026-11-16-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 412017
      },
      {
-      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261113224534",
+      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261130172432",
       "name": "tantra-b3-AG2-2026-11-16-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -2838,20 +2844,20 @@ window.STUDIO = {
     "src": "batch-3/AG3",
     "title": "250+ real funnel elements, 7 prompts",
     "files": [
-     "media/batch-3/AG3/poster.jpg?v=20261113224534"
+     "media/batch-3/AG3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261113224534",
+    "video": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261113224534",
+      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261130172432",
       "name": "tantra-b3-AG3-2026-11-18-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 634601
      },
      {
-      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261113224534",
+      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261130172432",
       "name": "tantra-b3-AG3-2026-11-18-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -2994,20 +3000,20 @@ window.STUDIO = {
     "src": "batch-3/AG5",
     "title": "5 emails, 13 days, 1 subject line",
     "files": [
-     "media/batch-3/AG5/poster.jpg?v=20261113224534"
+     "media/batch-3/AG5/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261113224534",
+    "video": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261113224534",
+      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261130172432",
       "name": "tantra-b3-AG5-2026-11-23-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 821707
      },
      {
-      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261113224534",
+      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261130172432",
       "name": "tantra-b3-AG5-2026-11-23-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3145,20 +3151,20 @@ window.STUDIO = {
     "src": "batch-3/AG6",
     "title": "Your persona from 20 customers",
     "files": [
-     "media/batch-3/AG6/poster.jpg?v=20261113224534"
+     "media/batch-3/AG6/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261113224534",
+    "video": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261113224534",
+      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261130172432",
       "name": "tantra-b3-AG6-2026-11-25-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 864397
      },
      {
-      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261113224534",
+      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261130172432",
       "name": "tantra-b3-AG6-2026-11-25-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3294,17 +3300,17 @@ window.STUDIO = {
     "src": "batch-3/TC3",
     "title": "Your funnel before AI and after AI",
     "files": [
-     "media/batch-3/TC3/p01.jpg?v=20261113224534",
-     "media/batch-3/TC3/p02.jpg?v=20261113224534",
-     "media/batch-3/TC3/p03.jpg?v=20261113224534",
-     "media/batch-3/TC3/p04.jpg?v=20261113224534",
-     "media/batch-3/TC3/p05.jpg?v=20261113224534",
-     "media/batch-3/TC3/p06.jpg?v=20261113224534",
-     "media/batch-3/TC3/p07.jpg?v=20261113224534",
-     "media/batch-3/TC3/p08.jpg?v=20261113224534"
+     "media/batch-3/TC3/p01.jpg?v=20261130172432",
+     "media/batch-3/TC3/p02.jpg?v=20261130172432",
+     "media/batch-3/TC3/p03.jpg?v=20261130172432",
+     "media/batch-3/TC3/p04.jpg?v=20261130172432",
+     "media/batch-3/TC3/p05.jpg?v=20261130172432",
+     "media/batch-3/TC3/p06.jpg?v=20261130172432",
+     "media/batch-3/TC3/p07.jpg?v=20261130172432",
+     "media/batch-3/TC3/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-3/TC3/tantra-b3-TC3-2026-11-18-tantra.pdf?v=20261113224534",
+     "href": "media/batch-3/TC3/tantra-b3-TC3-2026-11-18-tantra.pdf?v=20261130172432",
      "name": "tantra-b3-TC3-2026-11-18-tantra.pdf",
      "ext": "pdf",
      "bytes": 1062991,
@@ -3446,10 +3452,10 @@ window.STUDIO = {
     "title": "The 8-part prompt skeleton",
     "tall": false,
     "files": [
-     "media/batch-3/TG1/image.jpg?v=20261113224534"
+     "media/batch-3/TG1/image.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-3/TG1/tantra-b3-TG1-2026-11-16-tantra.png?v=20261113224534",
+     "href": "media/batch-3/TG1/tantra-b3-TG1-2026-11-16-tantra.png?v=20261130172432",
      "name": "tantra-b3-TG1-2026-11-16-tantra.png",
      "ext": "png",
      "bytes": 343366,
@@ -3599,20 +3605,20 @@ window.STUDIO = {
     "src": "batch-3/TG2",
     "title": "The registration page in 9 blocks",
     "files": [
-     "media/batch-3/TG2/poster.jpg?v=20261113224534"
+     "media/batch-3/TG2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261113224534",
+    "video": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261113224534",
+      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261130172432",
       "name": "tantra-b3-TG2-2026-11-17-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 747908
      },
      {
-      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261113224534",
+      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261130172432",
       "name": "tantra-b3-TG2-2026-11-17-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3762,20 +3768,20 @@ window.STUDIO = {
     "src": "batch-3/TG3",
     "title": "Every outreach limit on one card",
     "files": [
-     "media/batch-3/TG3/poster.jpg?v=20261113224534"
+     "media/batch-3/TG3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261113224534",
+    "video": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261113224534",
+      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261130172432",
       "name": "tantra-b3-TG3-2026-11-19-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 585593
      },
      {
-      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261113224534",
+      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261130172432",
       "name": "tantra-b3-TG3-2026-11-19-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -3924,20 +3930,20 @@ window.STUDIO = {
     "src": "batch-3/TG4",
     "title": "A clock on every pipeline stage",
     "files": [
-     "media/batch-3/TG4/poster.jpg?v=20261113224534"
+     "media/batch-3/TG4/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261113224534",
+    "video": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261113224534",
+      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261130172432",
       "name": "tantra-b3-TG4-2026-11-20-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 1009604
      },
      {
-      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.gif?v=20261113224534",
+      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.gif?v=20261130172432",
       "name": "tantra-b3-TG4-2026-11-20-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4094,20 +4100,20 @@ window.STUDIO = {
     "src": "batch-3/TG6",
     "title": "Keep outreach off your main domain",
     "files": [
-     "media/batch-3/TG6/poster.jpg?v=20261113224534"
+     "media/batch-3/TG6/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261113224534",
+    "video": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261113224534",
+      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261130172432",
       "name": "tantra-b3-TG6-2026-11-23-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 261330
      },
      {
-      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261113224534",
+      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261130172432",
       "name": "tantra-b3-TG6-2026-11-23-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4256,20 +4262,20 @@ window.STUDIO = {
     "src": "batch-4/EA1",
     "title": "The 4-Number Revenue Equation Sheet",
     "files": [
-     "media/batch-4/EA1/poster.jpg?v=20261113224534"
+     "media/batch-4/EA1/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261113224534",
+    "video": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261113224534",
+      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261130172432",
       "name": "tantra-b4-EA1-2026-11-26-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 350924
      },
      {
-      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.gif?v=20261113224534",
+      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.gif?v=20261130172432",
       "name": "tantra-b4-EA1-2026-11-26-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4408,20 +4414,20 @@ window.STUDIO = {
     "src": "batch-4/EA2",
     "title": "The 8-Part Prompt Skeleton",
     "files": [
-     "media/batch-4/EA2/poster.jpg?v=20261113224534"
+     "media/batch-4/EA2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261113224534",
+    "video": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261113224534",
+      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261130172432",
       "name": "tantra-b4-EA2-2026-12-01-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 250027
      },
      {
-      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.gif?v=20261113224534",
+      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.gif?v=20261130172432",
       "name": "tantra-b4-EA2-2026-12-01-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4558,20 +4564,20 @@ window.STUDIO = {
     "src": "batch-4/EA3",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/EA3/poster.jpg?v=20261113224534"
+     "media/batch-4/EA3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261113224534",
+    "video": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261113224534",
+      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261130172432",
       "name": "tantra-b4-EA3-2026-12-03-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 381457
      },
      {
-      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.gif?v=20261113224534",
+      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.gif?v=20261130172432",
       "name": "tantra-b4-EA3-2026-12-03-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4711,20 +4717,20 @@ window.STUDIO = {
     "src": "batch-4/EA4",
     "title": "The Calendar Invite Blueprint",
     "files": [
-     "media/batch-4/EA4/poster.jpg?v=20261113224534"
+     "media/batch-4/EA4/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261113224534",
+    "video": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261113224534",
+      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261130172432",
       "name": "tantra-b4-EA4-2026-12-08-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 401590
      },
      {
-      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.gif?v=20261113224534",
+      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.gif?v=20261130172432",
       "name": "tantra-b4-EA4-2026-12-08-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4863,18 +4869,18 @@ window.STUDIO = {
     "src": "batch-4/EC1",
     "title": "Draft a Whole Funnel From One Brief",
     "files": [
-     "media/batch-4/EC1/p01.jpg?v=20261113224534",
-     "media/batch-4/EC1/p02.jpg?v=20261113224534",
-     "media/batch-4/EC1/p03.jpg?v=20261113224534",
-     "media/batch-4/EC1/p04.jpg?v=20261113224534",
-     "media/batch-4/EC1/p05.jpg?v=20261113224534",
-     "media/batch-4/EC1/p06.jpg?v=20261113224534",
-     "media/batch-4/EC1/p07.jpg?v=20261113224534",
-     "media/batch-4/EC1/p08.jpg?v=20261113224534",
-     "media/batch-4/EC1/p09.jpg?v=20261113224534"
+     "media/batch-4/EC1/p01.jpg?v=20261130172432",
+     "media/batch-4/EC1/p02.jpg?v=20261130172432",
+     "media/batch-4/EC1/p03.jpg?v=20261130172432",
+     "media/batch-4/EC1/p04.jpg?v=20261130172432",
+     "media/batch-4/EC1/p05.jpg?v=20261130172432",
+     "media/batch-4/EC1/p06.jpg?v=20261130172432",
+     "media/batch-4/EC1/p07.jpg?v=20261130172432",
+     "media/batch-4/EC1/p08.jpg?v=20261130172432",
+     "media/batch-4/EC1/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/EC1/tantra-b4-EC1-2026-11-25-ben.pdf?v=20261113224534",
+     "href": "media/batch-4/EC1/tantra-b4-EC1-2026-11-25-ben.pdf?v=20261130172432",
      "name": "tantra-b4-EC1-2026-11-25-ben.pdf",
      "ext": "pdf",
      "bytes": 5292298,
@@ -4999,17 +5005,17 @@ window.STUDIO = {
     "src": "batch-4/EC2",
     "title": "Count Every Sign-Up Once",
     "files": [
-     "media/batch-4/EC2/p01.jpg?v=20261113224534",
-     "media/batch-4/EC2/p02.jpg?v=20261113224534",
-     "media/batch-4/EC2/p03.jpg?v=20261113224534",
-     "media/batch-4/EC2/p04.jpg?v=20261113224534",
-     "media/batch-4/EC2/p05.jpg?v=20261113224534",
-     "media/batch-4/EC2/p06.jpg?v=20261113224534",
-     "media/batch-4/EC2/p07.jpg?v=20261113224534",
-     "media/batch-4/EC2/p08.jpg?v=20261113224534"
+     "media/batch-4/EC2/p01.jpg?v=20261130172432",
+     "media/batch-4/EC2/p02.jpg?v=20261130172432",
+     "media/batch-4/EC2/p03.jpg?v=20261130172432",
+     "media/batch-4/EC2/p04.jpg?v=20261130172432",
+     "media/batch-4/EC2/p05.jpg?v=20261130172432",
+     "media/batch-4/EC2/p06.jpg?v=20261130172432",
+     "media/batch-4/EC2/p07.jpg?v=20261130172432",
+     "media/batch-4/EC2/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/EC2/tantra-b4-EC2-2026-12-02-ben.pdf?v=20261113224534",
+     "href": "media/batch-4/EC2/tantra-b4-EC2-2026-12-02-ben.pdf?v=20261130172432",
      "name": "tantra-b4-EC2-2026-12-02-ben.pdf",
      "ext": "pdf",
      "bytes": 2411302,
@@ -5135,17 +5141,17 @@ window.STUDIO = {
     "src": "batch-4/EC3",
     "title": "Pro AI Prompts for Funnel Pages",
     "files": [
-     "media/batch-4/EC3/p01.jpg?v=20261113224534",
-     "media/batch-4/EC3/p02.jpg?v=20261113224534",
-     "media/batch-4/EC3/p03.jpg?v=20261113224534",
-     "media/batch-4/EC3/p04.jpg?v=20261113224534",
-     "media/batch-4/EC3/p05.jpg?v=20261113224534",
-     "media/batch-4/EC3/p06.jpg?v=20261113224534",
-     "media/batch-4/EC3/p07.jpg?v=20261113224534",
-     "media/batch-4/EC3/p08.jpg?v=20261113224534"
+     "media/batch-4/EC3/p01.jpg?v=20261130172432",
+     "media/batch-4/EC3/p02.jpg?v=20261130172432",
+     "media/batch-4/EC3/p03.jpg?v=20261130172432",
+     "media/batch-4/EC3/p04.jpg?v=20261130172432",
+     "media/batch-4/EC3/p05.jpg?v=20261130172432",
+     "media/batch-4/EC3/p06.jpg?v=20261130172432",
+     "media/batch-4/EC3/p07.jpg?v=20261130172432",
+     "media/batch-4/EC3/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/EC3/tantra-b4-EC3-2026-12-09-ben.pdf?v=20261113224534",
+     "href": "media/batch-4/EC3/tantra-b4-EC3-2026-12-09-ben.pdf?v=20261130172432",
      "name": "tantra-b4-EC3-2026-12-09-ben.pdf",
      "ext": "pdf",
      "bytes": 3304547,
@@ -5273,17 +5279,17 @@ window.STUDIO = {
     "src": "batch-4/EC4",
     "title": "Four Automations Behind a Flat Sign-up Rate",
     "files": [
-     "media/batch-4/EC4/p01.jpg?v=20261113224534",
-     "media/batch-4/EC4/p02.jpg?v=20261113224534",
-     "media/batch-4/EC4/p03.jpg?v=20261113224534",
-     "media/batch-4/EC4/p04.jpg?v=20261113224534",
-     "media/batch-4/EC4/p05.jpg?v=20261113224534",
-     "media/batch-4/EC4/p06.jpg?v=20261113224534",
-     "media/batch-4/EC4/p07.jpg?v=20261113224534",
-     "media/batch-4/EC4/p08.jpg?v=20261113224534"
+     "media/batch-4/EC4/p01.jpg?v=20261130172432",
+     "media/batch-4/EC4/p02.jpg?v=20261130172432",
+     "media/batch-4/EC4/p03.jpg?v=20261130172432",
+     "media/batch-4/EC4/p04.jpg?v=20261130172432",
+     "media/batch-4/EC4/p05.jpg?v=20261130172432",
+     "media/batch-4/EC4/p06.jpg?v=20261130172432",
+     "media/batch-4/EC4/p07.jpg?v=20261130172432",
+     "media/batch-4/EC4/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/EC4/tantra-b4-EC4-2026-12-10-ben.pdf?v=20261113224534",
+     "href": "media/batch-4/EC4/tantra-b4-EC4-2026-12-10-ben.pdf?v=20261130172432",
      "name": "tantra-b4-EC4-2026-12-10-ben.pdf",
      "ext": "pdf",
      "bytes": 3779382,
@@ -5409,20 +5415,20 @@ window.STUDIO = {
     "src": "batch-4/EG3",
     "title": "The Book-a-Call Page (With Case Studies)",
     "files": [
-     "media/batch-4/EG3/poster.jpg?v=20261113224534"
+     "media/batch-4/EG3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261113224534",
+    "video": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261113224534",
+      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261130172432",
       "name": "tantra-b4-EG3-2026-11-24-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 599423
      },
      {
-      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.gif?v=20261113224534",
+      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.gif?v=20261130172432",
       "name": "tantra-b4-EG3-2026-11-24-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -5562,18 +5568,18 @@ window.STUDIO = {
     "src": "batch-4/HC1",
     "title": "5 Traffic Channels You Can Switch On",
     "files": [
-     "media/batch-4/HC1/p01.jpg?v=20261113224534",
-     "media/batch-4/HC1/p02.jpg?v=20261113224534",
-     "media/batch-4/HC1/p03.jpg?v=20261113224534",
-     "media/batch-4/HC1/p04.jpg?v=20261113224534",
-     "media/batch-4/HC1/p05.jpg?v=20261113224534",
-     "media/batch-4/HC1/p06.jpg?v=20261113224534",
-     "media/batch-4/HC1/p07.jpg?v=20261113224534",
-     "media/batch-4/HC1/p08.jpg?v=20261113224534",
-     "media/batch-4/HC1/p09.jpg?v=20261113224534"
+     "media/batch-4/HC1/p01.jpg?v=20261130172432",
+     "media/batch-4/HC1/p02.jpg?v=20261130172432",
+     "media/batch-4/HC1/p03.jpg?v=20261130172432",
+     "media/batch-4/HC1/p04.jpg?v=20261130172432",
+     "media/batch-4/HC1/p05.jpg?v=20261130172432",
+     "media/batch-4/HC1/p06.jpg?v=20261130172432",
+     "media/batch-4/HC1/p07.jpg?v=20261130172432",
+     "media/batch-4/HC1/p08.jpg?v=20261130172432",
+     "media/batch-4/HC1/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/HC1/tantra-b4-HC1-2026-11-25-bhaskar.pdf?v=20261113224534",
+     "href": "media/batch-4/HC1/tantra-b4-HC1-2026-11-25-bhaskar.pdf?v=20261130172432",
      "name": "tantra-b4-HC1-2026-11-25-bhaskar.pdf",
      "ext": "pdf",
      "bytes": 1788365,
@@ -5701,17 +5707,17 @@ window.STUDIO = {
     "src": "batch-4/HC3",
     "title": "The Old vs the New Way to Fill a Sales Calendar",
     "files": [
-     "media/batch-4/HC3/p01.jpg?v=20261113224534",
-     "media/batch-4/HC3/p02.jpg?v=20261113224534",
-     "media/batch-4/HC3/p03.jpg?v=20261113224534",
-     "media/batch-4/HC3/p04.jpg?v=20261113224534",
-     "media/batch-4/HC3/p05.jpg?v=20261113224534",
-     "media/batch-4/HC3/p06.jpg?v=20261113224534",
-     "media/batch-4/HC3/p07.jpg?v=20261113224534",
-     "media/batch-4/HC3/p08.jpg?v=20261113224534"
+     "media/batch-4/HC3/p01.jpg?v=20261130172432",
+     "media/batch-4/HC3/p02.jpg?v=20261130172432",
+     "media/batch-4/HC3/p03.jpg?v=20261130172432",
+     "media/batch-4/HC3/p04.jpg?v=20261130172432",
+     "media/batch-4/HC3/p05.jpg?v=20261130172432",
+     "media/batch-4/HC3/p06.jpg?v=20261130172432",
+     "media/batch-4/HC3/p07.jpg?v=20261130172432",
+     "media/batch-4/HC3/p08.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/HC3/tantra-b4-HC3-2026-12-02-bhaskar.pdf?v=20261113224534",
+     "href": "media/batch-4/HC3/tantra-b4-HC3-2026-12-02-bhaskar.pdf?v=20261130172432",
      "name": "tantra-b4-HC3-2026-12-02-bhaskar.pdf",
      "ext": "pdf",
      "bytes": 1357408,
@@ -5832,20 +5838,20 @@ window.STUDIO = {
     "src": "batch-4/HG1",
     "title": "The Event Countdown Content Calendar",
     "files": [
-     "media/batch-4/HG1/poster.jpg?v=20261113224534"
+     "media/batch-4/HG1/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261113224534",
+    "video": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261113224534",
+      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261130172432",
       "name": "tantra-b4-HG1-2026-11-24-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 349482
      },
      {
-      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.gif?v=20261113224534",
+      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.gif?v=20261130172432",
       "name": "tantra-b4-HG1-2026-11-24-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -5985,20 +5991,20 @@ window.STUDIO = {
     "src": "batch-4/HG2",
     "title": "The Value Equation Scorecard",
     "files": [
-     "media/batch-4/HG2/poster.jpg?v=20261113224534"
+     "media/batch-4/HG2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261113224534",
+    "video": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261113224534",
+      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261130172432",
       "name": "tantra-b4-HG2-2026-11-26-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 350158
      },
      {
-      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.gif?v=20261113224534",
+      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.gif?v=20261130172432",
       "name": "tantra-b4-HG2-2026-11-26-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6139,20 +6145,20 @@ window.STUDIO = {
     "src": "batch-4/HG3",
     "title": "The Offer Ladder Worksheet",
     "files": [
-     "media/batch-4/HG3/poster.jpg?v=20261113224534"
+     "media/batch-4/HG3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261113224534",
+    "video": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261113224534",
+      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261130172432",
       "name": "tantra-b4-HG3-2026-12-01-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 488400
      },
      {
-      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.gif?v=20261113224534",
+      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.gif?v=20261130172432",
       "name": "tantra-b4-HG3-2026-12-01-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6292,20 +6298,20 @@ window.STUDIO = {
     "src": "batch-4/HG6",
     "title": "The 1-in-5 Post and DM Flow",
     "files": [
-     "media/batch-4/HG6/poster.jpg?v=20261113224534"
+     "media/batch-4/HG6/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261113224534",
+    "video": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261113224534",
+      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261130172432",
       "name": "tantra-b4-HG6-2026-12-03-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 421321
      },
      {
-      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.gif?v=20261113224534",
+      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.gif?v=20261130172432",
       "name": "tantra-b4-HG6-2026-12-03-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6444,20 +6450,20 @@ window.STUDIO = {
     "src": "batch-4/NA1",
     "title": "The Calendar Invite Blueprint",
     "files": [
-     "media/batch-4/NA1/poster.jpg?v=20261113224534"
+     "media/batch-4/NA1/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261113224534",
+    "video": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261113224534",
+      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261130172432",
       "name": "tantra-b4-NA1-2026-11-24-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 426301
      },
      {
-      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.gif?v=20261113224534",
+      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.gif?v=20261130172432",
       "name": "tantra-b4-NA1-2026-11-24-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6597,20 +6603,20 @@ window.STUDIO = {
     "src": "batch-4/NA2",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/NA2/poster.jpg?v=20261113224534"
+     "media/batch-4/NA2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261113224534",
+    "video": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261113224534",
+      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261130172432",
       "name": "tantra-b4-NA2-2026-11-26-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 204207
      },
      {
-      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.gif?v=20261113224534",
+      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.gif?v=20261130172432",
       "name": "tantra-b4-NA2-2026-11-26-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6750,20 +6756,20 @@ window.STUDIO = {
     "src": "batch-4/NA3",
     "title": "The Outreach Limits Cheat Sheet",
     "files": [
-     "media/batch-4/NA3/poster.jpg?v=20261113224534"
+     "media/batch-4/NA3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261113224534",
+    "video": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261113224534",
+      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261130172432",
       "name": "tantra-b4-NA3-2026-12-01-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 330050
      },
      {
-      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.gif?v=20261113224534",
+      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.gif?v=20261130172432",
       "name": "tantra-b4-NA3-2026-12-01-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -6902,20 +6908,20 @@ window.STUDIO = {
     "src": "batch-4/NA4",
     "title": "The Omni-Channel Outreach System",
     "files": [
-     "media/batch-4/NA4/poster.jpg?v=20261113224534"
+     "media/batch-4/NA4/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261113224534",
+    "video": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261113224534",
+      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261130172432",
       "name": "tantra-b4-NA4-2026-12-03-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 196316
      },
      {
-      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.gif?v=20261113224534",
+      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.gif?v=20261130172432",
       "name": "tantra-b4-NA4-2026-12-03-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7054,20 +7060,20 @@ window.STUDIO = {
     "src": "batch-4/QA1",
     "title": "The AI Webinar Funnel System",
     "files": [
-     "media/batch-4/QA1/poster.jpg?v=20261113224534"
+     "media/batch-4/QA1/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261113224534",
+    "video": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261113224534",
+      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261130172432",
       "name": "tantra-b4-QA1-2026-11-26-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 394956
      },
      {
-      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.gif?v=20261113224534",
+      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.gif?v=20261130172432",
       "name": "tantra-b4-QA1-2026-11-26-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7207,20 +7213,20 @@ window.STUDIO = {
     "src": "batch-4/QA2",
     "title": "The 13-Day Cold Email Thread",
     "files": [
-     "media/batch-4/QA2/poster.jpg?v=20261113224534"
+     "media/batch-4/QA2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261113224534",
+    "video": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261113224534",
+      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261130172432",
       "name": "tantra-b4-QA2-2026-12-01-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 227655
      },
      {
-      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.gif?v=20261113224534",
+      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.gif?v=20261130172432",
       "name": "tantra-b4-QA2-2026-12-01-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7358,20 +7364,20 @@ window.STUDIO = {
     "src": "batch-4/QA3",
     "title": "The Sales Call System",
     "files": [
-     "media/batch-4/QA3/poster.jpg?v=20261113224534"
+     "media/batch-4/QA3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261113224534",
+    "video": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261113224534",
+      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261130172432",
       "name": "tantra-b4-QA3-2026-12-03-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 403147
      },
      {
-      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.gif?v=20261113224534",
+      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.gif?v=20261130172432",
       "name": "tantra-b4-QA3-2026-12-03-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7511,20 +7517,20 @@ window.STUDIO = {
     "src": "batch-4/QA4",
     "title": "The 20-Customer Persona Scorecard",
     "files": [
-     "media/batch-4/QA4/poster.jpg?v=20261113224534"
+     "media/batch-4/QA4/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261113224534",
+    "video": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261113224534",
+      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261130172432",
       "name": "tantra-b4-QA4-2026-12-08-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 756872
      },
      {
-      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.gif?v=20261113224534",
+      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.gif?v=20261130172432",
       "name": "tantra-b4-QA4-2026-12-08-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -7665,18 +7671,18 @@ window.STUDIO = {
     "src": "batch-4/QC1",
     "title": "6 Pipeline Rules To Stop Deals Going Quiet",
     "files": [
-     "media/batch-4/QC1/p01.jpg?v=20261113224534",
-     "media/batch-4/QC1/p02.jpg?v=20261113224534",
-     "media/batch-4/QC1/p03.jpg?v=20261113224534",
-     "media/batch-4/QC1/p04.jpg?v=20261113224534",
-     "media/batch-4/QC1/p05.jpg?v=20261113224534",
-     "media/batch-4/QC1/p06.jpg?v=20261113224534",
-     "media/batch-4/QC1/p07.jpg?v=20261113224534",
-     "media/batch-4/QC1/p08.jpg?v=20261113224534",
-     "media/batch-4/QC1/p09.jpg?v=20261113224534"
+     "media/batch-4/QC1/p01.jpg?v=20261130172432",
+     "media/batch-4/QC1/p02.jpg?v=20261130172432",
+     "media/batch-4/QC1/p03.jpg?v=20261130172432",
+     "media/batch-4/QC1/p04.jpg?v=20261130172432",
+     "media/batch-4/QC1/p05.jpg?v=20261130172432",
+     "media/batch-4/QC1/p06.jpg?v=20261130172432",
+     "media/batch-4/QC1/p07.jpg?v=20261130172432",
+     "media/batch-4/QC1/p08.jpg?v=20261130172432",
+     "media/batch-4/QC1/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/QC1/tantra-b4-QC1-2026-11-25-aquila.pdf?v=20261113224534",
+     "href": "media/batch-4/QC1/tantra-b4-QC1-2026-11-25-aquila.pdf?v=20261130172432",
      "name": "tantra-b4-QC1-2026-11-25-aquila.pdf",
      "ext": "pdf",
      "bytes": 1754700,
@@ -7803,18 +7809,18 @@ window.STUDIO = {
     "src": "batch-4/QC3",
     "title": "7 Things To Do In The First 48 Hours After A Client Pays",
     "files": [
-     "media/batch-4/QC3/p01.jpg?v=20261113224534",
-     "media/batch-4/QC3/p02.jpg?v=20261113224534",
-     "media/batch-4/QC3/p03.jpg?v=20261113224534",
-     "media/batch-4/QC3/p04.jpg?v=20261113224534",
-     "media/batch-4/QC3/p05.jpg?v=20261113224534",
-     "media/batch-4/QC3/p06.jpg?v=20261113224534",
-     "media/batch-4/QC3/p07.jpg?v=20261113224534",
-     "media/batch-4/QC3/p08.jpg?v=20261113224534",
-     "media/batch-4/QC3/p09.jpg?v=20261113224534"
+     "media/batch-4/QC3/p01.jpg?v=20261130172432",
+     "media/batch-4/QC3/p02.jpg?v=20261130172432",
+     "media/batch-4/QC3/p03.jpg?v=20261130172432",
+     "media/batch-4/QC3/p04.jpg?v=20261130172432",
+     "media/batch-4/QC3/p05.jpg?v=20261130172432",
+     "media/batch-4/QC3/p06.jpg?v=20261130172432",
+     "media/batch-4/QC3/p07.jpg?v=20261130172432",
+     "media/batch-4/QC3/p08.jpg?v=20261130172432",
+     "media/batch-4/QC3/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/QC3/tantra-b4-QC3-2026-12-02-aquila.pdf?v=20261113224534",
+     "href": "media/batch-4/QC3/tantra-b4-QC3-2026-12-02-aquila.pdf?v=20261130172432",
      "name": "tantra-b4-QC3-2026-12-02-aquila.pdf",
      "ext": "pdf",
      "bytes": 1825386,
@@ -7938,18 +7944,18 @@ window.STUDIO = {
     "src": "batch-4/QC4",
     "title": "Two Types Of Automated Funnels: Autopilot And Assisted",
     "files": [
-     "media/batch-4/QC4/p01.jpg?v=20261113224534",
-     "media/batch-4/QC4/p02.jpg?v=20261113224534",
-     "media/batch-4/QC4/p03.jpg?v=20261113224534",
-     "media/batch-4/QC4/p04.jpg?v=20261113224534",
-     "media/batch-4/QC4/p05.jpg?v=20261113224534",
-     "media/batch-4/QC4/p06.jpg?v=20261113224534",
-     "media/batch-4/QC4/p07.jpg?v=20261113224534",
-     "media/batch-4/QC4/p08.jpg?v=20261113224534",
-     "media/batch-4/QC4/p09.jpg?v=20261113224534"
+     "media/batch-4/QC4/p01.jpg?v=20261130172432",
+     "media/batch-4/QC4/p02.jpg?v=20261130172432",
+     "media/batch-4/QC4/p03.jpg?v=20261130172432",
+     "media/batch-4/QC4/p04.jpg?v=20261130172432",
+     "media/batch-4/QC4/p05.jpg?v=20261130172432",
+     "media/batch-4/QC4/p06.jpg?v=20261130172432",
+     "media/batch-4/QC4/p07.jpg?v=20261130172432",
+     "media/batch-4/QC4/p08.jpg?v=20261130172432",
+     "media/batch-4/QC4/p09.jpg?v=20261130172432"
     ],
     "download": {
-     "href": "media/batch-4/QC4/tantra-b4-QC4-2026-12-09-aquila.pdf?v=20261113224534",
+     "href": "media/batch-4/QC4/tantra-b4-QC4-2026-12-09-aquila.pdf?v=20261130172432",
      "name": "tantra-b4-QC4-2026-12-09-aquila.pdf",
      "ext": "pdf",
      "bytes": 1949334,
@@ -8073,20 +8079,20 @@ window.STUDIO = {
     "src": "batch-4/QG5",
     "title": "The 7-Day Proposal Follow-Up",
     "files": [
-     "media/batch-4/QG5/poster.jpg?v=20261113224534"
+     "media/batch-4/QG5/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261113224534",
+    "video": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261113224534",
+      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261130172432",
       "name": "tantra-b4-QG5-2026-11-24-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 330702
      },
      {
-      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.gif?v=20261113224534",
+      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.gif?v=20261130172432",
       "name": "tantra-b4-QG5-2026-11-24-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8227,20 +8233,20 @@ window.STUDIO = {
     "src": "batch-4/RA1",
     "title": "The Clean Domain Sending Checklist",
     "files": [
-     "media/batch-4/RA1/poster.jpg?v=20261113224534"
+     "media/batch-4/RA1/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261113224534",
+    "video": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261113224534",
+      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261130172432",
       "name": "tantra-b4-RA1-2026-11-26-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 290264
      },
      {
-      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.gif?v=20261113224534",
+      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.gif?v=20261130172432",
       "name": "tantra-b4-RA1-2026-11-26-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8379,20 +8385,20 @@ window.STUDIO = {
     "src": "batch-4/RA2",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/RA2/poster.jpg?v=20261113224534"
+     "media/batch-4/RA2/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261113224534",
+    "video": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261113224534",
+      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261130172432",
       "name": "tantra-b4-RA2-2026-12-01-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 232347
      },
      {
-      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.gif?v=20261113224534",
+      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.gif?v=20261130172432",
       "name": "tantra-b4-RA2-2026-12-01-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8532,20 +8538,20 @@ window.STUDIO = {
     "src": "batch-4/RA3",
     "title": "The Claude Funnel Prompt Pack",
     "files": [
-     "media/batch-4/RA3/poster.jpg?v=20261113224534"
+     "media/batch-4/RA3/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261113224534",
+    "video": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261113224534",
+      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261130172432",
       "name": "tantra-b4-RA3-2026-12-03-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 262898
      },
      {
-      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.gif?v=20261113224534",
+      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.gif?v=20261130172432",
       "name": "tantra-b4-RA3-2026-12-03-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8682,20 +8688,20 @@ window.STUDIO = {
     "src": "batch-4/RA4",
     "title": "The 9-Block Registration Page Blueprint",
     "files": [
-     "media/batch-4/RA4/poster.jpg?v=20261113224534"
+     "media/batch-4/RA4/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261113224534",
+    "video": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261113224534",
+      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261130172432",
       "name": "tantra-b4-RA4-2026-12-08-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 336335
      },
      {
-      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.gif?v=20261113224534",
+      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.gif?v=20261130172432",
       "name": "tantra-b4-RA4-2026-12-08-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8834,20 +8840,20 @@ window.STUDIO = {
     "src": "batch-4/RG6",
     "title": "The Segment Map",
     "files": [
-     "media/batch-4/RG6/poster.jpg?v=20261113224534"
+     "media/batch-4/RG6/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261113224534",
+    "video": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261113224534",
+      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261130172432",
       "name": "tantra-b4-RG6-2026-11-24-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 639220
      },
      {
-      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.gif?v=20261113224534",
+      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.gif?v=20261130172432",
       "name": "tantra-b4-RG6-2026-11-24-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -8987,20 +8993,20 @@ window.STUDIO = {
     "src": "batch-5/AG7",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-5/AG7/poster.jpg?v=20261113224534"
+     "media/batch-5/AG7/poster.jpg?v=20261130172432"
     ],
-    "video": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261113224534",
+    "video": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261130172432",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261113224534",
+      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261130172432",
       "name": "tantra-b5-AG7-2026-12-01-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 742058
      },
      {
-      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.gif?v=20261113224534",
+      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.gif?v=20261130172432",
       "name": "tantra-b5-AG7-2026-12-01-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -9121,6 +9127,927 @@ window.STUDIO = {
      "by": "adi",
      "tone": "reply",
      "text": "That's the whole design. It drafts, sorts and queues all day. Sending waits for a person, every time.",
+     "reply_to": 8
+    }
+   ]
+  },
+  {
+   "id": "CMA",
+   "batch": "7",
+   "profile": "adi",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "cta": "",
+   "date": "2026-11-30",
+   "short": "One AI writes to every buyer on four channels",
+   "pillar": "Reach every buyer",
+   "idea": "Tantra's omni-channel outreach: one AI personalises every cold email, calendar invite, LinkedIn note and WhatsApp follow-up for each prospect, from one platform; Cyber Monday 50% off today.",
+   "format": "Image · animated GIF",
+   "sample": {
+    "id": "AV07",
+    "creator": "Alex Vacca",
+    "what": "Radial hub-and-spoke on a true dark radial: orange orchestration node with dotted rings, colour-keyed cards orbiting it with numbered badges, real app icons, condensed caps headline with a lilac highlight box; rebuilt with Tantra at the centre, four iOS app icons and the AI-written message for one example prospect typing into each card",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477660633325469696"
+   },
+   "copy_basis": "AV07 template: a one-line claim, a numbered list where each item is 'NN | channel' plus what it does, a short close; adapted to four channels and the Cyber Monday offer",
+   "media": {
+    "type": "video",
+    "src": "batch-7/CMA",
+    "title": "One AI, four channels",
+    "gif_first": true,
+    "files": [
+     "media/batch-7/CMA/poster.jpg?v=20261130172432"
+    ],
+    "video": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261130172432",
+    "tall": false,
+    "sets": [
+     {
+      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261130172432",
+      "name": "tantra-b7-CMA-2026-11-30-adi.gif",
+      "ext": "gif",
+      "label": "Download GIF",
+      "bytes": 4864628
+     },
+     {
+      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261130172432",
+      "name": "tantra-b7-CMA-2026-11-30-adi.mp4",
+      "ext": "mp4",
+      "label": "Download MP4",
+      "bytes": 1193905
+     }
+    ]
+   },
+   "text": "One AI now writes to every buyer on four channels.\nEmail, calendar invites, LinkedIn and WhatsApp. Each message written for one person.\n⠀\nTwo years ago I ran our outreach on four API providers, a few Make automations and a Google Sheet. It took 72 hours to go live and another week before we could even read the replies.\n⠀\nNow it all runs from one place. Here is what one prospect gets:\n⠀\n01 | Cold email\nThe AI writes the subject and the body for them.\nTheir company, their role, the reason you're writing.\n⠀\n02 | Calendar invite\nThe title and description are written for their week,\nso it lands in their calendar, not in a pile.\n⠀\n03 | LinkedIn\nThe connection note and the follow-up,\nfrom your own account, at a safe daily pace.\n⠀\n04 | WhatsApp\nThe follow-up after the conversation starts,\nfrom your own number. No Business API.\n⠀\nA reply on any channel stops every other step.\nNobody hears from you twice.\n⠀\nIt's Cyber Monday, so today only we're opening Tantra at 50% off.\n⠀\nWhich channel would you switch on first?",
+   "first_comment": "Comment OMNI and I'll DM you today's Cyber Monday link: 50% off until midnight. You get AI-written cold emails and calendar invites, LinkedIn and WhatsApp steps from your own accounts, and every reply in one inbox. Not connected yet? I'll send a request first.",
+   "sources": [
+    "content/corpus/facts.md: BL-10, PR-01, PR-10, PR-13",
+    "usetantra.com (channels and pricing, read 30 Nov 2026)"
+   ],
+   "numbers_for_signoff": [
+    "AI writing on the LinkedIn and WhatsApp steps: facts.md PR-10 says those steps use templates, merge tags and spintax (AI covers email and calendar). Your brief says AI personalised on all four, so the asset and copy say that. Confirm before posting.",
+    "72 hours to go live, another week to read replies (BL-10)",
+    "50% off Tantra today only: confirm the checkout price and whether it is the first month or longer"
+   ],
+   "flags": [
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. The discount itself must exist at checkout before the first post goes out: usetantra.com/pricing has no Cyber Monday price yet (see the batch note).",
+    "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
+    "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
+    "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
+    "Matched sample AV07 is unused by every profile (taxonomy.py unused), so no animated sample from earlier batches is reused."
+   ],
+   "visual_label": "On the asset (animated GIF)",
+   "visual_copy": [
+    "Kicker: TANTRA · AI OUTREACH; Cyber Monday mark: 50% OFF with a live 24h clock",
+    "One AI. Four channels. Every message personal.",
+    "Email, calendar invites, LinkedIn and WhatsApp. One platform.",
+    "Centre: Tantra node; example prospect Priya Raman, VP Sales, Northwind (fictional)",
+    "Cards 01 to 04: Gmail, Google Calendar, LinkedIn, WhatsApp, each with the AI-written message typing in, personal parts highlighted, 'AI WRITTEN'",
+    "CTA: Comment OMNI for 50% off today"
+   ],
+   "resource": {
+    "name": "Tantra at 50% off (Cyber Monday)",
+    "keyword": "OMNI",
+    "what": "The Cyber Monday offer link, tracked per post in the CRM",
+    "url": "https://webinar.sellwithtantra.com/go/cm-omni",
+    "preview": "https://usetantra.com/pricing",
+    "noframe": true
+   },
+   "dm": {
+    "message": "Hi {first_name}, thanks for commenting OMNI.\n\nHere's your Cyber Monday link, Tantra at 50% off, today only:\nhttps://webinar.sellwithtantra.com/go/cm-omni\n\nInside: cold email from your own mailboxes, AI-written calendar invites, LinkedIn invites and messages from your own account, WhatsApp from your own number (no Business API), and one inbox for every reply.\n\nThe price is only live until midnight. Want me to walk you through the setup on a 15 minute call first?\n\nAdithya",
+    "connect": "Hi {first_name}, you commented OMNI on my post. Connecting so I can send you the Cyber Monday link (Tantra at 50% off, today only). Adithya",
+    "email_subject": "Your Cyber Monday link (50% off, today)",
+    "email_body": "Hi {first_name},\n\nYou commented OMNI on my LinkedIn post today:\n[POST LINK]\n\nHere's the link, Tantra at 50% off for Cyber Monday:\nhttps://webinar.sellwithtantra.com/go/cm-omni\n\nInside: cold email from your own mailboxes, AI-written calendar invites, LinkedIn invites and messages from your own account, WhatsApp from your own number (no Business API), and one inbox for every reply.\n\nThe 50% price ends at midnight tonight. If you'd like a hand setting it up, reply to this email and I'll book you a short call.\n\nAdithya\n\nP.S. You're getting this because you asked for it in the comments. If you'd rather not hear from me again, reply \"no\" and that's final.",
+    "likers": "Hi {first_name}, thanks for the like on my post today. Quick one: it's Cyber Monday and we've opened Tantra at 50% off until midnight.\n\nIf outreach on email, LinkedIn, calendar invites or WhatsApp is on your list for next quarter, here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-omni\n\nNo pressure at all. Happy to answer anything here.\n\nAdithya",
+    "commenters": "Hi {first_name}, thanks for your comment on my post, I replied there too.\n\nSince you're thinking about this: today is Cyber Monday and Tantra is 50% off until midnight. Here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-omni\n\nIf it's useful, reply with how you run outreach today and I'll tell you honestly whether it fits.\n\nAdithya"
+   },
+   "key": "b7-CMA",
+   "team_comments": [
+    {
+     "by": "aquila",
+     "tone": "positive",
+     "text": "The line that matters for me is \"a reply on any channel stops every other step\". That's the part people get wrong when they glue four tools together.",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Exactly. In the old setup a prospect could reply on LinkedIn and still get our day 6 email. That alone was worth rebuilding for.",
+     "reply_to": 0
+    },
+    {
+     "by": "bharath",
+     "tone": "question",
+     "text": "When the AI writes the calendar invite, does it use the same notes as the email, or does each channel get its own context? I'm asking because the invite has far less room, and a long description would just get ignored.",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Same notes for the person, Bharath, so the invite and the email tell one story. Each channel just gets its own length and tone.",
+     "reply_to": 2
+    },
+    {
+     "by": "bhaskar",
+     "tone": "differs",
+     "text": "I'd still start most teams on email plus LinkedIn only. Four channels on day one is a lot to manage 🙂",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Fair, and that's how I'd set up most teams too. The point is they're in one place when you're ready, not four tools to stitch later.",
+     "reply_to": 4
+    },
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "Would be worth showing the WhatsApp step only fires after a real conversation starts. People hear \"WhatsApp\" and picture spam.",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Good call. That's how we run it: WhatsApp follows a conversation, it doesn't open one. I'll make that clearer in the replies.",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "I remember those Google Sheets 😅",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "We all do. Never again.",
+     "reply_to": 8
+    }
+   ]
+  },
+  {
+   "id": "CME",
+   "batch": "7",
+   "profile": "ben",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "13:30",
+   "cta": "",
+   "date": "2026-11-30",
+   "short": "Everything in Tantra, half price for 24 hours",
+   "pillar": "Reach every buyer",
+   "idea": "The Cyber Monday roundup: every channel in Tantra (cold email, calendar invites, LinkedIn, WhatsApp, webinars, one inbox) at 50% off for 24 hours, per company, not per seat.",
+   "format": "Image · animated GIF",
+   "sample": {
+    "id": "BD01",
+    "creator": "Bhaskar D.",
+    "what": "Cream canvas, navy header bar with a page counter, heavy navy caps title, eyebrow and bold subtitle, grid of cards with numbered circles alternating teal and orange, real logos in native colours, green-check pros, progress dashes, navy footer with the author; rebuilt as six capability cards counting 01 to 06, then the Pro price $99 struck to $49.50 and a 24-dash countdown",
+    "url": "https://www.linkedin.com/posts/bkp31415_activity-7521541875741392896-qUOQ"
+   },
+   "copy_basis": "BD01 template: a 'N things, what each gives you' overview, one line per item, the honest cost line, the close; adapted to the six capabilities and the offer",
+   "media": {
+    "type": "video",
+    "src": "batch-7/CME",
+    "title": "Everything in Tantra, 50% off",
+    "gif_first": true,
+    "files": [
+     "media/batch-7/CME/poster.jpg?v=20261130172432"
+    ],
+    "video": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261130172432",
+    "tall": false,
+    "sets": [
+     {
+      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261130172432",
+      "name": "tantra-b7-CME-2026-11-30-ben.gif",
+      "ext": "gif",
+      "label": "Download GIF",
+      "bytes": 1133276
+     },
+     {
+      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261130172432",
+      "name": "tantra-b7-CME-2026-11-30-ben.mp4",
+      "ext": "mp4",
+      "label": "Download MP4",
+      "bytes": 578520
+     }
+    ]
+   },
+   "text": "Six outreach tools, one bill, half price.\nFor the next 24 hours, Tantra is 50% off.\n⠀\nI build the pages, forms and tracking behind our funnels. The question I get most is \"which tools do I need?\"\n⠀\nHere's everything one account covers:\n⠀\n01 Cold email: sequences from your own mailboxes, subject and body written by AI\n02 Calendar invites: Google Calendar campaigns, personalised per guest, every RSVP tracked\n03 LinkedIn: visits, invites and messages from your own account, paced per day\n04 WhatsApp: your own number linked by QR, no Business API\n05 Webinars: invites tied to registration and attendance, synced with Zoom\n06 One inbox: every reply from every channel in one queue, and a reply stops the sequence\n⠀\nPriced per company, not per seat. Unlimited mailboxes and contacts on every plan.\n⠀\nPro is normally $99 a month. Today it's $49.50.\n⠀\nTest it yourself before the clock runs out.",
+   "first_comment": "Comment CYBER and I'll DM you the link: Pro at 50% off, today only. One account covers cold email, AI calendar invites, LinkedIn, WhatsApp from your own number, webinar tracking and one inbox for every reply, priced per company. Not connected? I'll send a request first.",
+   "sources": [
+    "usetantra.com and usetantra.com/pricing (read 30 Nov 2026): Pro $99/month, per company, unlimited mailboxes and contacts, calendar campaigns in every plan",
+    "content/corpus/facts.md: PR-01, PR-13"
+   ],
+   "numbers_for_signoff": [
+    "Pro $99 to $49.50 a month: confirm the discounted price at checkout and how long it lasts (first month, first year or for life)",
+    "Unlimited mailboxes and contacts on every plan (usetantra.com/pricing)"
+   ],
+   "flags": [
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. The discount itself must exist at checkout before the first post goes out: usetantra.com/pricing has no Cyber Monday price yet (see the batch note).",
+    "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
+    "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
+    "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
+    "Matched sample BD01 is unused by every profile (taxonomy.py unused), so no animated sample from earlier batches is reused."
+   ],
+   "visual_label": "On the asset (animated GIF)",
+   "visual_copy": [
+    "Navy bar: TANTRA · AI OUTREACH, page counter 01 to 06 / 06, Cyber Monday clock",
+    "Eyebrow: CYBER MONDAY · 30 NOV 2026 · 24 HOURS; title: Everything in Tantra; Half price. Today only.",
+    "Six cards with iOS icons: Cold email, Calendar invites, LinkedIn, WhatsApp, Webinars (Zoom), One inbox, each with a green-check line",
+    "Price card: TANTRA PRO · PER COMPANY, NOT PER SEAT; $99 struck, $49.50 / month, 50% OFF, ENDS IN countdown dashes",
+    "Footer: Comment CYBER for 50% off (Ben's photo)"
+   ],
+   "resource": {
+    "name": "Tantra at 50% off (Cyber Monday)",
+    "keyword": "CYBER",
+    "what": "The Cyber Monday offer link, tracked per post in the CRM",
+    "url": "https://webinar.sellwithtantra.com/go/cm-cyber",
+    "preview": "https://usetantra.com/pricing",
+    "noframe": true
+   },
+   "dm": {
+    "message": "Hi {first_name}, thanks for commenting CYBER.\n\nHere's your Cyber Monday link, Tantra at 50% off, today only:\nhttps://webinar.sellwithtantra.com/go/cm-cyber\n\nOne account covers cold email, AI-written calendar invites, LinkedIn, WhatsApp from your own number (no Business API), webinar tracking with Zoom, and one inbox for every reply. Priced per company, not per seat.\n\nThe price is only live until midnight. Want me to walk you through the setup on a 15 minute call first?\n\nBen",
+    "connect": "Hi {first_name}, you commented CYBER on my post. Connecting so I can send you the Cyber Monday link (Tantra at 50% off, today only). Ben",
+    "email_subject": "Your Cyber Monday link (50% off, today)",
+    "email_body": "Hi {first_name},\n\nYou commented CYBER on my LinkedIn post today:\n[POST LINK]\n\nHere's the link, Tantra at 50% off for Cyber Monday:\nhttps://webinar.sellwithtantra.com/go/cm-cyber\n\nOne account covers cold email, AI-written calendar invites, LinkedIn, WhatsApp from your own number (no Business API), webinar tracking with Zoom, and one inbox for every reply. Priced per company, not per seat.\n\nThe 50% price ends at midnight tonight. If you'd like a hand setting it up, reply to this email and I'll book you a short call.\n\nBen\n\nP.S. You're getting this because you asked for it in the comments. If you'd rather not hear from me again, reply \"no\" and that's final.",
+    "likers": "Hi {first_name}, thanks for the like on my post today. Quick one: it's Cyber Monday and we've opened Tantra at 50% off until midnight.\n\nIf outreach on email, LinkedIn, calendar invites or WhatsApp is on your list for next quarter, here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-cyber\n\nNo pressure at all. Happy to answer anything here.\n\nBen",
+    "commenters": "Hi {first_name}, thanks for your comment on my post, I replied there too.\n\nSince you're thinking about this: today is Cyber Monday and Tantra is 50% off until midnight. Here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-cyber\n\nIf it's useful, reply with how you run outreach today and I'll tell you honestly whether it fits.\n\nBen"
+   },
+   "key": "b7-CME",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "Per company, not per seat. That's the line that matters for growing teams.",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "That's what I hear most from founders too. Adding a teammate, a mailbox or another thousand contacts shouldn't change the bill, so we priced it per company from day one.",
+     "reply_to": 0
+    },
+    {
+     "by": "bhaskar",
+     "tone": "question",
+     "text": "Does the inbox pull in replies from LinkedIn and WhatsApp too, or only email?",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "All of them, Bhaskar. Every channel's replies land in the same queue.",
+     "reply_to": 2
+    },
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "I'd mention that calendar invites are included in every plan. Most people I speak to assume that's a paid add-on, because every other tool they've tried charges extra for anything beyond email 👀",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "Good point. They're in every plan, not sold separately. Adding that to my replies.",
+     "reply_to": 4
+    },
+    {
+     "by": "aquila",
+     "tone": "differs",
+     "text": "Six channels is a lot for a small team. I'd tell people to start with two and grow.",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "Agreed, Aquila. Start with email and LinkedIn. The rest is there when you're ready, at no extra cost.",
+     "reply_to": 6
+    },
+    {
+     "by": "bharath",
+     "tone": "positive",
+     "text": "Webinar attendance synced back from Zoom saves so much manual work.",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "No exports, ever. Love it 🙌",
+     "reply_to": 8
+    }
+   ]
+  },
+  {
+   "id": "CMH",
+   "batch": "7",
+   "profile": "bhaskar",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "12:30",
+   "cta": "",
+   "date": "2026-11-30",
+   "short": "The $99 RevOps Playbook, free with Tantra today",
+   "pillar": "Fill the webinar",
+   "idea": "The $1MN+ B2B RevOps Playbook (the Enterprise webinar bonus) normally sells for $99; on Cyber Monday everyone who joins Tantra gets it free, on top of 50% off.",
+   "format": "Image · animated GIF",
+   "sample": {
+    "id": "NJ04",
+    "creator": "Nelbin Joseph",
+    "what": "Landscape 'leaked file' costume: tan desk, manila folder with filename tab and LEAKED pill, serif title, paper-clipped hero card with a big number and a donut, three stat cards with sparkline bars, a rubber stamp, espresso footer bar with a rust keyword pill; rebuilt as revops-playbook.pdf with $99 counting up, struck to $0, and a FREE · CYBER MONDAY stamp",
+    "url": "https://www.linkedin.com/posts/nelbin-xav_okay-i-probably-shouldnt-be-leaking-this-activity-7521088186891292672-dU68"
+   },
+   "copy_basis": "NJ04 template: the 'I probably shouldn't be sharing this' opener, what is inside in counted chunks, the catch, the comment close; adapted to the playbook bonus",
+   "media": {
+    "type": "video",
+    "src": "batch-7/CMH",
+    "title": "The RevOps Playbook, free today",
+    "gif_first": true,
+    "files": [
+     "media/batch-7/CMH/poster.jpg?v=20261130172432"
+    ],
+    "video": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261130172432",
+    "tall": false,
+    "sets": [
+     {
+      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261130172432",
+      "name": "tantra-b7-CMH-2026-11-30-bhaskar.gif",
+      "ext": "gif",
+      "label": "Download GIF",
+      "bytes": 723686
+     },
+     {
+      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261130172432",
+      "name": "tantra-b7-CMH-2026-11-30-bhaskar.mp4",
+      "ext": "mp4",
+      "label": "Download MP4",
+      "bytes": 330009
+     }
+    ]
+   },
+   "text": "I probably shouldn't be giving this away.\nWe sell our RevOps Playbook for $99. Today it's free.\n⠀\nIt's the playbook behind the webinar funnels we build, written out stage by stage, so you can build one with any AI.\n⠀\nWhat's inside:\n⠀\n6 stages\nFrom traffic to revenue, with the one equation that ties them together.\n⠀\n8 funnels\nThe live session, the workshop, the challenge, the call and more. Pick the one that fits your offer.\n⠀\n8 decisions\nThe choices every page, email and invite depends on, made once before you build.\n⠀\nPlus the setup, the launch, and how to find and fix the one weakest step.\n⠀\nThe catch: it's a bonus for everyone who joins Tantra on Cyber Monday. And the platform itself is 50% off today only.\n⠀\nSo you get the platform at half price and the playbook that tells you what to build with it.\n⠀\nPS. Don't DM me asking for it. Everything is in the card 👇",
+   "first_comment": "Comment PLAYBOOK and I'll DM you two things: the Cyber Monday link (50% off, today only) and the $1MN+ B2B RevOps Playbook, free once you join. 6 stages, 8 funnels and the 8 decisions every page and invite depends on. Not connected? I'll send a request first.",
+   "sources": [
+    "~/tantra-enterprise-webinar/deliverables/33-bonus-books (content/playbook: 6 stages, 8 funnels, 8 decisions)",
+    "Adi's brief 30 Nov 2026: sells for $99, free on Cyber Monday with Tantra"
+   ],
+   "numbers_for_signoff": [
+    "$99 list price for the playbook (your brief)",
+    "Free only for people who join Tantra on Cyber Monday: the DM sends the playbook link and asks them to reply DONE for the password, so the password never sits in a public message. Change if you want it sent straight away.",
+    "The playbook page is password gated (bonuses.sellwithtantra.com); the same bonus and link as the Enterprise webinar, now behind the tracked link cm-playbook"
+   ],
+   "flags": [
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. The discount itself must exist at checkout before the first post goes out: usetantra.com/pricing has no Cyber Monday price yet (see the batch note).",
+    "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
+    "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
+    "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
+    "Matched sample NJ04 is unused by every profile (taxonomy.py unused), so no animated sample from earlier batches is reused."
+   ],
+   "visual_label": "On the asset (animated GIF)",
+   "visual_copy": [
+    "Folder tab: revops-playbook.pdf, LEAKED pill",
+    "Title: The $1MN+ B2B RevOps Playbook; The playbook behind our webinar funnels, every stage written out; runs on: Google Calendar, Gmail, LinkedIn, WhatsApp, Zoom icons",
+    "Hero card: 01 · WHAT IT SELLS FOR; $99 counts up, is struck, $0 appears; stamp FREE · CYBER MONDAY · WITH TANTRA; donut: Free with Tantra today / Every chapter, every template / Nothing held back",
+    "Cards: 6 Stages, 8 Funnels, 8 Decisions",
+    "Footer: Comment PLAYBOOK to get it free; Cyber Monday 50% off clock"
+   ],
+   "resource": {
+    "name": "The $1MN+ B2B RevOps Playbook",
+    "keyword": "PLAYBOOK",
+    "what": "The Enterprise webinar bonus playbook, behind its password, sent through the tracked link https://webinar.sellwithtantra.com/go/cm-playbook",
+    "url": "https://webinar.sellwithtantra.com/go/cm-playbook",
+    "preview": "https://bonuses.sellwithtantra.com/playbook/",
+    "noframe": true
+   },
+   "dm": {
+    "message": "Hi {first_name}, thanks for commenting PLAYBOOK.\n\nHere's your Cyber Monday link, Tantra at 50% off, today only:\nhttps://webinar.sellwithtantra.com/go/cm-join-playbook\n\nJoin Tantra with that link and the $1MN+ B2B RevOps Playbook is yours free (it sells for $99): 6 stages, 8 funnels and the 8 decisions every page, email and invite depends on.\n\nThe playbook lives here:\nhttps://webinar.sellwithtantra.com/go/cm-playbook\nReply DONE once your Tantra account is live and I'll send you the password to open it.\n\nThe price is only live until midnight. Want me to walk you through the setup on a 15 minute call first?\n\nBhaskar",
+    "connect": "Hi {first_name}, you commented PLAYBOOK on my post. Connecting so I can send you the Cyber Monday link (Tantra at 50% off, today only). Bhaskar",
+    "email_subject": "Your RevOps Playbook (free with Tantra today)",
+    "email_body": "Hi {first_name},\n\nYou commented PLAYBOOK on my LinkedIn post today:\n[POST LINK]\n\nHere's the link, Tantra at 50% off for Cyber Monday:\nhttps://webinar.sellwithtantra.com/go/cm-join-playbook\n\nJoin Tantra with that link and the $1MN+ B2B RevOps Playbook is yours free (it sells for $99): 6 stages, 8 funnels and the 8 decisions every page, email and invite depends on.\n\nThe playbook lives here:\nhttps://webinar.sellwithtantra.com/go/cm-playbook\nReply DONE once your account is live and I'll send you the password to open it.\n\nThe 50% price ends at midnight tonight. If you'd like a hand setting it up, reply to this email and I'll book you a short call.\n\nBhaskar\n\nP.S. You're getting this because you asked for it in the comments. If you'd rather not hear from me again, reply \"no\" and that's final.",
+    "likers": "Hi {first_name}, thanks for the like on my post today. Quick one: it's Cyber Monday and we've opened Tantra at 50% off until midnight.\n\nIf outreach on email, LinkedIn, calendar invites or WhatsApp is on your list for next quarter, here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-join-playbook\n\nNo pressure at all. Happy to answer anything here.\n\nBhaskar",
+    "commenters": "Hi {first_name}, thanks for your comment on my post, I replied there too.\n\nSince you're thinking about this: today is Cyber Monday and Tantra is 50% off until midnight. Here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-join-playbook\n\nIf it's useful, reply with how you run outreach today and I'll tell you honestly whether it fits.\n\nBhaskar"
+   },
+   "key": "b7-CMH",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "The 8 decisions chapter is the one I'd read first. Most funnels break before anyone writes a page.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Agreed. Make those 8 calls once and every page, email and invite gets easier to write.",
+     "reply_to": 0
+    },
+    {
+     "by": "nelbin",
+     "tone": "question",
+     "text": "Is it built around webinars only, or does it cover the other funnels too? Most of the teams I work with run a call funnel or a workshop, and they always ask whether a playbook like this applies to them.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "All 8, Nelbin: the live session, the workshop, the call, the challenge, the community, social, the launch and the reverse squeeze.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "Would add that it works with any AI, not only one tool. That lowers the bar for a lot of people.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Good shout. It's written so you can build with whatever AI you already use.",
+     "reply_to": 4
+    },
+    {
+     "by": "bharath",
+     "tone": "differs",
+     "text": "Giving away a $99 product feels risky. Won't it make people expect everything free?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "I see it the other way, Bharath. It's a thank you for joining, not a freebie for everyone. The people who use it are the ones who build 🙌",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "The weakest-step chapter is gold 🔥",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "That chapter has saved more launches than any template.",
+     "reply_to": 8
+    }
+   ]
+  },
+  {
+   "id": "CMN",
+   "batch": "7",
+   "profile": "nelbin",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "11:30",
+   "cta": "",
+   "date": "2026-11-30",
+   "short": "How we reached 99,859 people for one webinar",
+   "pillar": "Fill the webinar",
+   "idea": "How we fill a webinar: for one client webinar we reached 99,859 people, 98,000 of them by calendar invite, and the same stack (calendar invites, cold email, LinkedIn invites, WhatsApp reminders) runs in Tantra.",
+   "format": "Image · animated GIF",
+   "sample": {
+    "id": "AV23",
+    "creator": "Alex Vacca",
+    "what": "Black base, cream condensed caps headline with the key phrase in a rotated red highlight box, small-caps kicker, left rail gradient pyramid with stat tiles, right column of tier cards with a three-column grid and coloured edge bars, bottom four-step row, source microtext, footer avatar; rebuilt as the webinar funnel (reached, registered, live, calls) and the four channels as tiers",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7469688609705467904"
+   },
+   "copy_basis": "AV23 template: a 'stop doing X' style claim with a hard number, the tiers explained one by one, a short rollout, a close; adapted to filling a webinar",
+   "media": {
+    "type": "video",
+    "src": "batch-7/CMN",
+    "title": "99,859 reached for one webinar",
+    "gif_first": true,
+    "files": [
+     "media/batch-7/CMN/poster.jpg?v=20261130172432"
+    ],
+    "video": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261130172432",
+    "tall": false,
+    "sets": [
+     {
+      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261130172432",
+      "name": "tantra-b7-CMN-2026-11-30-nelbin.gif",
+      "ext": "gif",
+      "label": "Download GIF",
+      "bytes": 1270345
+     },
+     {
+      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261130172432",
+      "name": "tantra-b7-CMN-2026-11-30-nelbin.mp4",
+      "ext": "mp4",
+      "label": "Download MP4",
+      "bytes": 565799
+     }
+    ]
+   },
+   "text": "We reached 99,859 people for one webinar.\n98,000 of them came from a channel most teams never use: calendar invites.\n⠀\nThis was the best webinar we ran for Growth Idea. 1,990 people registered, 321 came live and 25 booked a sales call.\n⠀\nTheir first webinar reached 12,898 people and 30 registered. Same team, same topic. What changed was the stack:\n⠀\nTier 1: Calendar invites\nSent 8 to 12 days out, written for each guest. They sit in the calendar until people decide.\n⠀\nTier 2: Cold email\nThe invite, then the reminders, from your own mailboxes.\n⠀\nTier 3: LinkedIn\n15 to 20 invites a day per profile, with a note written for the person.\n⠀\nTier 4: WhatsApp\nReminders for people who opted in, so they turn up live.\n⠀\nBuild the list. Invite in their calendar. Remind on three channels. Follow up after.\n⠀\nTantra runs all four, and for Cyber Monday it's 50% off today only.\n⠀\nWe built the whole stack for teams that run webinars every month, and today it's half price.",
+   "first_comment": "Comment WEBINAR and I'll DM you the Cyber Monday link: 50% off until midnight. It runs the whole webinar stack from this post: AI-written calendar invites, cold email reminders, LinkedIn invites and WhatsApp reminders for people who opt in. Not connected? I'll send a request first.",
+   "sources": [
+    "content/corpus/facts.md: CS-08, CS-09, CS-10, CS-11, EW-23, EW-25"
+   ],
+   "numbers_for_signoff": [
+    "99,859 reached, 1,990 registered, 321 live, 25 calls (CS-09, 28 Aug 2025)",
+    "98,000 of 99,859 by calendar invite (CS-11)",
+    "First webinar 12,898 reached, 30 registered (CS-08); 0.23% to 2.0% (CS-10)",
+    "Growth Idea named once (cleared client, RULES.md 2). The channel tiers are the stack we run now; only the calendar invite count is measured for that webinar."
+   ],
+   "flags": [
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. The discount itself must exist at checkout before the first post goes out: usetantra.com/pricing has no Cyber Monday price yet (see the batch note).",
+    "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
+    "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
+    "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
+    "Matched sample AV23 is unused by every profile (taxonomy.py unused), so no animated sample from earlier batches is reused."
+   ],
+   "visual_label": "On the asset (animated GIF)",
+   "visual_copy": [
+    "Kicker: ONE CLIENT WEBINAR · 28 AUG 2025 · MEASURED; Cyber Monday mark",
+    "How we reached [99,859 people] for one webinar",
+    "Funnel: 99,859 reached, 1,990 registered, 321 came live, 25 sales calls",
+    "Tiles: 98,000 of them by calendar invite; 2.0% registered, up from 0.23% on their first webinar",
+    "Tier cards: Calendar invites, Cold email, LinkedIn, WhatsApp, each with JOB and AI WRITES",
+    "Steps: 01 Build the list, 02 Invite in their calendar, 03 Remind on 3 channels, 04 Follow up after",
+    "Source line; CTA: Comment WEBINAR for 50% off (Nelbin's photo)"
+   ],
+   "resource": {
+    "name": "Tantra at 50% off (Cyber Monday)",
+    "keyword": "WEBINAR",
+    "what": "The Cyber Monday offer link, tracked per post in the CRM",
+    "url": "https://webinar.sellwithtantra.com/go/cm-webinar",
+    "preview": "https://usetantra.com/pricing",
+    "noframe": true
+   },
+   "dm": {
+    "message": "Hi {first_name}, thanks for commenting WEBINAR.\n\nHere's your Cyber Monday link, Tantra at 50% off, today only:\nhttps://webinar.sellwithtantra.com/go/cm-webinar\n\nIt runs the stack from the post: AI-written calendar invites, cold email invites and reminders, LinkedIn invites, and WhatsApp reminders for people who opt in, with registrations and attendance synced from Zoom or WebinarGeek.\n\nThe price is only live until midnight. Want me to walk you through the setup on a 15 minute call first?\n\nNelbin",
+    "connect": "Hi {first_name}, you commented WEBINAR on my post. Connecting so I can send you the Cyber Monday link (Tantra at 50% off, today only). Nelbin",
+    "email_subject": "Your Cyber Monday link (50% off, today)",
+    "email_body": "Hi {first_name},\n\nYou commented WEBINAR on my LinkedIn post today:\n[POST LINK]\n\nHere's the link, Tantra at 50% off for Cyber Monday:\nhttps://webinar.sellwithtantra.com/go/cm-webinar\n\nIt runs the stack from the post: AI-written calendar invites, cold email invites and reminders, LinkedIn invites, and WhatsApp reminders for people who opt in, with registrations and attendance synced from Zoom or WebinarGeek.\n\nThe 50% price ends at midnight tonight. If you'd like a hand setting it up, reply to this email and I'll book you a short call.\n\nNelbin\n\nP.S. You're getting this because you asked for it in the comments. If you'd rather not hear from me again, reply \"no\" and that's final.",
+    "likers": "Hi {first_name}, thanks for the like on my post today. Quick one: it's Cyber Monday and we've opened Tantra at 50% off until midnight.\n\nIf outreach on email, LinkedIn, calendar invites or WhatsApp is on your list for next quarter, here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-webinar\n\nNo pressure at all. Happy to answer anything here.\n\nNelbin",
+    "commenters": "Hi {first_name}, thanks for your comment on my post, I replied there too.\n\nSince you're thinking about this: today is Cyber Monday and Tantra is 50% off until midnight. Here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-webinar\n\nIf it's useful, reply with how you run outreach today and I'll tell you honestly whether it fits.\n\nNelbin"
+   },
+   "key": "b7-CMN",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "30 registrations to 1,990 with the same team and topic. People always assume the topic was the problem.",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "That's the bit that surprised me most. The message barely changed. Where it landed changed.",
+     "reply_to": 0
+    },
+    {
+     "by": "bharath",
+     "tone": "question",
+     "text": "Were the 98,000 invites all sent on the same day, or spread out over the days before the session? I ask because the calendar side of the API has its own sending limits, and I'd expect a single-day blast to hit them.",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Spread out, from 8 to 12 days before the session. Sending it all at once is how you get a calendar full of declines.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "Would be good to say the WhatsApp reminders only went to people who opted in. That matters.",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Yes, and it's in the tier card for that reason. Only people who opted in, always.",
+     "reply_to": 4
+    },
+    {
+     "by": "bhaskar",
+     "tone": "differs",
+     "text": "I think show-up is the real metric here, not reach. 321 live is the number I'd lead with 🙂",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Fair, Bhaskar, and 321 is the one I'm proudest of. I led with reach because that's the step most teams never get past.",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "25 calls from one webinar. Nice 👏",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Every one of them sat through the session live.",
+     "reply_to": 8
+    }
+   ]
+  },
+  {
+   "id": "CMQ",
+   "batch": "7",
+   "profile": "aquila",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "09:30",
+   "cta": "",
+   "date": "2026-11-30",
+   "short": "Personalised WhatsApp at scale, no Business API",
+   "pillar": "Reach every buyer",
+   "idea": "WhatsApp outreach at scale from your own number, linked by QR, with no WhatsApp Business API; WhatsApp runs as a step in the same sequence as email and LinkedIn, each message personalised.",
+   "format": "Image · animated GIF",
+   "sample": {
+    "id": "AV29",
+    "creator": "Alex Vacca",
+    "what": "Black starfield, three purple-tinted device mocks in perspective (centre forward, sides receding), cream display headline with the brand logo dropped into a glass pill, hand-drawn arrow callout, name-tag chips pinned to each device, bottom pill of three values; rebuilt as three iPhones running WhatsApp chats with a personalised message each, and the sequence strip Email, LinkedIn, WhatsApp",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7466064682852888576"
+   },
+   "copy_basis": "AV29 template: a bold claim line, the 'how' in three short beats, what changed, a one-line close; adapted to WhatsApp without the Business API",
+   "media": {
+    "type": "video",
+    "src": "batch-7/CMQ",
+    "title": "WhatsApp without the Business API",
+    "gif_first": true,
+    "files": [
+     "media/batch-7/CMQ/poster.jpg?v=20261130172432"
+    ],
+    "video": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261130172432",
+    "tall": false,
+    "sets": [
+     {
+      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261130172432",
+      "name": "tantra-b7-CMQ-2026-11-30-aquila.gif",
+      "ext": "gif",
+      "label": "Download GIF",
+      "bytes": 2003918
+     },
+     {
+      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261130172432",
+      "name": "tantra-b7-CMQ-2026-11-30-aquila.mp4",
+      "ext": "mp4",
+      "label": "Download MP4",
+      "bytes": 804261
+     }
+    ]
+   },
+   "text": "You don't need the WhatsApp Business API to send personalised WhatsApp messages at scale.\n⠀\nMost teams I talk to gave up on WhatsApp outreach at the same step: the Business API form, the template approvals, the wait.\n⠀\nHere's how we run it instead:\n⠀\n1. Link your own number\nScan a QR code. Your normal WhatsApp or the Business app both work.\n⠀\n2. Make WhatsApp a step, not a separate tool\nEmail on day 0. LinkedIn on day 2. WhatsApp on day 4.\nSame sequence, same prospect, one conversation.\n⠀\n3. Write each message for the person\nTheir name, their company, what you said on the other channel.\nIt reads like you typed it, because it follows on from what they already saw.\n⠀\n4. Stay inside safe limits\n50 messages a day per account by default. Add accounts to send more.\nA reply on any channel stops the rest.\n⠀\nAutomation I'd actually want on the receiving end.\n⠀\nFor Cyber Monday, Tantra is 50% off today only.\n⠀\nGet it here.\n👇",
+   "first_comment": "Comment WHATSAPP and I'll DM you the Cyber Monday link: 50% off, today only. You link your own number by QR, add WhatsApp as a step after email and LinkedIn, and every reply lands in one inbox. No Business API, no template approvals. Not connected? I'll send a request first.",
+   "sources": [
+    "content/corpus/facts.md: PR-01, PR-10, PR-13, EW-44"
+   ],
+   "numbers_for_signoff": [
+    "50 messages a day per account by default (PR-13)",
+    "AI personalisation on WhatsApp steps: facts.md PR-10 says templates, merge tags and spintax. Confirm the product writes them with AI today.",
+    "EW-44 (our own method): no WhatsApp step on a cold list, WhatsApp only with consent. The post shows WhatsApp after email and LinkedIn contact; confirm you are happy with that framing."
+   ],
+   "flags": [
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. The discount itself must exist at checkout before the first post goes out: usetantra.com/pricing has no Cyber Monday price yet (see the batch note).",
+    "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
+    "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
+    "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
+    "Matched sample AV29 is unused by every profile (taxonomy.py unused), so no animated sample from earlier batches is reused."
+   ],
+   "visual_label": "On the asset (animated GIF)",
+   "visual_copy": [
+    "Cyber Monday mark: 50% OFF with a live 24h clock",
+    "Personalised [WhatsApp icon] WhatsApp at scale",
+    "Hand-drawn callout: no Business API",
+    "Sequence strip: Email (day 0), LinkedIn (day 2), WhatsApp (day 4 · AI)",
+    "Three iPhones: Rahul · Fintech, Sara · SaaS founder, Omar · Agency, each with a personalised message (fictional names), replies arriving",
+    "Pill: Scan a QR | Your own number | 50 a day per account",
+    "CTA: Comment WHATSAPP for 50% off today"
+   ],
+   "resource": {
+    "name": "Tantra at 50% off (Cyber Monday)",
+    "keyword": "WHATSAPP",
+    "what": "The Cyber Monday offer link, tracked per post in the CRM",
+    "url": "https://webinar.sellwithtantra.com/go/cm-whatsapp",
+    "preview": "https://usetantra.com/pricing",
+    "noframe": true
+   },
+   "dm": {
+    "message": "Hi {first_name}, thanks for commenting WHATSAPP.\n\nHere's your Cyber Monday link, Tantra at 50% off, today only:\nhttps://webinar.sellwithtantra.com/go/cm-whatsapp\n\nHow it works: scan a QR to link your own WhatsApp (normal or Business app), add it as a step in a sequence after email and LinkedIn, 50 messages a day per account by default. No Business API.\n\nThe price is only live until midnight. Want me to walk you through the setup on a 15 minute call first?\n\nAquila",
+    "connect": "Hi {first_name}, you commented WHATSAPP on my post. Connecting so I can send you the Cyber Monday link (Tantra at 50% off, today only). Aquila",
+    "email_subject": "Your Cyber Monday link (50% off, today)",
+    "email_body": "Hi {first_name},\n\nYou commented WHATSAPP on my LinkedIn post today:\n[POST LINK]\n\nHere's the link, Tantra at 50% off for Cyber Monday:\nhttps://webinar.sellwithtantra.com/go/cm-whatsapp\n\nHow it works: scan a QR to link your own WhatsApp (normal or Business app), add it as a step in a sequence after email and LinkedIn, 50 messages a day per account by default. No Business API.\n\nThe 50% price ends at midnight tonight. If you'd like a hand setting it up, reply to this email and I'll book you a short call.\n\nAquila\n\nP.S. You're getting this because you asked for it in the comments. If you'd rather not hear from me again, reply \"no\" and that's final.",
+    "likers": "Hi {first_name}, thanks for the like on my post today. Quick one: it's Cyber Monday and we've opened Tantra at 50% off until midnight.\n\nIf outreach on email, LinkedIn, calendar invites or WhatsApp is on your list for next quarter, here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-whatsapp\n\nNo pressure at all. Happy to answer anything here.\n\nAquila",
+    "commenters": "Hi {first_name}, thanks for your comment on my post, I replied there too.\n\nSince you're thinking about this: today is Cyber Monday and Tantra is 50% off until midnight. Here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-whatsapp\n\nIf it's useful, reply with how you run outreach today and I'll tell you honestly whether it fits.\n\nAquila"
+   },
+   "key": "b7-CMQ",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "The Business API form is where most WhatsApp plans die. Scanning a QR instead changes who can even try this.",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "That's it. Most teams I speak to never got past the approval wait. A QR code takes a minute.",
+     "reply_to": 0
+    },
+    {
+     "by": "bharath",
+     "tone": "question",
+     "text": "What happens when someone replies on WhatsApp while an email step is already queued for the next morning? Does the email still go out, or does the reply stop it everywhere at once?",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "Everything stops for that person, on every channel. The reply lands in the one inbox and someone answers it by hand.",
+     "reply_to": 2
+    },
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "I'd add that WhatsApp works best after a first touch on email or LinkedIn. Cold WhatsApp feels very different 👀",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "Agreed, and that's why it's day 4 in the example, not day 0. It follows a conversation, it doesn't start one.",
+     "reply_to": 4
+    },
+    {
+     "by": "bhaskar",
+     "tone": "differs",
+     "text": "50 a day per account feels low for teams with big lists. Wouldn't they hit the ceiling fast?",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "On purpose, Bhaskar. You add accounts to go wider, you don't push one number harder. That's what keeps the number safe.",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "Automation I'd want on the receiving end. Great test.",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "It's the only test I use now 🙌",
+     "reply_to": 8
+    }
+   ]
+  },
+  {
+   "id": "CMR",
+   "batch": "7",
+   "profile": "bharath",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "10:30",
+   "cta": "",
+   "date": "2026-11-30",
+   "short": "AI-personalised calendar invites at scale",
+   "pillar": "Reach every buyer",
+   "idea": "Tantra sends Google Calendar invitations at scale, with the AI writing each guest's title and description; few outreach tools can send calendar invites at all, let alone personalised ones.",
+   "format": "Image · animated GIF",
+   "sample": {
+    "id": "AV22",
+    "creator": "Alex Vacca",
+    "what": "Black space with a warm amber glow, centred hero icon, glowing wordmark, subtitle, a terminal window that builds, fixed CTA bar with avatar and an amber keyword pill; rebuilt with the Google Calendar icon, a calendar campaign log, one invite writing itself for a guest, then invites peeling off as the counter runs",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470050340466348032"
+   },
+   "copy_basis": "AV22 template: a short 'I built X' cover line, what it is in one line, three proof beats, the comment close; adapted to calendar invites",
+   "media": {
+    "type": "video",
+    "src": "batch-7/CMR",
+    "title": "AI calendar invites",
+    "gif_first": true,
+    "files": [
+     "media/batch-7/CMR/poster.jpg?v=20261130172432"
+    ],
+    "video": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261130172432",
+    "tall": false,
+    "sets": [
+     {
+      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261130172432",
+      "name": "tantra-b7-CMR-2026-11-30-bharath.gif",
+      "ext": "gif",
+      "label": "Download GIF",
+      "bytes": 1657935
+     },
+     {
+      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261130172432",
+      "name": "tantra-b7-CMR-2026-11-30-bharath.mp4",
+      "ext": "mp4",
+      "label": "Download MP4",
+      "bytes": 741097
+     }
+    ]
+   },
+   "text": "Every outreach tool sends emails.\nAlmost none of them can put a personalised invite straight into your buyer's calendar.\n⠀\nWe built it into Tantra, and it's the channel I'd bet on next year.\n⠀\nHere's what a calendar campaign does:\n⠀\n→ Sends Google Calendar invitations to your whole list, from your own Google Workspace\n→ The AI writes each guest's title and description for them: their name, their company, why it matters to their week\n→ Every invite follows three rules: who it's for, what they leave with, and one line that makes saying no easy\n→ Every RSVP comes back to you: Yes, No or Maybe\n⠀\nWhy it works: an email waits in a pile. An invite sits on their Thursday until they decide.\n⠀\nAs far as I know, no other outreach tool sends AI-personalised calendar invites at scale.\n⠀\nToday is Cyber Monday, and it's 50% off until midnight.\n⠀\nWhat would you invite your list to first?",
+   "first_comment": "Comment INVITE and I'll send you the Cyber Monday link: 50% off, today only. Calendar campaigns come in every plan, so you can send AI-written Google Calendar invites to your list and see every Yes, No and Maybe. Not connected? I'll send a request first.",
+   "sources": [
+    "content/corpus/facts.md: PR-01, PR-10, PR-16, EW-23",
+    "usetantra.com/pricing: calendar campaigns in every plan"
+   ],
+   "numbers_for_signoff": [
+    "'As far as I know, no other outreach tool sends AI-personalised calendar invites at scale': your brief said 'the only tool in the world'; softened to a first-person belief because we have no source for a world-first claim. Change back if you want the absolute claim.",
+    "Google Workspace needed for calendar invites (PR-16)",
+    "12,480 on the asset is an example list size, labelled as example"
+   ],
+   "flags": [
+    "Cyber Monday: the 50% off is on the asset (top mark with a 24h clock) and in the copy. The discount itself must exist at checkout before the first post goes out: usetantra.com/pricing has no Cyber Monday price yet (see the batch note).",
+    "Keyword only on the asset's CTA and in the first comment, never in the post copy (RULES.md 5).",
+    "Every link in the messages is a tracked CRM short link on webinar.sellwithtantra.com/go/ (funnel Tantra Enterprise Webinar, campaign cyber-monday-2026, one code per post), so clicks show per post in the CRM.",
+    "App icons are the original iOS App Store icons (1024 px from Apple's artwork) in content/brand/app-icons/.",
+    "Matched sample AV22 is unused by every profile (taxonomy.py unused), so no animated sample from earlier batches is reused."
+   ],
+   "visual_label": "On the asset (animated GIF)",
+   "visual_copy": [
+    "Cyber Monday mark: 50% OFF with a live 24h clock",
+    "Google Calendar icon; AI CALENDAR INVITES; Personalised for every guest. Sent at scale.",
+    "Log: list 12,480 guests (example), AI writes each title and description, rules: who it's for · what they leave with · easy no",
+    "Invite: Priya, Northwind's Q1 pipeline in 45 min, with a personalised description; then invites for other fictional guests fly out while 'sent' counts to 12,480",
+    "CTA: Comment INVITE for 50% off today; Example guest and list · names are fictional"
+   ],
+   "resource": {
+    "name": "Tantra at 50% off (Cyber Monday)",
+    "keyword": "INVITE",
+    "what": "The Cyber Monday offer link, tracked per post in the CRM",
+    "url": "https://webinar.sellwithtantra.com/go/cm-invite",
+    "preview": "https://usetantra.com/pricing",
+    "noframe": true
+   },
+   "dm": {
+    "message": "Hi {first_name}, thanks for commenting INVITE.\n\nHere's your Cyber Monday link, Tantra at 50% off, today only:\nhttps://webinar.sellwithtantra.com/go/cm-invite\n\nCalendar campaigns are in every plan: AI-written titles and descriptions per guest, sent from your own Google Workspace, with every RSVP reported back.\n\nThe price is only live until midnight. Want me to walk you through the setup on a 15 minute call first?\n\nBharath",
+    "connect": "Hi {first_name}, you commented INVITE on my post. Connecting so I can send you the Cyber Monday link (Tantra at 50% off, today only). Bharath",
+    "email_subject": "Your Cyber Monday link (50% off, today)",
+    "email_body": "Hi {first_name},\n\nYou commented INVITE on my LinkedIn post today:\n[POST LINK]\n\nHere's the link, Tantra at 50% off for Cyber Monday:\nhttps://webinar.sellwithtantra.com/go/cm-invite\n\nCalendar campaigns are in every plan: AI-written titles and descriptions per guest, sent from your own Google Workspace, with every RSVP reported back.\n\nThe 50% price ends at midnight tonight. If you'd like a hand setting it up, reply to this email and I'll book you a short call.\n\nBharath\n\nP.S. You're getting this because you asked for it in the comments. If you'd rather not hear from me again, reply \"no\" and that's final.",
+    "likers": "Hi {first_name}, thanks for the like on my post today. Quick one: it's Cyber Monday and we've opened Tantra at 50% off until midnight.\n\nIf outreach on email, LinkedIn, calendar invites or WhatsApp is on your list for next quarter, here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-invite\n\nNo pressure at all. Happy to answer anything here.\n\nBharath",
+    "commenters": "Hi {first_name}, thanks for your comment on my post, I replied there too.\n\nSince you're thinking about this: today is Cyber Monday and Tantra is 50% off until midnight. Here's the link:\nhttps://webinar.sellwithtantra.com/go/cm-invite\n\nIf it's useful, reply with how you run outreach today and I'll tell you honestly whether it fits.\n\nBharath"
+   },
+   "key": "b7-CMR",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "An invite sitting on their Thursday until they decide. That's exactly why calendar invites carried our best webinar.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "And it's why I wanted the AI writing them. A generic invite gets declined; one that names their week gets a Maybe at least.",
+     "reply_to": 0
+    },
+    {
+     "by": "nelbin",
+     "tone": "question",
+     "text": "How far out do you send them?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "8 to 12 days out is our rule. Enough time to plan around it, close enough to still matter.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "The \"one line that makes saying no easy\" rule is underrated 👏 Would put it higher in the post.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Fair point, Aquila. It sounds odd, but making the no easy is what makes the yes honest.",
+     "reply_to": 4
+    },
+    {
+     "by": "bhaskar",
+     "tone": "differs",
+     "text": "I'd be careful with invites to cold lists. Some people find a calendar invite from a stranger a bit much, and one annoyed decline can colour how they see every message you send after it.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "That's why the description says who it's for and what they leave with in the first two lines. If it isn't for them, they decline in one click and that's fine.",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "Seeing every Yes, No and Maybe come back is the part I like as the tracking person 📊",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "You would. Cleanest signal of any channel 😄",
      "reply_to": 8
     }
    ]
