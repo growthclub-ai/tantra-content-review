@@ -88,6 +88,9 @@
     if (m.type === "image" && m.files && m.files.length) {
       return `<div class="li-imgpost${m.tall ? " tall" : ""}"><img loading="lazy" src="${esc(m.files[0])}" alt="${esc(p.id)}" data-lb="${esc(m.files[0])}" data-lb-caption="${esc(p.id)} · ${esc(p.idea || "")}"></div>`;
     }
+    if (m.type === "video" && m.video && /\.gif(\?|$)/i.test(m.video)) {
+      return `<div class="li-imgpost li-vid${m.tall ? " tall" : ""}"><img loading="lazy" src="${esc(m.video)}" alt="${esc(p.id)} animation" data-lb="${esc(m.video)}" data-lb-caption="${esc(p.id)} · ${esc(p.idea || "")}"><span class="li-gif">GIF</span></div>`;
+    }
     if (m.type === "video" && m.video) {
       return `<div class="li-imgpost li-vid${m.tall ? " tall" : ""}"><video src="${esc(m.video)}" poster="${esc(m.files[0])}" autoplay loop muted playsinline preload="metadata" aria-label="${esc(p.id)} animation"></video><span class="li-gif">GIF</span></div>`;
     }
