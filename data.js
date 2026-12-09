@@ -71,36 +71,8 @@ window.STUDIO = {
   },
   {
    "id": "5",
-   "title": "Batch 5 · New samples",
-   "dates": "Tue 1 Dec 2026",
-   "cta_label": "Workshop CTA",
-   "cta": {
-    "kind": "event",
-    "title": "How 400+ Brands Use AI Funnels to Generate $100K to $300K Monthly",
-    "url": "https://webinar.sellwithtantra.com/",
-    "date": "2026-11-19",
-    "time": "11:00",
-    "tz": "Europe/London",
-    "weekly": true,
-    "_note": "Owner, 2026-11-11: assume the next workshop is next Thursday, 19 Nov 2026 (not 12 Nov), then weekly on Thursdays. Each event post points at the next session after its post date (cta_date)."
-   },
-   "utm": {
-    "medium": "social",
-    "campaign": "enterprise-webinar",
-    "content": "id"
-   },
-   "_note_sample": "Adi 2026-11-13: one content piece per new sample he sends, built to check the sample workflow. AG7 = sample AH01."
-  },
-  {
-   "id": "7",
-   "title": "Cyber Monday batch",
-   "dates": "Mon 30 Nov 2026 · one post per teammate and the company page · 50% off for 24 hours",
-   "theme": "cyber-monday"
-  },
-  {
-   "id": "8",
-   "title": "Batch 8 · Two weeks (14 to 25 Dec)",
-   "dates": "Mon 14 Dec to Fri 25 Dec 2026",
+   "title": "Batch 5 · Two weeks (11 to 24 Dec)",
+   "dates": "Fri 11 Dec to Thu 24 Dec 2026",
    "cta_label": "Workshop CTA",
    "cta": {
     "kind": "event",
@@ -110,7 +82,7 @@ window.STUDIO = {
     "time": "11:00",
     "tz": "Europe/London",
     "weekly": true,
-    "_note": "Batch 8 (2026-12-08): same weekly Thursday workshop as batch 4; each carousel points at the Thursday after its date (cta_date). Nelbin says links have changed: swap url here and in kits/content/batches/b8_common.py, then rerun b8_records.py."
+    "_note": "Batch 5 (was batch 8, 2026-12-08): same weekly Thursday workshop as batch 4; each carousel points at the Thursday after its date (cta_date). Nelbin says links have changed: swap url here and in kits/content/batches/b8_common.py, then rerun b8_records.py (it writes batch 5)."
    },
    "utm": {
     "medium": "social",
@@ -120,7 +92,14 @@ window.STUDIO = {
    "commenters": [
     "nayana",
     "timmy"
-   ]
+   ],
+   "_note_merge": "Nelbin, 9 Dec 2026: batch 8 folded into batch 5 (AG7 was alone here). Post IDs keep their names; assets live in outputs/content/batch-5/. Adi 2026-11-13: one content piece per new sample he sends, built to check the sample workflow. AG7 = sample AH01."
+  },
+  {
+   "id": "7",
+   "title": "Cyber Monday batch",
+   "dates": "Mon 30 Nov 2026 · one post per teammate and the company page · 50% off for 24 hours",
+   "theme": "cyber-monday"
   }
  ],
  "profiles": [
@@ -136,7 +115,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/adisuja/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/adi.jpg?v=20261209003100"
+   "avatar": "media/avatars/adi.jpg?v=20261209135612"
   },
   {
    "id": "tantra",
@@ -148,7 +127,7 @@ window.STUDIO = {
    "tz_label": "ET",
    "time": "10:30",
    "avatar_ok": true,
-   "avatar": "media/avatars/tantra.jpg?v=20261209003100"
+   "avatar": "media/avatars/tantra.jpg?v=20261209135612"
   },
   {
    "id": "nelbin",
@@ -163,7 +142,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "NJ",
    "avatar_ok": true,
-   "avatar": "media/avatars/nelbin.jpg?v=20261209003100"
+   "avatar": "media/avatars/nelbin.jpg?v=20261209135612"
   },
   {
    "id": "bharath",
@@ -178,7 +157,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "BK",
    "avatar_ok": true,
-   "avatar": "media/avatars/bharath.jpg?v=20261209003100"
+   "avatar": "media/avatars/bharath.jpg?v=20261209135612"
   },
   {
    "id": "bhaskar",
@@ -193,7 +172,7 @@ window.STUDIO = {
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "taxonomy_creator": "BD",
    "avatar_ok": true,
-   "avatar": "media/avatars/bhaskar.jpg?v=20261209003100"
+   "avatar": "media/avatars/bhaskar.jpg?v=20261209135612"
   },
   {
    "id": "aquila",
@@ -207,7 +186,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/aquilaeldho/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/aquila.jpg?v=20261209003100"
+   "avatar": "media/avatars/aquila.jpg?v=20261209135612"
   },
   {
    "id": "ben",
@@ -221,7 +200,7 @@ window.STUDIO = {
    "linkedin": "https://www.linkedin.com/in/ben-basil-tomy-5533b9218/",
    "_todo": "headline from LinkedIn profile spec v2 (card 29, adisuja/tantra-enterprise-webinar-pages linkedin-profiles/v2/PROFILE_SPEC.md, Adi 2026-11-13)",
    "avatar_ok": true,
-   "avatar": "media/avatars/ben.jpg?v=20261209003100"
+   "avatar": "media/avatars/ben.jpg?v=20261209135612"
   }
  ],
  "posts": [
@@ -251,10 +230,10 @@ window.STUDIO = {
     "title": "Adithya Murali walking alone down an empty street, black and white",
     "tall": false,
     "files": [
-     "media/batch-1/A1/image.jpg?v=20261209003100"
+     "media/batch-1/A1/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-1/A1/tantra-b1-A1-2026-10-26-adi.png?v=20261209003100",
+     "href": "media/batch-1/A1/tantra-b1-A1-2026-10-26-adi.png?v=20261209135612",
      "name": "tantra-b1-A1-2026-10-26-adi.png",
      "ext": "png",
      "bytes": 934557,
@@ -363,19 +342,19 @@ window.STUDIO = {
     "src": "batch-1/A2",
     "title": "The 8 decisions every page, email and invite depends on",
     "files": [
-     "media/batch-1/A2/p01.jpg?v=20261209003100",
-     "media/batch-1/A2/p02.jpg?v=20261209003100",
-     "media/batch-1/A2/p03.jpg?v=20261209003100",
-     "media/batch-1/A2/p04.jpg?v=20261209003100",
-     "media/batch-1/A2/p05.jpg?v=20261209003100",
-     "media/batch-1/A2/p06.jpg?v=20261209003100",
-     "media/batch-1/A2/p07.jpg?v=20261209003100",
-     "media/batch-1/A2/p08.jpg?v=20261209003100",
-     "media/batch-1/A2/p09.jpg?v=20261209003100",
-     "media/batch-1/A2/p10.jpg?v=20261209003100"
+     "media/batch-1/A2/p01.jpg?v=20261209135612",
+     "media/batch-1/A2/p02.jpg?v=20261209135612",
+     "media/batch-1/A2/p03.jpg?v=20261209135612",
+     "media/batch-1/A2/p04.jpg?v=20261209135612",
+     "media/batch-1/A2/p05.jpg?v=20261209135612",
+     "media/batch-1/A2/p06.jpg?v=20261209135612",
+     "media/batch-1/A2/p07.jpg?v=20261209135612",
+     "media/batch-1/A2/p08.jpg?v=20261209135612",
+     "media/batch-1/A2/p09.jpg?v=20261209135612",
+     "media/batch-1/A2/p10.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-1/A2/tantra-b1-A2-2026-10-27-adi.pdf?v=20261209003100",
+     "href": "media/batch-1/A2/tantra-b1-A2-2026-10-27-adi.pdf?v=20261209135612",
      "name": "tantra-b1-A2-2026-10-27-adi.pdf",
      "ext": "pdf",
      "bytes": 1839450,
@@ -483,19 +462,19 @@ window.STUDIO = {
     "src": "batch-1/A3",
     "title": "LinkedIn capped us at 100 invites a week",
     "files": [
-     "media/batch-1/A3/p01.jpg?v=20261209003100",
-     "media/batch-1/A3/p02.jpg?v=20261209003100",
-     "media/batch-1/A3/p03.jpg?v=20261209003100",
-     "media/batch-1/A3/p04.jpg?v=20261209003100",
-     "media/batch-1/A3/p05.jpg?v=20261209003100",
-     "media/batch-1/A3/p06.jpg?v=20261209003100",
-     "media/batch-1/A3/p07.jpg?v=20261209003100",
-     "media/batch-1/A3/p08.jpg?v=20261209003100",
-     "media/batch-1/A3/p09.jpg?v=20261209003100",
-     "media/batch-1/A3/p10.jpg?v=20261209003100"
+     "media/batch-1/A3/p01.jpg?v=20261209135612",
+     "media/batch-1/A3/p02.jpg?v=20261209135612",
+     "media/batch-1/A3/p03.jpg?v=20261209135612",
+     "media/batch-1/A3/p04.jpg?v=20261209135612",
+     "media/batch-1/A3/p05.jpg?v=20261209135612",
+     "media/batch-1/A3/p06.jpg?v=20261209135612",
+     "media/batch-1/A3/p07.jpg?v=20261209135612",
+     "media/batch-1/A3/p08.jpg?v=20261209135612",
+     "media/batch-1/A3/p09.jpg?v=20261209135612",
+     "media/batch-1/A3/p10.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-1/A3/tantra-b1-A3-2026-10-28-adi.pdf?v=20261209003100",
+     "href": "media/batch-1/A3/tantra-b1-A3-2026-10-28-adi.pdf?v=20261209135612",
      "name": "tantra-b1-A3-2026-10-28-adi.pdf",
      "ext": "pdf",
      "bytes": 10241254,
@@ -606,17 +585,17 @@ window.STUDIO = {
     "src": "batch-1/A4",
     "title": "One live session, 98,000 calendar invites",
     "files": [
-     "media/batch-1/A4/p01.jpg?v=20261209003100",
-     "media/batch-1/A4/p02.jpg?v=20261209003100",
-     "media/batch-1/A4/p03.jpg?v=20261209003100",
-     "media/batch-1/A4/p04.jpg?v=20261209003100",
-     "media/batch-1/A4/p05.jpg?v=20261209003100",
-     "media/batch-1/A4/p06.jpg?v=20261209003100",
-     "media/batch-1/A4/p07.jpg?v=20261209003100",
-     "media/batch-1/A4/p08.jpg?v=20261209003100"
+     "media/batch-1/A4/p01.jpg?v=20261209135612",
+     "media/batch-1/A4/p02.jpg?v=20261209135612",
+     "media/batch-1/A4/p03.jpg?v=20261209135612",
+     "media/batch-1/A4/p04.jpg?v=20261209135612",
+     "media/batch-1/A4/p05.jpg?v=20261209135612",
+     "media/batch-1/A4/p06.jpg?v=20261209135612",
+     "media/batch-1/A4/p07.jpg?v=20261209135612",
+     "media/batch-1/A4/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-1/A4/tantra-b1-A4-2026-10-29-adi.pdf?v=20261209003100",
+     "href": "media/batch-1/A4/tantra-b1-A4-2026-10-29-adi.pdf?v=20261209135612",
      "name": "tantra-b1-A4-2026-10-29-adi.pdf",
      "ext": "pdf",
      "bytes": 4774619,
@@ -731,10 +710,10 @@ window.STUDIO = {
     "title": "Quote: 'Wow, I wouldn't have written them myself.'",
     "tall": false,
     "files": [
-     "media/batch-1/A5/image.jpg?v=20261209003100"
+     "media/batch-1/A5/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-1/A5/tantra-b1-A5-2026-10-30-adi.png?v=20261209003100",
+     "href": "media/batch-1/A5/tantra-b1-A5-2026-10-30-adi.png?v=20261209135612",
      "name": "tantra-b1-A5-2026-10-30-adi.png",
      "ext": "png",
      "bytes": 411865,
@@ -845,19 +824,19 @@ window.STUDIO = {
     "src": "batch-2/T1",
     "title": "Old way vs new way: the leak between marketing and sales",
     "files": [
-     "media/batch-2/T1/p01.jpg?v=20261209003100",
-     "media/batch-2/T1/p02.jpg?v=20261209003100",
-     "media/batch-2/T1/p03.jpg?v=20261209003100",
-     "media/batch-2/T1/p04.jpg?v=20261209003100",
-     "media/batch-2/T1/p05.jpg?v=20261209003100",
-     "media/batch-2/T1/p06.jpg?v=20261209003100",
-     "media/batch-2/T1/p07.jpg?v=20261209003100",
-     "media/batch-2/T1/p08.jpg?v=20261209003100",
-     "media/batch-2/T1/p09.jpg?v=20261209003100",
-     "media/batch-2/T1/p10.jpg?v=20261209003100"
+     "media/batch-2/T1/p01.jpg?v=20261209135612",
+     "media/batch-2/T1/p02.jpg?v=20261209135612",
+     "media/batch-2/T1/p03.jpg?v=20261209135612",
+     "media/batch-2/T1/p04.jpg?v=20261209135612",
+     "media/batch-2/T1/p05.jpg?v=20261209135612",
+     "media/batch-2/T1/p06.jpg?v=20261209135612",
+     "media/batch-2/T1/p07.jpg?v=20261209135612",
+     "media/batch-2/T1/p08.jpg?v=20261209135612",
+     "media/batch-2/T1/p09.jpg?v=20261209135612",
+     "media/batch-2/T1/p10.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T1/tantra-b2-T1-2026-10-27-tantra.pdf?v=20261209003100",
+     "href": "media/batch-2/T1/tantra-b2-T1-2026-10-27-tantra.pdf?v=20261209135612",
      "name": "tantra-b2-T1-2026-10-27-tantra.pdf",
      "ext": "pdf",
      "bytes": 4429940,
@@ -982,10 +961,10 @@ window.STUDIO = {
     "title": "Six stages, four layers: the map of a revenue engine",
     "tall": false,
     "files": [
-     "media/batch-2/T10/image.jpg?v=20261209003100"
+     "media/batch-2/T10/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T10/tantra-b2-T10-2026-10-26-tantra.png?v=20261209003100",
+     "href": "media/batch-2/T10/tantra-b2-T10-2026-10-26-tantra.png?v=20261209135612",
      "name": "tantra-b2-T10-2026-10-26-tantra.png",
      "ext": "png",
      "bytes": 384713,
@@ -1108,17 +1087,17 @@ window.STUDIO = {
     "src": "batch-2/T2",
     "title": "Webinar, challenge or reverse squeeze: pick by belief",
     "files": [
-     "media/batch-2/T2/p01.jpg?v=20261209003100",
-     "media/batch-2/T2/p02.jpg?v=20261209003100",
-     "media/batch-2/T2/p03.jpg?v=20261209003100",
-     "media/batch-2/T2/p04.jpg?v=20261209003100",
-     "media/batch-2/T2/p05.jpg?v=20261209003100",
-     "media/batch-2/T2/p06.jpg?v=20261209003100",
-     "media/batch-2/T2/p07.jpg?v=20261209003100",
-     "media/batch-2/T2/p08.jpg?v=20261209003100"
+     "media/batch-2/T2/p01.jpg?v=20261209135612",
+     "media/batch-2/T2/p02.jpg?v=20261209135612",
+     "media/batch-2/T2/p03.jpg?v=20261209135612",
+     "media/batch-2/T2/p04.jpg?v=20261209135612",
+     "media/batch-2/T2/p05.jpg?v=20261209135612",
+     "media/batch-2/T2/p06.jpg?v=20261209135612",
+     "media/batch-2/T2/p07.jpg?v=20261209135612",
+     "media/batch-2/T2/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T2/tantra-b2-T2-2026-10-29-tantra.pdf?v=20261209003100",
+     "href": "media/batch-2/T2/tantra-b2-T2-2026-10-29-tantra.pdf?v=20261209135612",
      "name": "tantra-b2-T2-2026-10-29-tantra.pdf",
      "ext": "pdf",
      "bytes": 6189087,
@@ -1242,18 +1221,18 @@ window.STUDIO = {
     "src": "batch-2/T3",
     "title": "13 messages: 6 get them in the room, 7 follow up",
     "files": [
-     "media/batch-2/T3/p01.jpg?v=20261209003100",
-     "media/batch-2/T3/p02.jpg?v=20261209003100",
-     "media/batch-2/T3/p03.jpg?v=20261209003100",
-     "media/batch-2/T3/p04.jpg?v=20261209003100",
-     "media/batch-2/T3/p05.jpg?v=20261209003100",
-     "media/batch-2/T3/p06.jpg?v=20261209003100",
-     "media/batch-2/T3/p07.jpg?v=20261209003100",
-     "media/batch-2/T3/p08.jpg?v=20261209003100",
-     "media/batch-2/T3/p09.jpg?v=20261209003100"
+     "media/batch-2/T3/p01.jpg?v=20261209135612",
+     "media/batch-2/T3/p02.jpg?v=20261209135612",
+     "media/batch-2/T3/p03.jpg?v=20261209135612",
+     "media/batch-2/T3/p04.jpg?v=20261209135612",
+     "media/batch-2/T3/p05.jpg?v=20261209135612",
+     "media/batch-2/T3/p06.jpg?v=20261209135612",
+     "media/batch-2/T3/p07.jpg?v=20261209135612",
+     "media/batch-2/T3/p08.jpg?v=20261209135612",
+     "media/batch-2/T3/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T3/tantra-b2-T3-2026-11-02-tantra.pdf?v=20261209003100",
+     "href": "media/batch-2/T3/tantra-b2-T3-2026-11-02-tantra.pdf?v=20261209135612",
      "name": "tantra-b2-T3-2026-11-02-tantra.pdf",
      "ext": "pdf",
      "bytes": 1719797,
@@ -1377,17 +1356,17 @@ window.STUDIO = {
     "src": "batch-2/T4",
     "title": "Stop, fix or scale: the weekly channel check",
     "files": [
-     "media/batch-2/T4/p01.jpg?v=20261209003100",
-     "media/batch-2/T4/p02.jpg?v=20261209003100",
-     "media/batch-2/T4/p03.jpg?v=20261209003100",
-     "media/batch-2/T4/p04.jpg?v=20261209003100",
-     "media/batch-2/T4/p05.jpg?v=20261209003100",
-     "media/batch-2/T4/p06.jpg?v=20261209003100",
-     "media/batch-2/T4/p07.jpg?v=20261209003100",
-     "media/batch-2/T4/p08.jpg?v=20261209003100"
+     "media/batch-2/T4/p01.jpg?v=20261209135612",
+     "media/batch-2/T4/p02.jpg?v=20261209135612",
+     "media/batch-2/T4/p03.jpg?v=20261209135612",
+     "media/batch-2/T4/p04.jpg?v=20261209135612",
+     "media/batch-2/T4/p05.jpg?v=20261209135612",
+     "media/batch-2/T4/p06.jpg?v=20261209135612",
+     "media/batch-2/T4/p07.jpg?v=20261209135612",
+     "media/batch-2/T4/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T4/tantra-b2-T4-2026-11-04-tantra.pdf?v=20261209003100",
+     "href": "media/batch-2/T4/tantra-b2-T4-2026-11-04-tantra.pdf?v=20261209135612",
      "name": "tantra-b2-T4-2026-11-04-tantra.pdf",
      "ext": "pdf",
      "bytes": 1205777,
@@ -1511,17 +1490,17 @@ window.STUDIO = {
     "src": "batch-2/T5",
     "title": "Find the one step that leaks your funnel",
     "files": [
-     "media/batch-2/T5/p01.jpg?v=20261209003100",
-     "media/batch-2/T5/p02.jpg?v=20261209003100",
-     "media/batch-2/T5/p03.jpg?v=20261209003100",
-     "media/batch-2/T5/p04.jpg?v=20261209003100",
-     "media/batch-2/T5/p05.jpg?v=20261209003100",
-     "media/batch-2/T5/p06.jpg?v=20261209003100",
-     "media/batch-2/T5/p07.jpg?v=20261209003100",
-     "media/batch-2/T5/p08.jpg?v=20261209003100"
+     "media/batch-2/T5/p01.jpg?v=20261209135612",
+     "media/batch-2/T5/p02.jpg?v=20261209135612",
+     "media/batch-2/T5/p03.jpg?v=20261209135612",
+     "media/batch-2/T5/p04.jpg?v=20261209135612",
+     "media/batch-2/T5/p05.jpg?v=20261209135612",
+     "media/batch-2/T5/p06.jpg?v=20261209135612",
+     "media/batch-2/T5/p07.jpg?v=20261209135612",
+     "media/batch-2/T5/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T5/tantra-b2-T5-2026-11-05-tantra.pdf?v=20261209003100",
+     "href": "media/batch-2/T5/tantra-b2-T5-2026-11-05-tantra.pdf?v=20261209135612",
      "name": "tantra-b2-T5-2026-11-05-tantra.pdf",
      "ext": "pdf",
      "bytes": 4172544,
@@ -1646,18 +1625,18 @@ window.STUDIO = {
     "src": "batch-2/T6",
     "title": "Six guardrails for an AI agent that runs your funnel",
     "files": [
-     "media/batch-2/T6/p01.jpg?v=20261209003100",
-     "media/batch-2/T6/p02.jpg?v=20261209003100",
-     "media/batch-2/T6/p03.jpg?v=20261209003100",
-     "media/batch-2/T6/p04.jpg?v=20261209003100",
-     "media/batch-2/T6/p05.jpg?v=20261209003100",
-     "media/batch-2/T6/p06.jpg?v=20261209003100",
-     "media/batch-2/T6/p07.jpg?v=20261209003100",
-     "media/batch-2/T6/p08.jpg?v=20261209003100",
-     "media/batch-2/T6/p09.jpg?v=20261209003100"
+     "media/batch-2/T6/p01.jpg?v=20261209135612",
+     "media/batch-2/T6/p02.jpg?v=20261209135612",
+     "media/batch-2/T6/p03.jpg?v=20261209135612",
+     "media/batch-2/T6/p04.jpg?v=20261209135612",
+     "media/batch-2/T6/p05.jpg?v=20261209135612",
+     "media/batch-2/T6/p06.jpg?v=20261209135612",
+     "media/batch-2/T6/p07.jpg?v=20261209135612",
+     "media/batch-2/T6/p08.jpg?v=20261209135612",
+     "media/batch-2/T6/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T6/tantra-b2-T6-2026-11-06-tantra.pdf?v=20261209003100",
+     "href": "media/batch-2/T6/tantra-b2-T6-2026-11-06-tantra.pdf?v=20261209135612",
      "name": "tantra-b2-T6-2026-11-06-tantra.pdf",
      "ext": "pdf",
      "bytes": 2101753,
@@ -1782,10 +1761,10 @@ window.STUDIO = {
     "title": "The offer sentence, slot by slot",
     "tall": false,
     "files": [
-     "media/batch-2/T7/image.jpg?v=20261209003100"
+     "media/batch-2/T7/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T7/tantra-b2-T7-2026-10-28-tantra.png?v=20261209003100",
+     "href": "media/batch-2/T7/tantra-b2-T7-2026-10-28-tantra.png?v=20261209135612",
      "name": "tantra-b2-T7-2026-10-28-tantra.png",
      "ext": "png",
      "bytes": 390264,
@@ -1910,10 +1889,10 @@ window.STUDIO = {
     "title": "Size your list backwards from revenue",
     "tall": false,
     "files": [
-     "media/batch-2/T8/image.jpg?v=20261209003100"
+     "media/batch-2/T8/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T8/tantra-b2-T8-2026-10-30-tantra.png?v=20261209003100",
+     "href": "media/batch-2/T8/tantra-b2-T8-2026-10-30-tantra.png?v=20261209135612",
      "name": "tantra-b2-T8-2026-10-30-tantra.png",
      "ext": "png",
      "bytes": 327529,
@@ -2037,10 +2016,10 @@ window.STUDIO = {
     "title": "Score every application before anyone gets on a call",
     "tall": false,
     "files": [
-     "media/batch-2/T9/image.jpg?v=20261209003100"
+     "media/batch-2/T9/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-2/T9/tantra-b2-T9-2026-11-03-tantra.png?v=20261209003100",
+     "href": "media/batch-2/T9/tantra-b2-T9-2026-11-03-tantra.png?v=20261209135612",
      "name": "tantra-b2-T9-2026-11-03-tantra.png",
      "ext": "png",
      "bytes": 1168748,
@@ -2164,19 +2143,19 @@ window.STUDIO = {
     "src": "batch-3/AC1",
     "title": "11 webinars in 9 slides",
     "files": [
-     "media/batch-3/AC1/p01.jpg?v=20261209003100",
-     "media/batch-3/AC1/p02.jpg?v=20261209003100",
-     "media/batch-3/AC1/p03.jpg?v=20261209003100",
-     "media/batch-3/AC1/p04.jpg?v=20261209003100",
-     "media/batch-3/AC1/p05.jpg?v=20261209003100",
-     "media/batch-3/AC1/p06.jpg?v=20261209003100",
-     "media/batch-3/AC1/p07.jpg?v=20261209003100",
-     "media/batch-3/AC1/p08.jpg?v=20261209003100",
-     "media/batch-3/AC1/p09.jpg?v=20261209003100",
-     "media/batch-3/AC1/p10.jpg?v=20261209003100"
+     "media/batch-3/AC1/p01.jpg?v=20261209135612",
+     "media/batch-3/AC1/p02.jpg?v=20261209135612",
+     "media/batch-3/AC1/p03.jpg?v=20261209135612",
+     "media/batch-3/AC1/p04.jpg?v=20261209135612",
+     "media/batch-3/AC1/p05.jpg?v=20261209135612",
+     "media/batch-3/AC1/p06.jpg?v=20261209135612",
+     "media/batch-3/AC1/p07.jpg?v=20261209135612",
+     "media/batch-3/AC1/p08.jpg?v=20261209135612",
+     "media/batch-3/AC1/p09.jpg?v=20261209135612",
+     "media/batch-3/AC1/p10.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-3/AC1/tantra-b3-AC1-2026-11-17-adi.pdf?v=20261209003100",
+     "href": "media/batch-3/AC1/tantra-b3-AC1-2026-11-17-adi.pdf?v=20261209135612",
      "name": "tantra-b3-AC1-2026-11-17-adi.pdf",
      "ext": "pdf",
      "bytes": 17346136,
@@ -2304,17 +2283,17 @@ window.STUDIO = {
     "src": "batch-3/AC3",
     "title": "The old way vs the new way of filling a pipeline",
     "files": [
-     "media/batch-3/AC3/p01.jpg?v=20261209003100",
-     "media/batch-3/AC3/p02.jpg?v=20261209003100",
-     "media/batch-3/AC3/p03.jpg?v=20261209003100",
-     "media/batch-3/AC3/p04.jpg?v=20261209003100",
-     "media/batch-3/AC3/p05.jpg?v=20261209003100",
-     "media/batch-3/AC3/p06.jpg?v=20261209003100",
-     "media/batch-3/AC3/p07.jpg?v=20261209003100",
-     "media/batch-3/AC3/p08.jpg?v=20261209003100"
+     "media/batch-3/AC3/p01.jpg?v=20261209135612",
+     "media/batch-3/AC3/p02.jpg?v=20261209135612",
+     "media/batch-3/AC3/p03.jpg?v=20261209135612",
+     "media/batch-3/AC3/p04.jpg?v=20261209135612",
+     "media/batch-3/AC3/p05.jpg?v=20261209135612",
+     "media/batch-3/AC3/p06.jpg?v=20261209135612",
+     "media/batch-3/AC3/p07.jpg?v=20261209135612",
+     "media/batch-3/AC3/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-3/AC3/tantra-b3-AC3-2026-11-20-adi.pdf?v=20261209003100",
+     "href": "media/batch-3/AC3/tantra-b3-AC3-2026-11-20-adi.pdf?v=20261209135612",
      "name": "tantra-b3-AC3-2026-11-20-adi.pdf",
      "ext": "pdf",
      "bytes": 3038677,
@@ -2433,17 +2412,17 @@ window.STUDIO = {
     "src": "batch-3/AC4",
     "title": "3 jobs your sales call can't do",
     "files": [
-     "media/batch-3/AC4/p01.jpg?v=20261209003100",
-     "media/batch-3/AC4/p02.jpg?v=20261209003100",
-     "media/batch-3/AC4/p03.jpg?v=20261209003100",
-     "media/batch-3/AC4/p04.jpg?v=20261209003100",
-     "media/batch-3/AC4/p05.jpg?v=20261209003100",
-     "media/batch-3/AC4/p06.jpg?v=20261209003100",
-     "media/batch-3/AC4/p07.jpg?v=20261209003100",
-     "media/batch-3/AC4/p08.jpg?v=20261209003100"
+     "media/batch-3/AC4/p01.jpg?v=20261209135612",
+     "media/batch-3/AC4/p02.jpg?v=20261209135612",
+     "media/batch-3/AC4/p03.jpg?v=20261209135612",
+     "media/batch-3/AC4/p04.jpg?v=20261209135612",
+     "media/batch-3/AC4/p05.jpg?v=20261209135612",
+     "media/batch-3/AC4/p06.jpg?v=20261209135612",
+     "media/batch-3/AC4/p07.jpg?v=20261209135612",
+     "media/batch-3/AC4/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-3/AC4/tantra-b3-AC4-2026-11-24-adi.pdf?v=20261209003100",
+     "href": "media/batch-3/AC4/tantra-b3-AC4-2026-11-24-adi.pdf?v=20261209135612",
      "name": "tantra-b3-AC4-2026-11-24-adi.pdf",
      "ext": "pdf",
      "bytes": 5091456,
@@ -2566,20 +2545,20 @@ window.STUDIO = {
     "src": "batch-3/AG1",
     "title": "The calendar invite blueprint",
     "files": [
-     "media/batch-3/AG1/poster.jpg?v=20261209003100"
+     "media/batch-3/AG1/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261209003100",
+    "video": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261209003100",
+      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.gif?v=20261209135612",
       "name": "tantra-b3-AG1-2026-11-19-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1097543
      },
      {
-      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261209003100",
+      "href": "media/batch-3/AG1/tantra-b3-AG1-2026-11-19-adi.mp4?v=20261209135612",
       "name": "tantra-b3-AG1-2026-11-19-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -2718,20 +2697,20 @@ window.STUDIO = {
     "src": "batch-3/AG2",
     "title": "Your funnel is one line of maths",
     "files": [
-     "media/batch-3/AG2/poster.jpg?v=20261209003100"
+     "media/batch-3/AG2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261209003100",
+    "video": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261209003100",
+      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.gif?v=20261209135612",
       "name": "tantra-b3-AG2-2026-11-16-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 742899
      },
      {
-      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261209003100",
+      "href": "media/batch-3/AG2/tantra-b3-AG2-2026-11-16-adi.mp4?v=20261209135612",
       "name": "tantra-b3-AG2-2026-11-16-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -2869,20 +2848,20 @@ window.STUDIO = {
     "src": "batch-3/AG3",
     "title": "250+ real funnel elements, 7 prompts",
     "files": [
-     "media/batch-3/AG3/poster.jpg?v=20261209003100"
+     "media/batch-3/AG3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261209003100",
+    "video": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261209003100",
+      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.gif?v=20261209135612",
       "name": "tantra-b3-AG3-2026-11-18-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 921048
      },
      {
-      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261209003100",
+      "href": "media/batch-3/AG3/tantra-b3-AG3-2026-11-18-adi.mp4?v=20261209135612",
       "name": "tantra-b3-AG3-2026-11-18-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -3025,20 +3004,20 @@ window.STUDIO = {
     "src": "batch-3/AG5",
     "title": "5 emails, 13 days, 1 subject line",
     "files": [
-     "media/batch-3/AG5/poster.jpg?v=20261209003100"
+     "media/batch-3/AG5/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261209003100",
+    "video": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261209003100",
+      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.gif?v=20261209135612",
       "name": "tantra-b3-AG5-2026-11-23-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1215489
      },
      {
-      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261209003100",
+      "href": "media/batch-3/AG5/tantra-b3-AG5-2026-11-23-adi.mp4?v=20261209135612",
       "name": "tantra-b3-AG5-2026-11-23-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -3176,20 +3155,20 @@ window.STUDIO = {
     "src": "batch-3/AG6",
     "title": "Your persona from 20 customers",
     "files": [
-     "media/batch-3/AG6/poster.jpg?v=20261209003100"
+     "media/batch-3/AG6/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261209003100",
+    "video": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261209003100",
+      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.gif?v=20261209135612",
       "name": "tantra-b3-AG6-2026-11-25-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1141335
      },
      {
-      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261209003100",
+      "href": "media/batch-3/AG6/tantra-b3-AG6-2026-11-25-adi.mp4?v=20261209135612",
       "name": "tantra-b3-AG6-2026-11-25-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -3325,17 +3304,17 @@ window.STUDIO = {
     "src": "batch-3/TC3",
     "title": "Your funnel before AI and after AI",
     "files": [
-     "media/batch-3/TC3/p01.jpg?v=20261209003100",
-     "media/batch-3/TC3/p02.jpg?v=20261209003100",
-     "media/batch-3/TC3/p03.jpg?v=20261209003100",
-     "media/batch-3/TC3/p04.jpg?v=20261209003100",
-     "media/batch-3/TC3/p05.jpg?v=20261209003100",
-     "media/batch-3/TC3/p06.jpg?v=20261209003100",
-     "media/batch-3/TC3/p07.jpg?v=20261209003100",
-     "media/batch-3/TC3/p08.jpg?v=20261209003100"
+     "media/batch-3/TC3/p01.jpg?v=20261209135612",
+     "media/batch-3/TC3/p02.jpg?v=20261209135612",
+     "media/batch-3/TC3/p03.jpg?v=20261209135612",
+     "media/batch-3/TC3/p04.jpg?v=20261209135612",
+     "media/batch-3/TC3/p05.jpg?v=20261209135612",
+     "media/batch-3/TC3/p06.jpg?v=20261209135612",
+     "media/batch-3/TC3/p07.jpg?v=20261209135612",
+     "media/batch-3/TC3/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-3/TC3/tantra-b3-TC3-2026-11-18-tantra.pdf?v=20261209003100",
+     "href": "media/batch-3/TC3/tantra-b3-TC3-2026-11-18-tantra.pdf?v=20261209135612",
      "name": "tantra-b3-TC3-2026-11-18-tantra.pdf",
      "ext": "pdf",
      "bytes": 1062991,
@@ -3477,10 +3456,10 @@ window.STUDIO = {
     "title": "The 8-part prompt skeleton",
     "tall": false,
     "files": [
-     "media/batch-3/TG1/image.jpg?v=20261209003100"
+     "media/batch-3/TG1/image.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-3/TG1/tantra-b3-TG1-2026-11-16-tantra.png?v=20261209003100",
+     "href": "media/batch-3/TG1/tantra-b3-TG1-2026-11-16-tantra.png?v=20261209135612",
      "name": "tantra-b3-TG1-2026-11-16-tantra.png",
      "ext": "png",
      "bytes": 343366,
@@ -3630,20 +3609,20 @@ window.STUDIO = {
     "src": "batch-3/TG2",
     "title": "The registration page in 9 blocks",
     "files": [
-     "media/batch-3/TG2/poster.jpg?v=20261209003100"
+     "media/batch-3/TG2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261209003100",
+    "video": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261209003100",
+      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.gif?v=20261209135612",
       "name": "tantra-b3-TG2-2026-11-17-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1155621
      },
      {
-      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261209003100",
+      "href": "media/batch-3/TG2/tantra-b3-TG2-2026-11-17-tantra.mp4?v=20261209135612",
       "name": "tantra-b3-TG2-2026-11-17-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -3793,20 +3772,20 @@ window.STUDIO = {
     "src": "batch-3/TG3",
     "title": "Every outreach limit on one card",
     "files": [
-     "media/batch-3/TG3/poster.jpg?v=20261209003100"
+     "media/batch-3/TG3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261209003100",
+    "video": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261209003100",
+      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.gif?v=20261209135612",
       "name": "tantra-b3-TG3-2026-11-19-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1097168
      },
      {
-      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261209003100",
+      "href": "media/batch-3/TG3/tantra-b3-TG3-2026-11-19-tantra.mp4?v=20261209135612",
       "name": "tantra-b3-TG3-2026-11-19-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -3956,20 +3935,20 @@ window.STUDIO = {
     "title": "A clock on every pipeline stage",
     "as": "mp4",
     "files": [
-     "media/batch-3/TG4/poster.jpg?v=20261209003100"
+     "media/batch-3/TG4/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261209003100",
+    "video": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261209003100",
+      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.mp4?v=20261209135612",
       "name": "tantra-b3-TG4-2026-11-20-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 1009604
      },
      {
-      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.gif?v=20261209003100",
+      "href": "media/batch-3/TG4/tantra-b3-TG4-2026-11-20-tantra.gif?v=20261209135612",
       "name": "tantra-b3-TG4-2026-11-20-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
@@ -4126,20 +4105,20 @@ window.STUDIO = {
     "src": "batch-3/TG6",
     "title": "Keep outreach off your main domain",
     "files": [
-     "media/batch-3/TG6/poster.jpg?v=20261209003100"
+     "media/batch-3/TG6/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261209003100",
+    "video": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261209003100",
+      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.gif?v=20261209135612",
       "name": "tantra-b3-TG6-2026-11-23-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 366551
      },
      {
-      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261209003100",
+      "href": "media/batch-3/TG6/tantra-b3-TG6-2026-11-23-tantra.mp4?v=20261209135612",
       "name": "tantra-b3-TG6-2026-11-23-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -4271,7 +4250,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-26",
+   "date": "2026-12-15",
    "short": "One line of maths for your funnel",
    "pillar": "Earn trust at scale",
    "idea": "Four numbers decide how many customers you get. Write your funnel as one line of maths and the weak step shows itself.",
@@ -4288,21 +4267,21 @@ window.STUDIO = {
     "src": "batch-4/EA1",
     "title": "The 4-Number Revenue Equation Sheet",
     "files": [
-     "media/batch-4/EA1/poster.jpg?v=20261209003100"
+     "media/batch-4/EA1/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.gif?v=20261209003100",
+    "video": "media/batch-4/EA1/tantra-b4-EA1-2026-12-15-ben.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.gif?v=20261209003100",
-      "name": "tantra-b4-EA1-2026-11-26-ben.gif",
+      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-12-15-ben.gif?v=20261209135612",
+      "name": "tantra-b4-EA1-2026-12-15-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 689540
      },
      {
-      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-11-26-ben.mp4?v=20261209003100",
-      "name": "tantra-b4-EA1-2026-11-26-ben.mp4",
+      "href": "media/batch-4/EA1/tantra-b4-EA1-2026-12-15-ben.mp4?v=20261209135612",
+      "name": "tantra-b4-EA1-2026-12-15-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 350924
@@ -4423,7 +4402,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-01",
+   "date": "2026-12-16",
    "short": "Every prompt, the same 8 parts",
    "pillar": "Win their attention",
    "idea": "Bad AI output usually comes from a one-line prompt. A good prompt has the same 8 parts every time.",
@@ -4440,21 +4419,21 @@ window.STUDIO = {
     "src": "batch-4/EA2",
     "title": "The 8-Part Prompt Skeleton",
     "files": [
-     "media/batch-4/EA2/poster.jpg?v=20261209003100"
+     "media/batch-4/EA2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.gif?v=20261209003100",
+    "video": "media/batch-4/EA2/tantra-b4-EA2-2026-12-16-ben.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.gif?v=20261209003100",
-      "name": "tantra-b4-EA2-2026-12-01-ben.gif",
+      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-16-ben.gif?v=20261209135612",
+      "name": "tantra-b4-EA2-2026-12-16-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 598489
      },
      {
-      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-01-ben.mp4?v=20261209003100",
-      "name": "tantra-b4-EA2-2026-12-01-ben.mp4",
+      "href": "media/batch-4/EA2/tantra-b4-EA2-2026-12-16-ben.mp4?v=20261209135612",
+      "name": "tantra-b4-EA2-2026-12-16-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 250027
@@ -4573,7 +4552,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-03",
+   "date": "2026-12-18",
    "short": "The first half of an SDR's job",
    "pillar": "Reach every buyer",
    "idea": "Claude can do the first half of an SDR's job: find, check, sort and draft. Five tasks, and where a person steps in.",
@@ -4590,21 +4569,21 @@ window.STUDIO = {
     "src": "batch-4/EA3",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/EA3/poster.jpg?v=20261209003100"
+     "media/batch-4/EA3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.gif?v=20261209003100",
+    "video": "media/batch-4/EA3/tantra-b4-EA3-2026-12-18-ben.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.gif?v=20261209003100",
-      "name": "tantra-b4-EA3-2026-12-03-ben.gif",
+      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-18-ben.gif?v=20261209135612",
+      "name": "tantra-b4-EA3-2026-12-18-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 703349
      },
      {
-      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-03-ben.mp4?v=20261209003100",
-      "name": "tantra-b4-EA3-2026-12-03-ben.mp4",
+      "href": "media/batch-4/EA3/tantra-b4-EA3-2026-12-18-ben.mp4?v=20261209135612",
+      "name": "tantra-b4-EA3-2026-12-18-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 381457
@@ -4726,7 +4705,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-08",
+   "date": "2026-12-21",
    "short": "Is your session in their calendar?",
    "pillar": "Reach every buyer",
    "idea": "Your buyers check their calendar every morning. A calendar invite puts your session there, written like a meeting.",
@@ -4743,21 +4722,21 @@ window.STUDIO = {
     "src": "batch-4/EA4",
     "title": "The Calendar Invite Blueprint",
     "files": [
-     "media/batch-4/EA4/poster.jpg?v=20261209003100"
+     "media/batch-4/EA4/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.gif?v=20261209003100",
+    "video": "media/batch-4/EA4/tantra-b4-EA4-2026-12-21-ben.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.gif?v=20261209003100",
-      "name": "tantra-b4-EA4-2026-12-08-ben.gif",
+      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-21-ben.gif?v=20261209135612",
+      "name": "tantra-b4-EA4-2026-12-21-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 823749
      },
      {
-      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-08-ben.mp4?v=20261209003100",
-      "name": "tantra-b4-EA4-2026-12-08-ben.mp4",
+      "href": "media/batch-4/EA4/tantra-b4-EA4-2026-12-21-ben.mp4?v=20261209135612",
+      "name": "tantra-b4-EA4-2026-12-21-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 401590
@@ -4878,7 +4857,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-11-26",
-   "date": "2026-11-25",
+   "date": "2026-12-14",
    "short": "Draft a whole funnel from one brief",
    "pillar": "AI orchestration",
    "idea": "Set up Claude to draft a whole funnel from one brief: one project, one brief file, one prompt per piece, a person approves.",
@@ -4895,19 +4874,19 @@ window.STUDIO = {
     "src": "batch-4/EC1",
     "title": "Draft a Whole Funnel From One Brief",
     "files": [
-     "media/batch-4/EC1/p01.jpg?v=20261209003100",
-     "media/batch-4/EC1/p02.jpg?v=20261209003100",
-     "media/batch-4/EC1/p03.jpg?v=20261209003100",
-     "media/batch-4/EC1/p04.jpg?v=20261209003100",
-     "media/batch-4/EC1/p05.jpg?v=20261209003100",
-     "media/batch-4/EC1/p06.jpg?v=20261209003100",
-     "media/batch-4/EC1/p07.jpg?v=20261209003100",
-     "media/batch-4/EC1/p08.jpg?v=20261209003100",
-     "media/batch-4/EC1/p09.jpg?v=20261209003100"
+     "media/batch-4/EC1/p01.jpg?v=20261209135612",
+     "media/batch-4/EC1/p02.jpg?v=20261209135612",
+     "media/batch-4/EC1/p03.jpg?v=20261209135612",
+     "media/batch-4/EC1/p04.jpg?v=20261209135612",
+     "media/batch-4/EC1/p05.jpg?v=20261209135612",
+     "media/batch-4/EC1/p06.jpg?v=20261209135612",
+     "media/batch-4/EC1/p07.jpg?v=20261209135612",
+     "media/batch-4/EC1/p08.jpg?v=20261209135612",
+     "media/batch-4/EC1/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/EC1/tantra-b4-EC1-2026-11-25-ben.pdf?v=20261209003100",
-     "name": "tantra-b4-EC1-2026-11-25-ben.pdf",
+     "href": "media/batch-4/EC1/tantra-b4-EC1-2026-12-14-ben.pdf?v=20261209135612",
+     "name": "tantra-b4-EC1-2026-12-14-ben.pdf",
      "ext": "pdf",
      "bytes": 5292298,
      "pages": 9,
@@ -5014,7 +4993,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-12-03",
-   "date": "2026-12-02",
+   "date": "2026-12-17",
    "short": "Count every sign-up once",
    "pillar": "Measure and improve",
    "idea": "Funnel numbers only mean something when every sign-up is counted once and traced to its source. The tracking setup in plain steps.",
@@ -5031,18 +5010,18 @@ window.STUDIO = {
     "src": "batch-4/EC2",
     "title": "Count Every Sign-Up Once",
     "files": [
-     "media/batch-4/EC2/p01.jpg?v=20261209003100",
-     "media/batch-4/EC2/p02.jpg?v=20261209003100",
-     "media/batch-4/EC2/p03.jpg?v=20261209003100",
-     "media/batch-4/EC2/p04.jpg?v=20261209003100",
-     "media/batch-4/EC2/p05.jpg?v=20261209003100",
-     "media/batch-4/EC2/p06.jpg?v=20261209003100",
-     "media/batch-4/EC2/p07.jpg?v=20261209003100",
-     "media/batch-4/EC2/p08.jpg?v=20261209003100"
+     "media/batch-4/EC2/p01.jpg?v=20261209135612",
+     "media/batch-4/EC2/p02.jpg?v=20261209135612",
+     "media/batch-4/EC2/p03.jpg?v=20261209135612",
+     "media/batch-4/EC2/p04.jpg?v=20261209135612",
+     "media/batch-4/EC2/p05.jpg?v=20261209135612",
+     "media/batch-4/EC2/p06.jpg?v=20261209135612",
+     "media/batch-4/EC2/p07.jpg?v=20261209135612",
+     "media/batch-4/EC2/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/EC2/tantra-b4-EC2-2026-12-02-ben.pdf?v=20261209003100",
-     "name": "tantra-b4-EC2-2026-12-02-ben.pdf",
+     "href": "media/batch-4/EC2/tantra-b4-EC2-2026-12-17-ben.pdf?v=20261209135612",
+     "name": "tantra-b4-EC2-2026-12-17-ben.pdf",
      "ext": "pdf",
      "bytes": 2411302,
      "pages": 8,
@@ -5150,7 +5129,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-12-10",
-   "date": "2026-12-09",
+   "date": "2026-12-22",
    "short": "Old prompt vs new prompt",
    "pillar": "Win their attention",
    "idea": "\"Write me a landing page\" gets a weak draft; a prompt with your facts, a template and rules gets a usable one. Do vs don't, with the full prompt.",
@@ -5167,20 +5146,20 @@ window.STUDIO = {
     "src": "batch-4/EC3",
     "title": "Pro AI Prompts for Funnel Pages",
     "files": [
-     "media/batch-4/EC3/p01.jpg?v=20261209003100",
-     "media/batch-4/EC3/p02.jpg?v=20261209003100",
-     "media/batch-4/EC3/p03.jpg?v=20261209003100",
-     "media/batch-4/EC3/p04.jpg?v=20261209003100",
-     "media/batch-4/EC3/p05.jpg?v=20261209003100",
-     "media/batch-4/EC3/p06.jpg?v=20261209003100",
-     "media/batch-4/EC3/p07.jpg?v=20261209003100",
-     "media/batch-4/EC3/p08.jpg?v=20261209003100"
+     "media/batch-4/EC3/p01.jpg?v=20261209135612",
+     "media/batch-4/EC3/p02.jpg?v=20261209135612",
+     "media/batch-4/EC3/p03.jpg?v=20261209135612",
+     "media/batch-4/EC3/p04.jpg?v=20261209135612",
+     "media/batch-4/EC3/p05.jpg?v=20261209135612",
+     "media/batch-4/EC3/p06.jpg?v=20261209135612",
+     "media/batch-4/EC3/p07.jpg?v=20261209135612",
+     "media/batch-4/EC3/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/EC3/tantra-b4-EC3-2026-12-09-ben.pdf?v=20261209003100",
-     "name": "tantra-b4-EC3-2026-12-09-ben.pdf",
+     "href": "media/batch-4/EC3/tantra-b4-EC3-2026-12-22-ben.pdf?v=20261209135612",
+     "name": "tantra-b4-EC3-2026-12-22-ben.pdf",
      "ext": "pdf",
-     "bytes": 3304547,
+     "bytes": 3255227,
      "pages": 8,
      "w": 1080,
      "h": 1350
@@ -5288,7 +5267,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-12-17",
-   "date": "2026-12-10",
+   "date": "2026-12-23",
    "short": "Four automations to check first",
    "pillar": "Earn trust at scale",
    "idea": "Traffic is on, sign-ups are flat, everyone blames the ads. It is usually the automations behind the page. Four to check first.",
@@ -5305,18 +5284,18 @@ window.STUDIO = {
     "src": "batch-4/EC4",
     "title": "Four Automations Behind a Flat Sign-up Rate",
     "files": [
-     "media/batch-4/EC4/p01.jpg?v=20261209003100",
-     "media/batch-4/EC4/p02.jpg?v=20261209003100",
-     "media/batch-4/EC4/p03.jpg?v=20261209003100",
-     "media/batch-4/EC4/p04.jpg?v=20261209003100",
-     "media/batch-4/EC4/p05.jpg?v=20261209003100",
-     "media/batch-4/EC4/p06.jpg?v=20261209003100",
-     "media/batch-4/EC4/p07.jpg?v=20261209003100",
-     "media/batch-4/EC4/p08.jpg?v=20261209003100"
+     "media/batch-4/EC4/p01.jpg?v=20261209135612",
+     "media/batch-4/EC4/p02.jpg?v=20261209135612",
+     "media/batch-4/EC4/p03.jpg?v=20261209135612",
+     "media/batch-4/EC4/p04.jpg?v=20261209135612",
+     "media/batch-4/EC4/p05.jpg?v=20261209135612",
+     "media/batch-4/EC4/p06.jpg?v=20261209135612",
+     "media/batch-4/EC4/p07.jpg?v=20261209135612",
+     "media/batch-4/EC4/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/EC4/tantra-b4-EC4-2026-12-10-ben.pdf?v=20261209003100",
-     "name": "tantra-b4-EC4-2026-12-10-ben.pdf",
+     "href": "media/batch-4/EC4/tantra-b4-EC4-2026-12-23-ben.pdf?v=20261209135612",
+     "name": "tantra-b4-EC4-2026-12-23-ben.pdf",
      "ext": "pdf",
      "bytes": 3779382,
      "pages": 8,
@@ -5424,7 +5403,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-24",
+   "date": "2026-12-11",
    "short": "Book the call, see the proof",
    "pillar": "Close",
    "idea": "Put the booking calendar and the proof on one page: case studies, measured numbers and what happens on the call beside the calendar.",
@@ -5441,21 +5420,21 @@ window.STUDIO = {
     "src": "batch-4/EG3",
     "title": "The Book-a-Call Page (With Case Studies)",
     "files": [
-     "media/batch-4/EG3/poster.jpg?v=20261209003100"
+     "media/batch-4/EG3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.gif?v=20261209003100",
+    "video": "media/batch-4/EG3/tantra-b4-EG3-2026-12-11-ben.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.gif?v=20261209003100",
-      "name": "tantra-b4-EG3-2026-11-24-ben.gif",
+      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-12-11-ben.gif?v=20261209135612",
+      "name": "tantra-b4-EG3-2026-12-11-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 717762
      },
      {
-      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-11-24-ben.mp4?v=20261209003100",
-      "name": "tantra-b4-EG3-2026-11-24-ben.mp4",
+      "href": "media/batch-4/EG3/tantra-b4-EG3-2026-12-11-ben.mp4?v=20261209135612",
+      "name": "tantra-b4-EG3-2026-12-11-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 599423
@@ -5577,7 +5556,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-11-26",
-   "date": "2026-11-25",
+   "date": "2026-12-14",
    "short": "5 traffic channels",
    "pillar": "Reach every buyer",
    "idea": "Your buyers are already in five places: what each traffic channel is for, what it needs before you switch it on, and the one number to watch.",
@@ -5594,19 +5573,19 @@ window.STUDIO = {
     "src": "batch-4/HC1",
     "title": "5 Traffic Channels You Can Switch On",
     "files": [
-     "media/batch-4/HC1/p01.jpg?v=20261209003100",
-     "media/batch-4/HC1/p02.jpg?v=20261209003100",
-     "media/batch-4/HC1/p03.jpg?v=20261209003100",
-     "media/batch-4/HC1/p04.jpg?v=20261209003100",
-     "media/batch-4/HC1/p05.jpg?v=20261209003100",
-     "media/batch-4/HC1/p06.jpg?v=20261209003100",
-     "media/batch-4/HC1/p07.jpg?v=20261209003100",
-     "media/batch-4/HC1/p08.jpg?v=20261209003100",
-     "media/batch-4/HC1/p09.jpg?v=20261209003100"
+     "media/batch-4/HC1/p01.jpg?v=20261209135612",
+     "media/batch-4/HC1/p02.jpg?v=20261209135612",
+     "media/batch-4/HC1/p03.jpg?v=20261209135612",
+     "media/batch-4/HC1/p04.jpg?v=20261209135612",
+     "media/batch-4/HC1/p05.jpg?v=20261209135612",
+     "media/batch-4/HC1/p06.jpg?v=20261209135612",
+     "media/batch-4/HC1/p07.jpg?v=20261209135612",
+     "media/batch-4/HC1/p08.jpg?v=20261209135612",
+     "media/batch-4/HC1/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/HC1/tantra-b4-HC1-2026-11-25-bhaskar.pdf?v=20261209003100",
-     "name": "tantra-b4-HC1-2026-11-25-bhaskar.pdf",
+     "href": "media/batch-4/HC1/tantra-b4-HC1-2026-12-14-bhaskar.pdf?v=20261209135612",
+     "name": "tantra-b4-HC1-2026-12-14-bhaskar.pdf",
      "ext": "pdf",
      "bytes": 1788365,
      "pages": 9,
@@ -5716,7 +5695,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-12-03",
-   "date": "2026-12-02",
+   "date": "2026-12-17",
    "short": "Old vs new sales calendar",
    "pillar": "Win their attention",
    "idea": "The old way vs the new way of filling a sales calendar, in five plain pairs.",
@@ -5733,18 +5712,18 @@ window.STUDIO = {
     "src": "batch-4/HC3",
     "title": "The Old vs the New Way to Fill a Sales Calendar",
     "files": [
-     "media/batch-4/HC3/p01.jpg?v=20261209003100",
-     "media/batch-4/HC3/p02.jpg?v=20261209003100",
-     "media/batch-4/HC3/p03.jpg?v=20261209003100",
-     "media/batch-4/HC3/p04.jpg?v=20261209003100",
-     "media/batch-4/HC3/p05.jpg?v=20261209003100",
-     "media/batch-4/HC3/p06.jpg?v=20261209003100",
-     "media/batch-4/HC3/p07.jpg?v=20261209003100",
-     "media/batch-4/HC3/p08.jpg?v=20261209003100"
+     "media/batch-4/HC3/p01.jpg?v=20261209135612",
+     "media/batch-4/HC3/p02.jpg?v=20261209135612",
+     "media/batch-4/HC3/p03.jpg?v=20261209135612",
+     "media/batch-4/HC3/p04.jpg?v=20261209135612",
+     "media/batch-4/HC3/p05.jpg?v=20261209135612",
+     "media/batch-4/HC3/p06.jpg?v=20261209135612",
+     "media/batch-4/HC3/p07.jpg?v=20261209135612",
+     "media/batch-4/HC3/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/HC3/tantra-b4-HC3-2026-12-02-bhaskar.pdf?v=20261209003100",
-     "name": "tantra-b4-HC3-2026-12-02-bhaskar.pdf",
+     "href": "media/batch-4/HC3/tantra-b4-HC3-2026-12-17-bhaskar.pdf?v=20261209135612",
+     "name": "tantra-b4-HC3-2026-12-17-bhaskar.pdf",
      "ext": "pdf",
      "bytes": 1357408,
      "pages": 8,
@@ -5847,16 +5826,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-24",
+   "date": "2026-12-11",
    "short": "The countdown content calendar",
    "pillar": "Content and traffic",
    "idea": "Plan the posts before a live session as a dated countdown: 12 posts over 4 weeks, about 40% inviting.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "BK02",
-    "creator": "Bharath Krishna Pai",
-    "what": "Animated calendar fill, 720x900 GIF: cream canvas, calendar filling around fixed grey events, tilted note with a hand-drawn arrow onto a count-up pill, full-width orange keyword bar",
-    "url": "https://www.linkedin.com/posts/bkp31415_i-finally-did-it-claude-is-now-connected-activity-7523976570722488320-GOVE"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "HG1: The Event Countdown Content Calendar (Bhaskar Dev). REDESIGNED 9 Dec 2026, original layout (was after BK02, a week calendar grid with a tilted note: Nelbin, no look of the team's other-brand posts). Bhaskar's palette: midnight navy, sunflower yellow. The four weeks as a countdown dial: 28 day ticks round a ring, 12 post dots on it (white for a teaching post, yellow for an invite, the invites bunching up as the date nears), the session at the end of the ring. Motion: the ticks run round, the dots pop in date order, the centre counts the days.",
+    "replaced": "BK02 (Bharath Krishna Pai): too close to a team member's other-brand post"
    },
    "copy_basis": "BK02 template: caps announcement with a colon, CTA bookend and pointer, 'What's inside', eight arrow lines (first five led by a number, biggest first), ease line, conditional offer, CTA bookend",
    "media": {
@@ -5864,24 +5843,17 @@ window.STUDIO = {
     "src": "batch-4/HG1",
     "title": "The Event Countdown Content Calendar",
     "files": [
-     "media/batch-4/HG1/poster.jpg?v=20261209003100"
+     "media/batch-4/HG1/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.gif?v=20261209003100",
+    "video": "media/batch-4/HG1/tantra-b4-HG1-2026-12-11-bhaskar.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.gif?v=20261209003100",
-      "name": "tantra-b4-HG1-2026-11-24-bhaskar.gif",
+      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-12-11-bhaskar.gif?v=20261209135612",
+      "name": "tantra-b4-HG1-2026-12-11-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 571849
-     },
-     {
-      "href": "media/batch-4/HG1/tantra-b4-HG1-2026-11-24-bhaskar.mp4?v=20261209003100",
-      "name": "tantra-b4-HG1-2026-11-24-bhaskar.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 349482
+      "bytes": 533439
      }
     ]
    },
@@ -6000,7 +5972,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-26",
+   "date": "2026-12-15",
    "short": "Your offer, scored out of 40",
    "pillar": "Offer",
    "idea": "Score the four value-equation levers like a sceptic, fix the two lowest, then rewrite the offer.",
@@ -6017,21 +5989,21 @@ window.STUDIO = {
     "src": "batch-4/HG2",
     "title": "The Value Equation Scorecard",
     "files": [
-     "media/batch-4/HG2/poster.jpg?v=20261209003100"
+     "media/batch-4/HG2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.gif?v=20261209003100",
+    "video": "media/batch-4/HG2/tantra-b4-HG2-2026-12-15-bhaskar.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.gif?v=20261209003100",
-      "name": "tantra-b4-HG2-2026-11-26-bhaskar.gif",
+      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-12-15-bhaskar.gif?v=20261209135612",
+      "name": "tantra-b4-HG2-2026-12-15-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 648431
      },
      {
-      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-11-26-bhaskar.mp4?v=20261209003100",
-      "name": "tantra-b4-HG2-2026-11-26-bhaskar.mp4",
+      "href": "media/batch-4/HG2/tantra-b4-HG2-2026-12-15-bhaskar.mp4?v=20261209135612",
+      "name": "tantra-b4-HG2-2026-12-15-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 350158
@@ -6154,16 +6126,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-01",
+   "date": "2026-12-16",
    "short": "The entry offer pays for the traffic",
    "pillar": "Offer",
    "idea": "The offer ladder: five rungs, with the entry offer priced to cover the traffic that brought the buyer in.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "NJ07",
-    "creator": "Nelbin Joseph",
-    "what": "Animated neon sign results board: neon tubes on dark brick, a power cut and a piece-by-piece relight, a hero box, two support boxes, a black footer keyword pill",
-    "url": "https://www.linkedin.com/posts/nelbin-xav_claude-generated-41-qualified-meetings-in-activity-7514220098216415232-RMQl"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "HG3: The Offer Ladder Worksheet (Bhaskar Dev). REDESIGNED 9 Dec 2026, original layout (was after NJ07, a neon sign on a brick wall; recoloured first, then rebuilt: Nelbin, no look of the team's other-brand posts). Bhaskar's palette: midnight navy, sunflower yellow. The ladder as a flat staircase of five rising blocks, the entry rung in yellow with a note wired to it. Motion: the steps rise one by one from the base line, the entry step lifts last and its note draws in.",
+    "replaced": "NJ07 (Nelbin Joseph): too close to a team member's other-brand post"
    },
    "copy_basis": "NJ07 template: claim, question and answer, 'most people underestimate' line, three dash-free shallow-use lines, turn, catch, condition, arrow list, distinction line, offer and CTA",
    "media": {
@@ -6172,24 +6144,17 @@ window.STUDIO = {
     "title": "The Offer Ladder Worksheet",
     "as": "mp4",
     "files": [
-     "media/batch-4/HG3/poster.jpg?v=20261209003100"
+     "media/batch-4/HG3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261209003100",
+    "video": "media/batch-4/HG3/tantra-b4-HG3-2026-12-16-bhaskar.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.mp4?v=20261209003100",
-      "name": "tantra-b4-HG3-2026-12-01-bhaskar.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 488400
-     },
-     {
-      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-01-bhaskar.gif?v=20261209003100",
-      "name": "tantra-b4-HG3-2026-12-01-bhaskar.gif",
+      "href": "media/batch-4/HG3/tantra-b4-HG3-2026-12-16-bhaskar.gif?v=20261209135612",
+      "name": "tantra-b4-HG3-2026-12-16-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 1347173
+      "bytes": 501019
      }
     ]
    },
@@ -6308,7 +6273,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-03",
+   "date": "2026-12-18",
    "short": "Teach four times, invite once",
    "pillar": "Content and traffic",
    "idea": "About one post in five invites a reply; each reply gets a DM, a day 3 and a day 10 follow-up, then you stop.",
@@ -6325,21 +6290,21 @@ window.STUDIO = {
     "src": "batch-4/HG6",
     "title": "The 1-in-5 Post and DM Flow",
     "files": [
-     "media/batch-4/HG6/poster.jpg?v=20261209003100"
+     "media/batch-4/HG6/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.gif?v=20261209003100",
+    "video": "media/batch-4/HG6/tantra-b4-HG6-2026-12-18-bhaskar.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.gif?v=20261209003100",
-      "name": "tantra-b4-HG6-2026-12-03-bhaskar.gif",
+      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-18-bhaskar.gif?v=20261209135612",
+      "name": "tantra-b4-HG6-2026-12-18-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 794944
      },
      {
-      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-03-bhaskar.mp4?v=20261209003100",
-      "name": "tantra-b4-HG6-2026-12-03-bhaskar.mp4",
+      "href": "media/batch-4/HG6/tantra-b4-HG6-2026-12-18-bhaskar.mp4?v=20261209135612",
+      "name": "tantra-b4-HG6-2026-12-18-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 421321
@@ -6460,16 +6425,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-24",
+   "date": "2026-12-11",
    "short": "The invite that lands in their calendar",
    "pillar": "Reach every buyer",
    "idea": "Buyers skim their inbox but check their calendar every morning. Put your session in their calendar with an invite written like a meeting.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "BK02",
-    "creator": "Bharath Krishna Pai",
-    "what": "Animated calendar fill, 720x900 GIF: cream canvas, calendar filling around fixed grey events, tilted note with a hand-drawn arrow onto a count-up pill, full-width orange keyword bar",
-    "url": "https://www.linkedin.com/posts/bkp31415_i-finally-did-it-claude-is-now-connected-activity-7523976570722488320-GOVE"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "NA1: The Calendar Invite Blueprint (Nelbin Joseph). REDESIGNED 9 Dec 2026, original layout (was after BK02, a week calendar grid: Nelbin, no look of the team's other-brand posts). Light black-and-pink: blush paper, one white invite card taken apart like an anatomy drawing, four pink numbered callouts wired to the parts they explain, a three-number strip, an ink keyword strip. Motion: the card lands, its parts fade in, each callout's wire draws and its number pops.",
+    "replaced": "BK02 (Bharath Krishna Pai): too close to a team member's other-brand post"
    },
    "copy_basis": "BK02 template: caps hook with a colon, CTA bookend and pointer, 'What's inside:' with arrow lines (numbered ones first), a conditional offer with an ellipsis, CTA bookend repeated",
    "media": {
@@ -6477,24 +6442,17 @@ window.STUDIO = {
     "src": "batch-4/NA1",
     "title": "The Calendar Invite Blueprint",
     "files": [
-     "media/batch-4/NA1/poster.jpg?v=20261209003100"
+     "media/batch-4/NA1/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.gif?v=20261209003100",
+    "video": "media/batch-4/NA1/tantra-b4-NA1-2026-12-11-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.gif?v=20261209003100",
-      "name": "tantra-b4-NA1-2026-11-24-nelbin.gif",
+      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-12-11-nelbin.gif?v=20261209135612",
+      "name": "tantra-b4-NA1-2026-12-11-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 600769
-     },
-     {
-      "href": "media/batch-4/NA1/tantra-b4-NA1-2026-11-24-nelbin.mp4?v=20261209003100",
-      "name": "tantra-b4-NA1-2026-11-24-nelbin.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 426301
+      "bytes": 765521
      }
     ]
    },
@@ -6613,7 +6571,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-26",
+   "date": "2026-12-14",
    "short": "An AI SDR that waits for a yes",
    "pillar": "Reach every buyer",
    "idea": "Before you hire another SDR, let an AI SDR do the finding, checking and drafting. Your team approves and takes the calls.",
@@ -6630,21 +6588,21 @@ window.STUDIO = {
     "src": "batch-4/NA2",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/NA2/poster.jpg?v=20261209003100"
+     "media/batch-4/NA2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.gif?v=20261209003100",
+    "video": "media/batch-4/NA2/tantra-b4-NA2-2026-12-14-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.gif?v=20261209003100",
-      "name": "tantra-b4-NA2-2026-11-26-nelbin.gif",
+      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-12-14-nelbin.gif?v=20261209135612",
+      "name": "tantra-b4-NA2-2026-12-14-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 373624
      },
      {
-      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-11-26-nelbin.mp4?v=20261209003100",
-      "name": "tantra-b4-NA2-2026-11-26-nelbin.mp4",
+      "href": "media/batch-4/NA2/tantra-b4-NA2-2026-12-14-nelbin.mp4?v=20261209135612",
+      "name": "tantra-b4-NA2-2026-12-14-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 204207
@@ -6766,16 +6724,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-01",
+   "date": "2026-12-15",
    "short": "Every channel has a speed limit",
    "pillar": "Reach every buyer",
    "idea": "Every outreach channel has a limit. Go over it and LinkedIn restricts you, SMS splits, subject lines get cut. One card with every limit.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID04",
-    "creator": "Ipsita Dhar",
-    "what": "Animated phone notification stack: glossy phone on a peach-to-coral gradient, a lock screen with notification cards stacking one by one",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_breaking-claude-now-grows-your-linkedin-activity-7520718602677682176-W22g"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "NA3: The Outreach Limits Cheat Sheet (Nelbin Joseph). REDESIGNED 9 Dec 2026, original layout (was after ID04, a phone lock screen with stacked notifications: Nelbin, no look of the team's other-brand posts). Dark black-and-pink: five road speed-limit signs, white discs with hot pink rings, one per channel, each number counting up to its limit, the rule under each sign. Motion: the signs drop in one by one and their numbers count up.",
+    "replaced": "ID04 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID04 template: two-line hook, a turn, an insight line, an equation pair, 'Here's what's inside:' arrow inventory, a caps label line, a short close",
    "media": {
@@ -6783,24 +6741,17 @@ window.STUDIO = {
     "src": "batch-4/NA3",
     "title": "The Outreach Limits Cheat Sheet",
     "files": [
-     "media/batch-4/NA3/poster.jpg?v=20261209003100"
+     "media/batch-4/NA3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.gif?v=20261209003100",
+    "video": "media/batch-4/NA3/tantra-b4-NA3-2026-12-15-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.gif?v=20261209003100",
-      "name": "tantra-b4-NA3-2026-12-01-nelbin.gif",
+      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-15-nelbin.gif?v=20261209135612",
+      "name": "tantra-b4-NA3-2026-12-15-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 406176
-     },
-     {
-      "href": "media/batch-4/NA3/tantra-b4-NA3-2026-12-01-nelbin.mp4?v=20261209003100",
-      "name": "tantra-b4-NA3-2026-12-01-nelbin.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 330050
+      "bytes": 973090
      }
     ]
    },
@@ -6918,16 +6869,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-03",
+   "date": "2026-12-16",
    "short": "Follow up where they actually look",
    "pillar": "Reach every buyer",
    "idea": "Your buyers are on email, LinkedIn and WhatsApp. Reach them on more than one, as one conversation, not four tools.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "BK12",
-    "creator": "Bharath Krishna Pai",
-    "what": "Animated vermilion poster: mono status line, giant cream headline, a big numeral stat block, a dark log of rows resolving one by one, a lime keyword pill",
-    "url": "https://www.linkedin.com/posts/bkp31415_your-next-customer-could-be-on-your-website-activity-7516426819823108096-skbV"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "NA4: The Omni-Channel Outreach System (Nelbin Joseph). REDESIGNED 9 Dec 2026, original layout (was after BK12, a red poster with a giant number over a dark log table: Nelbin, no look of the team's other-brand posts). Light black-and-pink: one buyer's journey drawn as a metro line that snakes down the page, a station per touch (email, LinkedIn note, LinkedIn message) and a pink terminus at the calendar invite, the stop rule beside the last leg. Motion: the line draws itself, each station pops as the line reaches it, then its label fades in.",
+    "replaced": "BK12 (Bharath Krishna Pai): too close to a team member's other-brand post"
    },
    "copy_basis": "BK12 template: three caps hook lines (claim, triple question mark, answer with 👀), 'Here's the problem.', pain, insight, sting, solution, 'Now it can:' with four arrows, usage pair, benefit line, caps closer with 🤯, CTA",
    "media": {
@@ -6935,24 +6886,17 @@ window.STUDIO = {
     "src": "batch-4/NA4",
     "title": "The Omni-Channel Outreach System",
     "files": [
-     "media/batch-4/NA4/poster.jpg?v=20261209003100"
+     "media/batch-4/NA4/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.gif?v=20261209003100",
+    "video": "media/batch-4/NA4/tantra-b4-NA4-2026-12-16-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.gif?v=20261209003100",
-      "name": "tantra-b4-NA4-2026-12-03-nelbin.gif",
+      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-16-nelbin.gif?v=20261209135612",
+      "name": "tantra-b4-NA4-2026-12-16-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 312347
-     },
-     {
-      "href": "media/batch-4/NA4/tantra-b4-NA4-2026-12-03-nelbin.mp4?v=20261209003100",
-      "name": "tantra-b4-NA4-2026-12-03-nelbin.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 196316
+      "bytes": 481842
      }
     ]
    },
@@ -7070,16 +7014,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-26",
+   "date": "2026-12-15",
    "short": "One system, not five tools",
    "pillar": "Earn trust at scale",
    "idea": "A live session usually runs on five tools and a spreadsheet. Run it as one system instead: page, reminders, session, follow-up.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID06",
-    "creator": "Ipsita Dhar",
-    "what": "Animated org chart: off-white canvas, a lead card branching into colour-coded columns, a footer card",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_i-stopped-using-one-claude-for-everything-activity-7516732358776250369-dSlt"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "QA1: The AI Webinar Funnel System (Aquila Eldho). REDESIGNED 9 Dec 2026, original layout (was after ID06, an org chart of colour-coded columns: Nelbin, no look of the team's other-brand posts). Aquila's palette: forest green on sage paper, one gold accent. The system as one wheel: six green segments around the live session, each owning one outcome. Motion: the hub pops, the segments fade in round the clock, their labels follow.",
+    "replaced": "ID06 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID06 template: before/after hook, a frame line, CTA tease and pointer, 'Here's the full team:' roster with scope lines, a why header with two arrow reasons, a close",
    "media": {
@@ -7087,24 +7031,17 @@ window.STUDIO = {
     "src": "batch-4/QA1",
     "title": "The AI Webinar Funnel System",
     "files": [
-     "media/batch-4/QA1/poster.jpg?v=20261209003100"
+     "media/batch-4/QA1/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.gif?v=20261209003100",
+    "video": "media/batch-4/QA1/tantra-b4-QA1-2026-12-15-aquila.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.gif?v=20261209003100",
-      "name": "tantra-b4-QA1-2026-11-26-aquila.gif",
+      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-12-15-aquila.gif?v=20261209135612",
+      "name": "tantra-b4-QA1-2026-12-15-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 672206
-     },
-     {
-      "href": "media/batch-4/QA1/tantra-b4-QA1-2026-11-26-aquila.mp4?v=20261209003100",
-      "name": "tantra-b4-QA1-2026-11-26-aquila.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 394956
+      "bytes": 441070
      }
     ]
    },
@@ -7223,7 +7160,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-01",
+   "date": "2026-12-16",
    "short": "The whole thread from one prompt",
    "pillar": "Reach every buyer",
    "idea": "A cold email thread is five short emails over 13 days, and AI can write all five from one prompt.",
@@ -7240,21 +7177,21 @@ window.STUDIO = {
     "src": "batch-4/QA2",
     "title": "The 13-Day Cold Email Thread",
     "files": [
-     "media/batch-4/QA2/poster.jpg?v=20261209003100"
+     "media/batch-4/QA2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.gif?v=20261209003100",
+    "video": "media/batch-4/QA2/tantra-b4-QA2-2026-12-16-aquila.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.gif?v=20261209003100",
-      "name": "tantra-b4-QA2-2026-12-01-aquila.gif",
+      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-16-aquila.gif?v=20261209135612",
+      "name": "tantra-b4-QA2-2026-12-16-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 401343
      },
      {
-      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-01-aquila.mp4?v=20261209003100",
-      "name": "tantra-b4-QA2-2026-12-01-aquila.mp4",
+      "href": "media/batch-4/QA2/tantra-b4-QA2-2026-12-16-aquila.mp4?v=20261209135612",
+      "name": "tantra-b4-QA2-2026-12-16-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 227655
@@ -7374,7 +7311,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-03",
+   "date": "2026-12-18",
    "short": "From booked call to decision",
    "pillar": "Close",
    "idea": "Turn a booked call into a decision: confirm within 5 minutes, send the proposal within a day, follow up three times.",
@@ -7391,21 +7328,21 @@ window.STUDIO = {
     "src": "batch-4/QA3",
     "title": "The Sales Call System",
     "files": [
-     "media/batch-4/QA3/poster.jpg?v=20261209003100"
+     "media/batch-4/QA3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.gif?v=20261209003100",
+    "video": "media/batch-4/QA3/tantra-b4-QA3-2026-12-18-aquila.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.gif?v=20261209003100",
-      "name": "tantra-b4-QA3-2026-12-03-aquila.gif",
+      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-18-aquila.gif?v=20261209135612",
+      "name": "tantra-b4-QA3-2026-12-18-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 619944
      },
      {
-      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-03-aquila.mp4?v=20261209003100",
-      "name": "tantra-b4-QA3-2026-12-03-aquila.mp4",
+      "href": "media/batch-4/QA3/tantra-b4-QA3-2026-12-18-aquila.mp4?v=20261209135612",
+      "name": "tantra-b4-QA3-2026-12-18-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 403147
@@ -7527,16 +7464,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-08",
+   "date": "2026-12-21",
    "short": "Your persona, from 20 real customers",
    "pillar": "Reach every buyer",
    "idea": "Stop writing your buyer persona from your own head. Build it from your 20 best customers.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "BK17",
-    "creator": "Bharath Krishna Pai",
-    "what": "Animated card grid: cream canvas, navy headline with an orange highlight, an italic caps tagline, a grid of bordered cards with orange tags",
-    "url": "https://www.linkedin.com/posts/bkp31415_i-havent-written-a-linkedin-post-by-hand-activity-7513829707214155777-wtDg"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "QA4: The 20-Customer Persona Scorecard (Aquila Eldho). REDESIGNED 9 Dec 2026, original layout (was after BK17, a cream grid of 20 small cards with orange chips: Nelbin, no look of the team's other-brand posts). Aquila's palette: forest green on sage, one gold accent. A row of 20 customer dots, then a bar per trait against a dashed half-way line: the bars past the line are kept, the one short of it is cut. Motion: the dots pop, the bars grow and their counts run, the verdicts stamp, the persona card rises.",
+    "replaced": "BK17 (Bharath Krishna Pai): too close to a team member's other-brand post"
    },
    "copy_basis": "BK17 template: two-line hook ending in a free offer with 👇, a thesis, an effort line, 'Here's what's inside:' arrow list, a recap, CTA with a lone pointer",
    "media": {
@@ -7544,24 +7481,17 @@ window.STUDIO = {
     "src": "batch-4/QA4",
     "title": "The 20-Customer Persona Scorecard",
     "files": [
-     "media/batch-4/QA4/poster.jpg?v=20261209003100"
+     "media/batch-4/QA4/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.gif?v=20261209003100",
+    "video": "media/batch-4/QA4/tantra-b4-QA4-2026-12-21-aquila.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.gif?v=20261209003100",
-      "name": "tantra-b4-QA4-2026-12-08-aquila.gif",
+      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-21-aquila.gif?v=20261209135612",
+      "name": "tantra-b4-QA4-2026-12-21-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 1267566
-     },
-     {
-      "href": "media/batch-4/QA4/tantra-b4-QA4-2026-12-08-aquila.mp4?v=20261209003100",
-      "name": "tantra-b4-QA4-2026-12-08-aquila.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 756872
+      "bytes": 472327
      }
     ]
    },
@@ -7681,7 +7611,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-11-26",
-   "date": "2026-11-25",
+   "date": "2026-12-14",
    "short": "6 pipeline rules",
    "pillar": "Pipeline and close",
    "idea": "Deals rarely say no. They go quiet in a stage nobody owns. Six pipeline rules that stop that.",
@@ -7698,19 +7628,19 @@ window.STUDIO = {
     "src": "batch-4/QC1",
     "title": "6 Pipeline Rules To Stop Deals Going Quiet",
     "files": [
-     "media/batch-4/QC1/p01.jpg?v=20261209003100",
-     "media/batch-4/QC1/p02.jpg?v=20261209003100",
-     "media/batch-4/QC1/p03.jpg?v=20261209003100",
-     "media/batch-4/QC1/p04.jpg?v=20261209003100",
-     "media/batch-4/QC1/p05.jpg?v=20261209003100",
-     "media/batch-4/QC1/p06.jpg?v=20261209003100",
-     "media/batch-4/QC1/p07.jpg?v=20261209003100",
-     "media/batch-4/QC1/p08.jpg?v=20261209003100",
-     "media/batch-4/QC1/p09.jpg?v=20261209003100"
+     "media/batch-4/QC1/p01.jpg?v=20261209135612",
+     "media/batch-4/QC1/p02.jpg?v=20261209135612",
+     "media/batch-4/QC1/p03.jpg?v=20261209135612",
+     "media/batch-4/QC1/p04.jpg?v=20261209135612",
+     "media/batch-4/QC1/p05.jpg?v=20261209135612",
+     "media/batch-4/QC1/p06.jpg?v=20261209135612",
+     "media/batch-4/QC1/p07.jpg?v=20261209135612",
+     "media/batch-4/QC1/p08.jpg?v=20261209135612",
+     "media/batch-4/QC1/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/QC1/tantra-b4-QC1-2026-11-25-aquila.pdf?v=20261209003100",
-     "name": "tantra-b4-QC1-2026-11-25-aquila.pdf",
+     "href": "media/batch-4/QC1/tantra-b4-QC1-2026-12-14-aquila.pdf?v=20261209135612",
+     "name": "tantra-b4-QC1-2026-12-14-aquila.pdf",
      "ext": "pdf",
      "bytes": 1754700,
      "pages": 9,
@@ -7819,7 +7749,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-12-03",
-   "date": "2026-12-02",
+   "date": "2026-12-17",
    "short": "The first 48 hours after payment",
    "pillar": "Retention and onboarding",
    "idea": "Clients leave in the gap between paying and their first win. Seven things to do in the first 48 hours.",
@@ -7836,19 +7766,19 @@ window.STUDIO = {
     "src": "batch-4/QC3",
     "title": "7 Things To Do In The First 48 Hours After A Client Pays",
     "files": [
-     "media/batch-4/QC3/p01.jpg?v=20261209003100",
-     "media/batch-4/QC3/p02.jpg?v=20261209003100",
-     "media/batch-4/QC3/p03.jpg?v=20261209003100",
-     "media/batch-4/QC3/p04.jpg?v=20261209003100",
-     "media/batch-4/QC3/p05.jpg?v=20261209003100",
-     "media/batch-4/QC3/p06.jpg?v=20261209003100",
-     "media/batch-4/QC3/p07.jpg?v=20261209003100",
-     "media/batch-4/QC3/p08.jpg?v=20261209003100",
-     "media/batch-4/QC3/p09.jpg?v=20261209003100"
+     "media/batch-4/QC3/p01.jpg?v=20261209135612",
+     "media/batch-4/QC3/p02.jpg?v=20261209135612",
+     "media/batch-4/QC3/p03.jpg?v=20261209135612",
+     "media/batch-4/QC3/p04.jpg?v=20261209135612",
+     "media/batch-4/QC3/p05.jpg?v=20261209135612",
+     "media/batch-4/QC3/p06.jpg?v=20261209135612",
+     "media/batch-4/QC3/p07.jpg?v=20261209135612",
+     "media/batch-4/QC3/p08.jpg?v=20261209135612",
+     "media/batch-4/QC3/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/QC3/tantra-b4-QC3-2026-12-02-aquila.pdf?v=20261209003100",
-     "name": "tantra-b4-QC3-2026-12-02-aquila.pdf",
+     "href": "media/batch-4/QC3/tantra-b4-QC3-2026-12-17-aquila.pdf?v=20261209135612",
+     "name": "tantra-b4-QC3-2026-12-17-aquila.pdf",
      "ext": "pdf",
      "bytes": 1825386,
      "pages": 9,
@@ -7954,7 +7884,7 @@ window.STUDIO = {
    "time": "08:30",
    "cta": "event",
    "cta_date": "2026-12-10",
-   "date": "2026-12-09",
+   "date": "2026-12-22",
    "short": "Autopilot vs assisted funnels",
    "pillar": "AI orchestration",
    "idea": "Two ways to automate a funnel: let AI decide everything, or let AI do the volume while people make the calls.",
@@ -7971,19 +7901,19 @@ window.STUDIO = {
     "src": "batch-4/QC4",
     "title": "Two Types Of Automated Funnels: Autopilot And Assisted",
     "files": [
-     "media/batch-4/QC4/p01.jpg?v=20261209003100",
-     "media/batch-4/QC4/p02.jpg?v=20261209003100",
-     "media/batch-4/QC4/p03.jpg?v=20261209003100",
-     "media/batch-4/QC4/p04.jpg?v=20261209003100",
-     "media/batch-4/QC4/p05.jpg?v=20261209003100",
-     "media/batch-4/QC4/p06.jpg?v=20261209003100",
-     "media/batch-4/QC4/p07.jpg?v=20261209003100",
-     "media/batch-4/QC4/p08.jpg?v=20261209003100",
-     "media/batch-4/QC4/p09.jpg?v=20261209003100"
+     "media/batch-4/QC4/p01.jpg?v=20261209135612",
+     "media/batch-4/QC4/p02.jpg?v=20261209135612",
+     "media/batch-4/QC4/p03.jpg?v=20261209135612",
+     "media/batch-4/QC4/p04.jpg?v=20261209135612",
+     "media/batch-4/QC4/p05.jpg?v=20261209135612",
+     "media/batch-4/QC4/p06.jpg?v=20261209135612",
+     "media/batch-4/QC4/p07.jpg?v=20261209135612",
+     "media/batch-4/QC4/p08.jpg?v=20261209135612",
+     "media/batch-4/QC4/p09.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-4/QC4/tantra-b4-QC4-2026-12-09-aquila.pdf?v=20261209003100",
-     "name": "tantra-b4-QC4-2026-12-09-aquila.pdf",
+     "href": "media/batch-4/QC4/tantra-b4-QC4-2026-12-22-aquila.pdf?v=20261209135612",
+     "name": "tantra-b4-QC4-2026-12-22-aquila.pdf",
      "ext": "pdf",
      "bytes": 1949334,
      "pages": 9,
@@ -8089,16 +8019,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-24",
+   "date": "2026-12-11",
    "short": "3 messages in 7 days, then stop",
    "pillar": "Close",
    "idea": "After a proposal: day 1 WhatsApp, day 3 proof email, day 7 one question, then Follow-Up by a person; every lost deal gets a reason.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID01",
-    "creator": "Ipsita Dhar",
-    "what": "Animated kanban pipeline board: cream and terracotta app, giant hero numeral, cards handing off column to column in a cascade, a sample-board caption, a white keyword strip",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_claude-helped-me-generate-16-linkedin-posts-activity-7522168167008260096-Nkq1"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "QG5: The 7-Day Proposal Follow-Up (Aquila Eldho). REDESIGNED 9 Dec 2026, original layout (was after ID01, a giant numeral over a kanban board: Nelbin, no look of the team's other-brand posts). Aquila's palette: forest green on sage, one gold accent. A 7-day tracker strip with the three message days filled, the three messages spelled out underneath, then the hand-off to a person and the lost-reason chips. Motion: the days tick on, the filled days stamp green, the messages slide in, the hand-off card rises.",
+    "replaced": "ID01 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID01 template: one-line outcome hook, CTA tease and pointer, two-beat contrast, inputs list, triple negation, numbered outputs, payoff, inventory with ► markers, close",
    "media": {
@@ -8106,24 +8036,17 @@ window.STUDIO = {
     "src": "batch-4/QG5",
     "title": "The 7-Day Proposal Follow-Up",
     "files": [
-     "media/batch-4/QG5/poster.jpg?v=20261209003100"
+     "media/batch-4/QG5/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.gif?v=20261209003100",
+    "video": "media/batch-4/QG5/tantra-b4-QG5-2026-12-11-aquila.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.gif?v=20261209003100",
-      "name": "tantra-b4-QG5-2026-11-24-aquila.gif",
+      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-12-11-aquila.gif?v=20261209135612",
+      "name": "tantra-b4-QG5-2026-12-11-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 733848
-     },
-     {
-      "href": "media/batch-4/QG5/tantra-b4-QG5-2026-11-24-aquila.mp4?v=20261209003100",
-      "name": "tantra-b4-QG5-2026-11-24-aquila.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 330702
+      "bytes": 539577
      }
     ]
    },
@@ -8243,7 +8166,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-26",
+   "date": "2026-12-14",
    "short": "Keep cold email off your main domain",
    "pillar": "Reach every buyer",
    "idea": "Never send cold email from your main domain. One bad week can put your invoices and client emails in spam.",
@@ -8260,21 +8183,21 @@ window.STUDIO = {
     "src": "batch-4/RA1",
     "title": "The Clean Domain Sending Checklist",
     "files": [
-     "media/batch-4/RA1/poster.jpg?v=20261209003100"
+     "media/batch-4/RA1/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.gif?v=20261209003100",
+    "video": "media/batch-4/RA1/tantra-b4-RA1-2026-12-14-bharath.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.gif?v=20261209003100",
-      "name": "tantra-b4-RA1-2026-11-26-bharath.gif",
+      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-12-14-bharath.gif?v=20261209135612",
+      "name": "tantra-b4-RA1-2026-12-14-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 487599
      },
      {
-      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-11-26-bharath.mp4?v=20261209003100",
-      "name": "tantra-b4-RA1-2026-11-26-bharath.mp4",
+      "href": "media/batch-4/RA1/tantra-b4-RA1-2026-12-14-bharath.mp4?v=20261209135612",
+      "name": "tantra-b4-RA1-2026-12-14-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 290264
@@ -8395,16 +8318,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-01",
+   "date": "2026-12-15",
    "short": "The AI SDR, as six files",
    "pillar": "Reach every buyer",
    "idea": "An AI SDR is a set of files and prompts in Claude, not a new tool to buy. Here are the files.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID03",
-    "creator": "Ipsita Dhar",
-    "what": "Animated folder library reveal: a macOS window on peach, folders revealing one by one, an orange counter, a note card",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_guyss-i-finally-finished-the-largest-claude-activity-7521443453281406976-qSuN"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "RA2: The AI SDR System (Bharath Krishna Pai). REDESIGNED 9 Dec 2026, original layout (was after ID03, a window of peach folders: Nelbin, no look of the team's other-brand posts). Bharath's palette: ultramarine and white. The six files as a printed till receipt on a blue page: one line per file with what it does, the totals (6 files, 0 sent without a yes), a barcode, a scalloped tear. Motion: the receipt feeds down, its lines type on, the totals count.",
+    "replaced": "ID03 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID03 template: casual two-line hook with ↓, positioning, a humble limit, a reframe, numbered sections with a short spec each, 'Everything connects:' arrow chain, a counted summary, CTA",
    "media": {
@@ -8412,24 +8335,17 @@ window.STUDIO = {
     "src": "batch-4/RA2",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-4/RA2/poster.jpg?v=20261209003100"
+     "media/batch-4/RA2/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.gif?v=20261209003100",
+    "video": "media/batch-4/RA2/tantra-b4-RA2-2026-12-15-bharath.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.gif?v=20261209003100",
-      "name": "tantra-b4-RA2-2026-12-01-bharath.gif",
+      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-15-bharath.gif?v=20261209135612",
+      "name": "tantra-b4-RA2-2026-12-15-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 493842
-     },
-     {
-      "href": "media/batch-4/RA2/tantra-b4-RA2-2026-12-01-bharath.mp4?v=20261209003100",
-      "name": "tantra-b4-RA2-2026-12-01-bharath.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 232347
+      "bytes": 511559
      }
     ]
    },
@@ -8548,16 +8464,16 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-03",
+   "date": "2026-12-16",
    "short": "A prompt for every funnel step",
    "pillar": "Win their attention",
    "idea": "Stop asking AI to \"write me a landing page\". Give it a prompt for each step of the funnel, built on your own facts.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID13",
-    "creator": "Ipsita Dhar",
-    "what": "Animated feature-card grid reveal: near-white, a JUST IN pill, huge condensed headline with orange highlights, a terminal that types, a 3x2 card grid",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_ive-built-the-largest-claude-linkedin-growth-activity-7513833250012909568-LcDp"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "RA3: The Claude Funnel Prompt Pack (Bharath Krishna Pai). REDESIGNED 9 Dec 2026, original layout (was after ID13, a 'JUST IN' pill, terminal bar and six feature cards: Nelbin, no look of the team's other-brand posts). Bharath's palette: ultramarine and white, here on pale blue paper. The pack as a periodic table: seven element tiles (atomic number, a two-letter symbol, the prompt, what it writes), the setup prompt filled blue as element 1, and a key tile for [FILL]. Motion: the tiles flip in one by one in number order, the key tile last.",
+    "replaced": "ID13 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID13 template: build claim, free offer, pointer, thesis, kicker, 'Here's what's inside:' arrow inventory, 'Plus:' with three more arrows, CTA with pointer. Very short",
    "media": {
@@ -8565,24 +8481,17 @@ window.STUDIO = {
     "src": "batch-4/RA3",
     "title": "The Claude Funnel Prompt Pack",
     "files": [
-     "media/batch-4/RA3/poster.jpg?v=20261209003100"
+     "media/batch-4/RA3/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.gif?v=20261209003100",
+    "video": "media/batch-4/RA3/tantra-b4-RA3-2026-12-16-bharath.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.gif?v=20261209003100",
-      "name": "tantra-b4-RA3-2026-12-03-bharath.gif",
+      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-16-bharath.gif?v=20261209135612",
+      "name": "tantra-b4-RA3-2026-12-16-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 498131
-     },
-     {
-      "href": "media/batch-4/RA3/tantra-b4-RA3-2026-12-03-bharath.mp4?v=20261209003100",
-      "name": "tantra-b4-RA3-2026-12-03-bharath.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 262898
+      "bytes": 823797
      }
     ]
    },
@@ -8698,7 +8607,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-08",
+   "date": "2026-12-17",
    "short": "Nine blocks, each with one job",
    "pillar": "Win their attention",
    "idea": "A sign-up page has nine jobs, in order. Most pages skip half of them. Here are the nine blocks.",
@@ -8715,21 +8624,21 @@ window.STUDIO = {
     "src": "batch-4/RA4",
     "title": "The 9-Block Registration Page Blueprint",
     "files": [
-     "media/batch-4/RA4/poster.jpg?v=20261209003100"
+     "media/batch-4/RA4/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.gif?v=20261209003100",
+    "video": "media/batch-4/RA4/tantra-b4-RA4-2026-12-17-bharath.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.gif?v=20261209003100",
-      "name": "tantra-b4-RA4-2026-12-08-bharath.gif",
+      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-17-bharath.gif?v=20261209135612",
+      "name": "tantra-b4-RA4-2026-12-17-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 627671
      },
      {
-      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-08-bharath.mp4?v=20261209003100",
-      "name": "tantra-b4-RA4-2026-12-08-bharath.mp4",
+      "href": "media/batch-4/RA4/tantra-b4-RA4-2026-12-17-bharath.mp4?v=20261209135612",
+      "name": "tantra-b4-RA4-2026-12-17-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
       "bytes": 336335
@@ -8850,7 +8759,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-11-24",
+   "date": "2026-12-11",
    "short": "One invite per segment",
    "pillar": "Reach every buyer",
    "idea": "Sort the list into segments with AI, then send each segment its own invite with merge fields only.",
@@ -8868,24 +8777,17 @@ window.STUDIO = {
     "title": "The Segment Map",
     "as": "mp4",
     "files": [
-     "media/batch-4/RG6/poster.jpg?v=20261209003100"
+     "media/batch-4/RG6/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261209003100",
+    "video": "media/batch-4/RG6/tantra-b4-RG6-2026-12-11-bharath.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.mp4?v=20261209003100",
-      "name": "tantra-b4-RG6-2026-11-24-bharath.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 639220
-     },
-     {
-      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-11-24-bharath.gif?v=20261209003100",
-      "name": "tantra-b4-RG6-2026-11-24-bharath.gif",
+      "href": "media/batch-4/RG6/tantra-b4-RG6-2026-12-11-bharath.gif?v=20261209135612",
+      "name": "tantra-b4-RG6-2026-12-11-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 1451672
+      "bytes": 1320852
      }
     ]
    },
@@ -9004,7 +8906,7 @@ window.STUDIO = {
    "status": "ready",
    "time": "08:30",
    "cta": "",
-   "date": "2026-12-01",
+   "date": "2026-12-11",
    "short": "An entire SDR agency inside one Claude chat",
    "pillar": "Reach every buyer",
    "idea": "Replace the SDR agency with one Claude chat that runs the six jobs of the AI SDR System (find, check, sort, write, follow up) while a person approves every message and takes every call.",
@@ -9021,24 +8923,17 @@ window.STUDIO = {
     "src": "batch-5/AG7",
     "title": "The AI SDR System",
     "files": [
-     "media/batch-5/AG7/poster.jpg?v=20261209003100"
+     "media/batch-5/AG7/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.gif?v=20261209003100",
+    "video": "media/batch-5/AG7/tantra-b5-AG7-2026-12-11-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.gif?v=20261209003100",
-      "name": "tantra-b5-AG7-2026-12-01-adi.gif",
+      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-11-adi.gif?v=20261209135612",
+      "name": "tantra-b5-AG7-2026-12-11-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 2682765
-     },
-     {
-      "href": "media/batch-5/AG7/tantra-b5-AG7-2026-12-01-adi.mp4?v=20261209003100",
-      "name": "tantra-b5-AG7-2026-12-01-adi.mp4",
-      "ext": "mp4",
-      "label": "Download MP4",
-      "bytes": 742058
+      "bytes": 827015
      }
     ]
    },
@@ -9156,6 +9051,30 @@ window.STUDIO = {
      "tone": "reply",
      "text": "That's the whole design. It drafts, sorts and queues all day. Sending waits for a person, every time.",
      "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "feedback",
+     "text": "Duplicates out by email is the quiet step that saves the most embarrassment. Same founder, three first messages, one confused reply 🙈",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Exactly. One list, one first message.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "positive",
+     "text": "From the deliverability side, the wrong-fit cut matters more than the copy. Every message to someone who was never a fit is a bounce or a complaint waiting to happen, and that lands on your sending domain 📬",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "That's why Check runs before Write, every time.",
+     "reply_to": 12
     }
    ]
   },
@@ -9185,20 +9104,20 @@ window.STUDIO = {
     "title": "One AI, four channels",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMA/poster.jpg?v=20261209003100"
+     "media/batch-7/CMA/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261209003100",
+    "video": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261209003100",
+      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.gif?v=20261209135612",
       "name": "tantra-b7-CMA-2026-11-30-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 4455728
      },
      {
-      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261209003100",
+      "href": "media/batch-7/CMA/tantra-b7-CMA-2026-11-30-adi.mp4?v=20261209135612",
       "name": "tantra-b7-CMA-2026-11-30-adi.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9377,20 +9296,20 @@ window.STUDIO = {
     "title": "Everything in Tantra, 50% off",
     "gif_first": true,
     "files": [
-     "media/batch-7/CME/poster.jpg?v=20261209003100"
+     "media/batch-7/CME/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261209003100",
+    "video": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261209003100",
+      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.gif?v=20261209135612",
       "name": "tantra-b7-CME-2026-11-30-ben.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 944774
      },
      {
-      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261209003100",
+      "href": "media/batch-7/CME/tantra-b7-CME-2026-11-30-ben.mp4?v=20261209135612",
       "name": "tantra-b7-CME-2026-11-30-ben.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9567,20 +9486,20 @@ window.STUDIO = {
     "title": "The RevOps Playbook, free today",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMH/poster.jpg?v=20261209003100"
+     "media/batch-7/CMH/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261209003100",
+    "video": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261209003100",
+      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.gif?v=20261209135612",
       "name": "tantra-b7-CMH-2026-11-30-bhaskar.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 571173
      },
      {
-      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261209003100",
+      "href": "media/batch-7/CMH/tantra-b7-CMH-2026-11-30-bhaskar.mp4?v=20261209135612",
       "name": "tantra-b7-CMH-2026-11-30-bhaskar.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9758,20 +9677,20 @@ window.STUDIO = {
     "title": "99,859 reached for one webinar",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMN/poster.jpg?v=20261209003100"
+     "media/batch-7/CMN/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261209003100",
+    "video": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261209003100",
+      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.gif?v=20261209135612",
       "name": "tantra-b7-CMN-2026-11-30-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1187155
      },
      {
-      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261209003100",
+      "href": "media/batch-7/CMN/tantra-b7-CMN-2026-11-30-nelbin.mp4?v=20261209135612",
       "name": "tantra-b7-CMN-2026-11-30-nelbin.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -9951,20 +9870,20 @@ window.STUDIO = {
     "title": "WhatsApp without the Business API",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMQ/poster.jpg?v=20261209003100"
+     "media/batch-7/CMQ/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261209003100",
+    "video": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261209003100",
+      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.gif?v=20261209135612",
       "name": "tantra-b7-CMQ-2026-11-30-aquila.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1847401
      },
      {
-      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261209003100",
+      "href": "media/batch-7/CMQ/tantra-b7-CMQ-2026-11-30-aquila.mp4?v=20261209135612",
       "name": "tantra-b7-CMQ-2026-11-30-aquila.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -10143,20 +10062,20 @@ window.STUDIO = {
     "title": "AI calendar invites",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMR/poster.jpg?v=20261209003100"
+     "media/batch-7/CMR/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261209003100",
+    "video": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261209003100",
+      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.gif?v=20261209135612",
       "name": "tantra-b7-CMR-2026-11-30-bharath.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1465921
      },
      {
-      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261209003100",
+      "href": "media/batch-7/CMR/tantra-b7-CMR-2026-11-30-bharath.mp4?v=20261209135612",
       "name": "tantra-b7-CMR-2026-11-30-bharath.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -10334,20 +10253,20 @@ window.STUDIO = {
     "title": "Cyber Monday on the company page",
     "gif_first": true,
     "files": [
-     "media/batch-7/CMT/poster.jpg?v=20261209003100"
+     "media/batch-7/CMT/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-7/CMT/tantra-b7-CMT-2026-11-30-tantra.gif?v=20261209003100",
+    "video": "media/batch-7/CMT/tantra-b7-CMT-2026-11-30-tantra.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-7/CMT/tantra-b7-CMT-2026-11-30-tantra.gif?v=20261209003100",
+      "href": "media/batch-7/CMT/tantra-b7-CMT-2026-11-30-tantra.gif?v=20261209135612",
       "name": "tantra-b7-CMT-2026-11-30-tantra.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 5078446
      },
      {
-      "href": "media/batch-7/CMT/tantra-b7-CMT-2026-11-30-tantra.mp4?v=20261209003100",
+      "href": "media/batch-7/CMT/tantra-b7-CMT-2026-11-30-tantra.mp4?v=20261209135612",
       "name": "tantra-b7-CMT-2026-11-30-tantra.mp4",
       "ext": "mp4",
       "label": "Download MP4",
@@ -10513,7 +10432,7 @@ window.STUDIO = {
   {
    "id": "A81",
    "profile": "adi",
-   "date": "2026-12-15",
+   "date": "2026-12-14",
    "short": "A new domain, ready for cold email",
    "pillar": "Sending infrastructure",
    "idea": "Separate look-alike domains, never the main one; each pointed at your site; 2 or 3 mailboxes per domain; MX, one SPF, DKIM and DMARC; two weeks of warm-up; a test email that passes all three; send 8am to 8pm their time with a one-click yes and no.",
@@ -10548,23 +10467,23 @@ window.STUDIO = {
     "Footer: domains 2 or 3 · mailboxes 2 or 3 each · warm-up 2 weeks · main domain: never",
     "Comment DOMAINS and I'll send it over"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/A81",
+    "src": "batch-5/A81",
     "title": "The Clean Domain Sending Checklist",
     "files": [
-     "media/batch-8/A81/poster.jpg?v=20261209003100"
+     "media/batch-5/A81/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/A81/tantra-b8-A81-2026-12-15-adi.gif?v=20261209003100",
+    "video": "media/batch-5/A81/tantra-b5-A81-2026-12-14-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/A81/tantra-b8-A81-2026-12-15-adi.gif?v=20261209003100",
-      "name": "tantra-b8-A81-2026-12-15-adi.gif",
+      "href": "media/batch-5/A81/tantra-b5-A81-2026-12-14-adi.gif?v=20261209135612",
+      "name": "tantra-b5-A81-2026-12-14-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1240922
@@ -10635,7 +10554,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A81",
+   "key": "b5-A81",
    "team_comments": [
     {
      "by": "bharath",
@@ -10726,7 +10645,7 @@ window.STUDIO = {
   {
    "id": "A82",
    "profile": "adi",
-   "date": "2026-12-17",
+   "date": "2026-12-16",
    "short": "Run a webinar funnel first",
    "pillar": "Funnel strategy",
    "idea": "Pick the funnel by what the buyer believes: a webinar for one idea reframed, a challenge for must-try, a reverse squeeze for strangers with proof. For anyone new or still testing the message, the webinar is the best first funnel; its six stages each have one job and one number.",
@@ -10758,23 +10677,23 @@ window.STUDIO = {
     "Six stages: Traffic, Landing, Nurture, Conversion, Revenue, Long-term nurture",
     "Comment WEBINAR and I'll DM you"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/A82",
+    "src": "batch-5/A82",
     "title": "The AI Webinar Funnel System",
     "files": [
-     "media/batch-8/A82/poster.jpg?v=20261209003100"
+     "media/batch-5/A82/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/A82/tantra-b8-A82-2026-12-17-adi.gif?v=20261209003100",
+    "video": "media/batch-5/A82/tantra-b5-A82-2026-12-16-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/A82/tantra-b8-A82-2026-12-17-adi.gif?v=20261209003100",
-      "name": "tantra-b8-A82-2026-12-17-adi.gif",
+      "href": "media/batch-5/A82/tantra-b5-A82-2026-12-16-adi.gif?v=20261209135612",
+      "name": "tantra-b5-A82-2026-12-16-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
       "bytes": 1059838
@@ -10845,7 +10764,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A82",
+   "key": "b5-A82",
    "team_comments": [
     {
      "by": "bhaskar",
@@ -10936,16 +10855,16 @@ window.STUDIO = {
   {
    "id": "A83",
    "profile": "adi",
-   "date": "2026-12-21",
+   "date": "2026-12-18",
    "short": "The Content OS our team posts from",
    "pillar": "AI orchestration",
    "idea": "One context file; ideas matched to formats that already work; a person picks before anything is drafted; copy with the hook inside 140 characters and every fact from the file; design to the format; a phone-sized review; a person approves every post.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID15",
-    "creator": "Ipsita Dhar",
-    "what": "Dark IDE poster: a big orange monospace folder header with an asterisk burst, a terminal badge, a cream file-explorer card with an icon rail and rows joined by a vertical timeline, each row an orange folder with its files on the left and a colour-coded number tile with a one-line outcome on the right, an orange CTA bar",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_i-built-a-complete-claude-team-for-linkedin-activity-7506947893812150275-oq8P"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "A83: The Content OS (Adithya Murali). REDESIGNED 9 Dec 2026, original layout (was after ID15, a dark IDE frame with a folder tree and numbered tiles: Nelbin, no look of the team's other-brand posts). Adi's palette: graphite on warm grey paper with an electric lime highlighter. Left, the six steps as a column of big outlined numerals with what each step leaves you; right, a graphite card where the five rules sit as tilted rubber stamps. Motion: the numerals fill one by one down the column, then the stamps thump on. Facts: EW-46; the resource (b4_hero r_content).",
+    "replaced": "ID15 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID15 template: 'I built a complete...' hook, 'And I'm giving ... free ↓', a context paragraph, the humility pair, 'Here's what the system handles:', seven numbered items each with a short paragraph, 'Everything connects:' chain, the role split, the summary line, 'Get it here 👇'",
    "text": "I built the Content OS our team posts from.\n\nAnd I'm giving the whole system away free ↓\n\nOur team has spent months working out where AI actually helps with LinkedIn content.\n\nIt obviously can't replace your thinking or your stories.\n\nBut it can remove the repetitive work slowing you down.\n\nHere's what the system handles:\n\n1. Context\nOne file holds what you sell, who buys, your proof with sources and the words you never use. You write it once.\n\n2. Ideas\nIdeas get pitched, each matched to a post format that already works for others. You pick.\n\n3. Copy\nEach picked idea is written to its format, with the hook inside the first 140 characters and every fact from your context file.\n\n4. Design\nThe image or carousel is built to match its format.\n\n5. Review\nEvery post is checked on a phone-sized preview before anyone approves it.\n\n6. Publish\nApproved posts get scheduled. At most one a day, 2 to 5 a week.\n\nAnd 5 rules every post passes:\nNo claim without a source. No link in the post. 0 to 3 hashtags. 2 to 5 a week. A person approves it.\n\nEverything connects:\n\nThe context file feeds the ideas → you pick → AI drafts the copy → AI builds the design → you approve on a phone preview → it gets scheduled.\n\nEach step handles one job you're already doing by hand.\n\nThat way, AI handles the repetitive work.\n\nYou focus on the ideas worth sharing.\n\n6 steps. 5 rules. A person approving every post.\n\nGet it here 👇",
@@ -10965,26 +10884,26 @@ window.STUDIO = {
     "01 You write it once · 02 You pick · 03 Hook inside 140 characters · 04 Built to its format · 05 You approve · 06 Scheduled",
     "Comment CONTENT and I'll send it over"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/A83",
+    "src": "batch-5/A83",
     "title": "The Content OS",
     "files": [
-     "media/batch-8/A83/poster.jpg?v=20261209003100"
+     "media/batch-5/A83/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/A83/tantra-b8-A83-2026-12-21-adi.gif?v=20261209003100",
+    "video": "media/batch-5/A83/tantra-b5-A83-2026-12-18-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/A83/tantra-b8-A83-2026-12-21-adi.gif?v=20261209003100",
-      "name": "tantra-b8-A83-2026-12-21-adi.gif",
+      "href": "media/batch-5/A83/tantra-b5-A83-2026-12-18-adi.gif?v=20261209135612",
+      "name": "tantra-b5-A83-2026-12-18-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 483271
+      "bytes": 730442
      }
     ]
    },
@@ -11052,7 +10971,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A83",
+   "key": "b5-A83",
    "team_comments": [
     {
      "by": "bhaskar",
@@ -11143,16 +11062,16 @@ window.STUDIO = {
   {
    "id": "A84",
    "profile": "adi",
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "short": "A person confirms every booking in 5 minutes",
    "pillar": "Close",
    "idea": "A booked call goes cold fast. A person confirms every booking within 5 minutes, between 08:00 and 20:00 the buyer's time, so a night booking is confirmed at 08:00 their time.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "ID12",
-    "creator": "Ipsita Dhar",
-    "what": "Animated warm counter: pale peach canvas, a header strip, a giant coral gradient numeral counting up beside a label with orbit rings, a two-column grid of meeting chips sliding in, a beige keyword band",
-    "url": "https://www.linkedin.com/posts/ipsitadhar14_i-turned-claude-into-an-auto-meeting-booker-activity-7514232478543310848-LXo3"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "A84: The Sales Call System, the 5-minute confirmation angle (Adithya Murali). REDESIGNED 9 Dec 2026, original layout (was after ID12, a giant gradient numeral beside orbit rings and a two-column booking grid: Nelbin, no look of the team's other-brand posts). Adi's palette: graphite on warm grey paper, electric lime. A graphite stopwatch whose lime hand sweeps a 5-minute dial, beside three booking cards each stamped with how fast a person confirmed it (one night booking, confirmed at 08:00 their time). Names are labelled examples. Facts: EW-43.",
+    "replaced": "ID12 (Ipsita Dhar): too close to a team member's other-brand post"
    },
    "copy_basis": "ID12 template: 'I turned ... into ...' hook, the claim, the old way and 'Not anymore.', the mechanism and 'Now ... :' with arrows in workflow order, 'And it all starts with...', the simplicity pair, the role split, 'For a sales team, that means:' three Less and three More, the reframe pair, 'Test it yourself for FREE.'",
    "text": "I turned our booking form into a 5-minute confirmation system.\n\nEvery booked call gets a reply from a person within 5 minutes, on the buyer's clock.\n\nFor a long time, a booked call just sat in the calendar until the day itself.\n\nNot anymore.\n\nNow the first hour runs in order:\n\n→ A booking lands from the book-a-call page\n\n→ A person on the team is told straight away\n\n→ They call or message within 5 minutes\n\n→ Only between 08:00 and 20:00 the buyer's time\n\n→ A booking made at night gets its reply at 08:00 their time\n\n→ The message comes from the confirmation prompt, so nobody starts from a blank page\n\n→ And the first call opens with \"If this isn't a fit, I'll tell you straight.\"\n\nAnd it all starts with one booking.\n\nNobody has to remember to check the calendar anymore.\n\nThe team just answers the task in front of them.\n\nThe system handles the timing behind it.\n\nFor a sales team, that means:\n\n→ Less time with calls that go cold before they happen\n\n→ Less time messaging people in the middle of their night\n\n→ Less time chasing people who forgot they booked\n\n→ More time on calls that actually happen\n\n→ More time with buyers who are still warm\n\n→ More first calls that start with trust\n\nThe goal wasn't to add another tool to the sales process.\n\nIt was to make sure every booked call hears from a person while it's still warm.\n\nTest it yourself for FREE.",
@@ -11172,26 +11091,26 @@ window.STUDIO = {
     "Example names",
     "Comment CONFIRM to test it"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/A84",
+    "src": "batch-5/A84",
     "title": "The Sales Call System",
     "files": [
-     "media/batch-8/A84/poster.jpg?v=20261209003100"
+     "media/batch-5/A84/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/A84/tantra-b8-A84-2026-12-23-adi.gif?v=20261209003100",
+    "video": "media/batch-5/A84/tantra-b5-A84-2026-12-22-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/A84/tantra-b8-A84-2026-12-23-adi.gif?v=20261209003100",
-      "name": "tantra-b8-A84-2026-12-23-adi.gif",
+      "href": "media/batch-5/A84/tantra-b5-A84-2026-12-22-adi.gif?v=20261209135612",
+      "name": "tantra-b5-A84-2026-12-22-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 1192834
+      "bytes": 446271
      }
     ]
    },
@@ -11259,7 +11178,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A84",
+   "key": "b5-A84",
    "team_comments": [
     {
      "by": "aquila",
@@ -11350,16 +11269,16 @@ window.STUDIO = {
   {
    "id": "A85",
    "profile": "adi",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "short": "The form belongs on the first screen",
    "pillar": "Landing and registration",
    "idea": "A registration page has nine blocks, each with one job, and the form sits on the first screen of a 1366 x 768 laptop. Every block answers an objection or drives one action, or it comes off the page.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "NJ01",
-    "creator": "Nelbin Joseph",
-    "what": "Hub and spoke card: warm off-white with a faint square grid, a centred hero in a pale peach halo with a status pill, thin orange curved connectors with dot ends to white capability cards (two left, two right, one bottom), a full-width orange CTA bar",
-    "url": "https://www.linkedin.com/posts/nelbin-xav_activity-7523699281585950720-QSIg"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "A85: The 9-Block Registration Page Blueprint (Adithya Murali). REDESIGNED 9 Dec 2026, original layout (was after NJ01, a centre hub wired to cards on both sides: Nelbin, no look of the team's other-brand posts). Adi's palette: graphite on warm grey paper, electric lime. The page itself, drawn as a tall browser wireframe: nine stacked blocks in order, the form (block 5) in lime above a dashed laptop fold line, each block labelled on the right. Motion: the blocks stack in from the top, their labels slide in, the fold line draws, the form block pulses. Facts: EW-27; the resource (b3_resources r_tg2).",
+    "replaced": "NJ01 (Nelbin Joseph): too close to a team member's other-brand post"
    },
    "copy_basis": "NJ01 template: ALL CAPS shock opener with 😱, the promise, the pain setup and detail, the cost line, the turn, 'Here's what each one does:', a tight arrow list, a benefit line, before and after, control reassurance, effort relief, the free line, 'PS. Don't DM me asking for it. Everything is in the card 👇'",
    "text": "OMG YOUR SIGN-UP FORM MIGHT BE BELOW THE FOLD 😱\n\nOpen your page on a 1366 x 768 laptop.\n\nIf the form isn't on the first screen, that's the first fix.\n\nWhen you build a registration page on your own, it turns into one long scroll.\n\nYou stack a headline, a story, a bio, testimonials, an agenda and an FAQ, and the form ends up where nobody looks.\n\nSo we split the page into nine blocks, each with one job.\n\nHere's what each one does:\n→ Logo and trust strip: you're in the right place\n→ Headline and subhead: the promise, then the mechanism\n→ A 60 to 90 second video: muted, captioned, makes the promise credible\n→ Three proof points: numbers, not adjectives\n→ The form: first name, last name, work email\n→ Your method, named, in 3 to 5 steps\n→ Testimonials: each one answers one objection\n→ An FAQ: your objection list, answered\n→ A sticky button: the sign-up stays one tap away\n\nIt takes the guesswork out of what goes on the page.\n\nInstead of a long scroll with the form at the bottom, you get the form on the first screen and again further down.\n\nEvery block still has to earn its place: it answers an objection or drives one action, or it comes off.\n\nYou still write the words.\n\nBut you don't have to guess the order.\n\nIt's free, and the whole blueprint is yours.\n\nPS. Don't DM me for it. The word to comment is on the card 👇",
@@ -11379,26 +11298,26 @@ window.STUDIO = {
     "Cards: Trust strip, Headline, Video (60 to 90s), Proof points, Method, Testimonials, FAQ, Sticky button",
     "Comment \"FORM\" for Free Access"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/A85",
+    "src": "batch-5/A85",
     "title": "The 9-Block Registration Page Blueprint",
     "files": [
-     "media/batch-8/A85/poster.jpg?v=20261209003100"
+     "media/batch-5/A85/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/A85/tantra-b8-A85-2026-12-25-adi.gif?v=20261209003100",
+    "video": "media/batch-5/A85/tantra-b5-A85-2026-12-24-adi.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/A85/tantra-b8-A85-2026-12-25-adi.gif?v=20261209003100",
-      "name": "tantra-b8-A85-2026-12-25-adi.gif",
+      "href": "media/batch-5/A85/tantra-b5-A85-2026-12-24-adi.gif?v=20261209135612",
+      "name": "tantra-b5-A85-2026-12-24-adi.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 1495519
+      "bytes": 521993
      }
     ]
    },
@@ -11467,7 +11386,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A85",
+   "key": "b5-A85",
    "team_comments": [
     {
      "by": "ben",
@@ -11558,7 +11477,7 @@ window.STUDIO = {
   {
    "id": "A86",
    "profile": "adi",
-   "date": "2026-12-16",
+   "date": "2026-12-15",
    "short": "Guardrails before an agent touches your funnel",
    "pillar": "AI orchestration",
    "idea": "An AI agent can build almost anything in your funnel, but it should never send, launch, buy or delete without your exact words. Six guardrails, old way against new way.",
@@ -11586,27 +11505,27 @@ window.STUDIO = {
     "2 The context / 3 The actions / 4 The keys / 5 The fixes / 6 The sessions, each DON'T over DO",
     "Page 8: OWASP excessive agency; a person approves high-impact actions; the free live workshop"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "carousel",
-    "src": "batch-8/A86",
+    "src": "batch-5/A86",
     "title": "OLD vs NEW: AI Agents In Your Funnel",
     "files": [
-     "media/batch-8/A86/p01.jpg?v=20261209003100",
-     "media/batch-8/A86/p02.jpg?v=20261209003100",
-     "media/batch-8/A86/p03.jpg?v=20261209003100",
-     "media/batch-8/A86/p04.jpg?v=20261209003100",
-     "media/batch-8/A86/p05.jpg?v=20261209003100",
-     "media/batch-8/A86/p06.jpg?v=20261209003100",
-     "media/batch-8/A86/p07.jpg?v=20261209003100",
-     "media/batch-8/A86/p08.jpg?v=20261209003100"
+     "media/batch-5/A86/p01.jpg?v=20261209135612",
+     "media/batch-5/A86/p02.jpg?v=20261209135612",
+     "media/batch-5/A86/p03.jpg?v=20261209135612",
+     "media/batch-5/A86/p04.jpg?v=20261209135612",
+     "media/batch-5/A86/p05.jpg?v=20261209135612",
+     "media/batch-5/A86/p06.jpg?v=20261209135612",
+     "media/batch-5/A86/p07.jpg?v=20261209135612",
+     "media/batch-5/A86/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-8/A86/tantra-b8-A86-2026-12-16-adi.pdf?v=20261209003100",
-     "name": "tantra-b8-A86-2026-12-16-adi.pdf",
+     "href": "media/batch-5/A86/tantra-b5-A86-2026-12-15-adi.pdf?v=20261209135612",
+     "name": "tantra-b5-A86-2026-12-15-adi.pdf",
      "ext": "pdf",
      "bytes": 1865631,
      "pages": 8,
@@ -11653,7 +11572,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A86",
+   "key": "b5-A86",
    "team_comments": [
     {
      "by": "bharath",
@@ -11744,7 +11663,7 @@ window.STUDIO = {
   {
    "id": "A87",
    "profile": "adi",
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "short": "Two test contacts find the broken automation",
    "pillar": "Measure and improve",
    "idea": "Two test contacts: one attends, one never shows, with the clock moved forward for them only. Every automation ends as proven, failing with a reason, or not built. Watch the no-show contact.",
@@ -11774,27 +11693,27 @@ window.STUDIO = {
     "6 Watch the no-show / 7 Run it again after any change",
     "Last page: the free live workshop"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "carousel",
-    "src": "batch-8/A87",
+    "src": "batch-5/A87",
     "title": "Find The Broken Automation First",
     "files": [
-     "media/batch-8/A87/p01.jpg?v=20261209003100",
-     "media/batch-8/A87/p02.jpg?v=20261209003100",
-     "media/batch-8/A87/p03.jpg?v=20261209003100",
-     "media/batch-8/A87/p04.jpg?v=20261209003100",
-     "media/batch-8/A87/p05.jpg?v=20261209003100",
-     "media/batch-8/A87/p06.jpg?v=20261209003100",
-     "media/batch-8/A87/p07.jpg?v=20261209003100",
-     "media/batch-8/A87/p08.jpg?v=20261209003100"
+     "media/batch-5/A87/p01.jpg?v=20261209135612",
+     "media/batch-5/A87/p02.jpg?v=20261209135612",
+     "media/batch-5/A87/p03.jpg?v=20261209135612",
+     "media/batch-5/A87/p04.jpg?v=20261209135612",
+     "media/batch-5/A87/p05.jpg?v=20261209135612",
+     "media/batch-5/A87/p06.jpg?v=20261209135612",
+     "media/batch-5/A87/p07.jpg?v=20261209135612",
+     "media/batch-5/A87/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-8/A87/tantra-b8-A87-2026-12-18-adi.pdf?v=20261209003100",
-     "name": "tantra-b8-A87-2026-12-18-adi.pdf",
+     "href": "media/batch-5/A87/tantra-b5-A87-2026-12-17-adi.pdf?v=20261209135612",
+     "name": "tantra-b5-A87-2026-12-17-adi.pdf",
      "ext": "pdf",
      "bytes": 1274168,
      "pages": 8,
@@ -11841,7 +11760,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A87",
+   "key": "b5-A87",
    "team_comments": [
     {
      "by": "aquila",
@@ -11932,7 +11851,7 @@ window.STUDIO = {
   {
    "id": "A88",
    "profile": "adi",
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "short": "Gate the video without a form wall",
    "pillar": "Funnel strategy",
    "idea": "On a reverse squeeze page the video plays first. The form appears only after real watching, at 75% by default, and the page tags how deep each viewer got. Treat the threshold as the first test.",
@@ -11964,27 +11883,27 @@ window.STUDIO = {
     "6 Test the threshold first",
     "Last card: the free live workshop"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "carousel",
-    "src": "batch-8/A88",
+    "src": "batch-5/A88",
     "title": "6 Steps To Gate A Sales Video Without A Form Wall",
     "files": [
-     "media/batch-8/A88/p01.jpg?v=20261209003100",
-     "media/batch-8/A88/p02.jpg?v=20261209003100",
-     "media/batch-8/A88/p03.jpg?v=20261209003100",
-     "media/batch-8/A88/p04.jpg?v=20261209003100",
-     "media/batch-8/A88/p05.jpg?v=20261209003100",
-     "media/batch-8/A88/p06.jpg?v=20261209003100",
-     "media/batch-8/A88/p07.jpg?v=20261209003100",
-     "media/batch-8/A88/p08.jpg?v=20261209003100"
+     "media/batch-5/A88/p01.jpg?v=20261209135612",
+     "media/batch-5/A88/p02.jpg?v=20261209135612",
+     "media/batch-5/A88/p03.jpg?v=20261209135612",
+     "media/batch-5/A88/p04.jpg?v=20261209135612",
+     "media/batch-5/A88/p05.jpg?v=20261209135612",
+     "media/batch-5/A88/p06.jpg?v=20261209135612",
+     "media/batch-5/A88/p07.jpg?v=20261209135612",
+     "media/batch-5/A88/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-8/A88/tantra-b8-A88-2026-12-22-adi.pdf?v=20261209003100",
-     "name": "tantra-b8-A88-2026-12-22-adi.pdf",
+     "href": "media/batch-5/A88/tantra-b5-A88-2026-12-21-adi.pdf?v=20261209135612",
+     "name": "tantra-b5-A88-2026-12-21-adi.pdf",
      "ext": "pdf",
      "bytes": 1254131,
      "pages": 8,
@@ -12031,7 +11950,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-A88",
+   "key": "b5-A88",
    "team_comments": [
     {
      "by": "bhaskar",
@@ -12120,200 +12039,9 @@ window.STUDIO = {
    ]
   },
   {
-   "id": "A89",
-   "profile": "adi",
-   "date": "2026-12-24",
-   "short": "One owner across the seven steps",
-   "pillar": "RevOps foundations",
-   "idea": "Marketing counts leads, sales counts deals, nobody owns the path between. One owner and one set of numbers across the seven steps. Gartner's surveys put marketers' use of their stack's capabilities at 33% in 2023 and 49% in 2025.",
-   "format": "Carousel · 8 pages",
-   "sample": {
-    "id": "HD36",
-    "creator": "Harry Dry",
-    "what": "Multi-mode sequence: a tall condensed caps cover on teal with corner frame ticks, a polaroid-framed photo page, a dark cinematic sparks title page, a stage breakdown page and a fan of phone mockups, a creator bar",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465331168054292480"
-   },
-   "copy_basis": "HD36 / H68 pattern: a 'No matter how many...' opener with an ellipsis and 'unless:', the stack line with each year stated, the seven steps, where it leaks, one owner, one set of numbers, old way and new way, the CTA",
-   "text": "No matter how many tools are in your stack…\n\nYour funnel will keep leaking unless one person owns the whole path.\n\nThe tools were never the problem. Gartner's surveys found marketers used 33% of their stack's capabilities in 2023, and 49% in 2025.\n\nHere's the path every buyer walks, in seven steps:\n\nStranger → Attention → Lead → Nurtured → Qualified → Buyer → Paid\n\nMarketing counts step 3, the leads.\n\nSales counts step 6, the deals.\n\nNobody owns the walk between them.\n\nAnd the handoff between Nurtured and Qualified is where revenue leaks.\n\nThe fix isn't another tool:\n\nOne owner for the whole path.\n\nOne set of numbers: seven counts, six rates, read the same way by everyone.\n\nThe old way was built to leak. The new way gives every step a number and the whole path an owner.\n\nWe walk through the whole path in our free live workshop. Link in the first comment.",
-   "sources": [
-    "content/corpus/facts.md: WS-01, WS-17, RS-13"
-   ],
-   "numbers_for_signoff": [
-    "33% in 2023 and 49% in 2025 (RS-13, Gartner; each year stated, never a trend)",
-    "seven steps, seven counts, six rates (WS-01)",
-    "step 3 leads, step 6 deals; the leak between Nurtured and Qualified (WS-17)"
-   ],
-   "visual_label": "On the carousel (8 pages, 4:5)",
-   "visual_copy": [
-    "Cover: NO MATTER HOW MANY TOOLS… your funnel will keep leaking unless",
-    "The stack: 33% (2023) · 49% (2025), Gartner",
-    "The path: Stranger → Attention → Lead → Nurtured → Qualified → Buyer → Paid",
-    "Marketing counts leads. Sales counts deals.",
-    "Where it leaks: Nurtured → Qualified",
-    "One owner",
-    "One set of numbers: 7 counts, 6 rates",
-    "Last page: the free live workshop"
-   ],
-   "batch": "8",
-   "platform": "linkedin",
-   "status": "ready",
-   "time": "08:30",
-   "media": {
-    "type": "carousel",
-    "src": "batch-8/A89",
-    "title": "Your Funnel Will Keep Leaking Unless",
-    "files": [
-     "media/batch-8/A89/p01.jpg?v=20261209003100",
-     "media/batch-8/A89/p02.jpg?v=20261209003100",
-     "media/batch-8/A89/p03.jpg?v=20261209003100",
-     "media/batch-8/A89/p04.jpg?v=20261209003100",
-     "media/batch-8/A89/p05.jpg?v=20261209003100",
-     "media/batch-8/A89/p06.jpg?v=20261209003100",
-     "media/batch-8/A89/p07.jpg?v=20261209003100",
-     "media/batch-8/A89/p08.jpg?v=20261209003100"
-    ],
-    "download": {
-     "href": "media/batch-8/A89/tantra-b8-A89-2026-12-24-adi.pdf?v=20261209003100",
-     "name": "tantra-b8-A89-2026-12-24-adi.pdf",
-     "ext": "pdf",
-     "bytes": 1345127,
-     "pages": 8,
-     "w": 1080,
-     "h": 1350
-    }
-   },
-   "cta": "event",
-   "cta_date": "2026-12-31",
-   "flags": [
-    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
-    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
-    "Dated Thu 24 Dec (Christmas Eve): move it if Adi won't post that day."
-   ],
-   "first_comment": "The seven-step path, and who owns it, is where our free 60-minute live workshop starts. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89",
-   "followups": {
-    "network": "linkedin",
-    "title": "One owner across the seven steps",
-    "enabled": true,
-    "messages": [
-     {
-      "category": "engaged_invite",
-      "wait_days": 0,
-      "enabled": true,
-      "body": "Hi {{firstName}}, thanks for engaging with my post on why the funnel leaks between marketing and sales. We teach the full system in a free live workshop, happy to send you the link. Adi"
-     },
-     {
-      "category": "engaged_message",
-      "wait_days": 0,
-      "enabled": true,
-      "body": "Hi {{firstName}}, thanks for engaging with my post on why the funnel leaks between marketing and sales.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89\n\nIf you'd rather ask me something first, just reply here.\n\nAdi"
-     },
-     {
-      "category": "email_follow_up",
-      "wait_days": 3,
-      "enabled": false,
-      "subject": "The workshop link from my post",
-      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on why the funnel leaks between marketing and sales.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89\n\nReply to this email if you have a question first.\n\nAdi"
-     },
-     {
-      "category": "whatsapp_follow_up",
-      "wait_days": 2,
-      "enabled": false,
-      "body": "Hi {{firstName}}, Adi here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89"
-     }
-    ]
-   },
-   "key": "b8-A89",
-   "team_comments": [
-    {
-     "by": "nelbin",
-     "tone": "feedback",
-     "text": "One set of numbers is the part teams resist. Marketing likes its dashboard, sales likes its pipeline report. Putting the seven counts on one page was the first time everyone argued about the same thing. 📊",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "And then we stopped arguing about the numbers themselves.",
-     "reply_to": 0
-    },
-    {
-     "by": "bhaskar",
-     "tone": "positive",
-     "text": "Nurtured to Qualified. Every leak I've seen sits right there. 🎯",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "Same here 👀",
-     "reply_to": 2
-    },
-    {
-     "by": "aquila",
-     "tone": "question",
-     "text": "Who should own the path in a small team, marketing or sales?",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "Whoever will read the seven counts every week and act on the worst one. The title matters much less than the habit.",
-     "reply_to": 4
-    },
-    {
-     "by": "ben",
-     "tone": "differs",
-     "text": "I'd say the tools are part of the problem when nobody set them up properly.",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "Fair, set-up matters. But without an owner, even a well set up stack keeps leaking at the handoff.",
-     "reply_to": 6
-    },
-    {
-     "by": "bharath",
-     "tone": "feedback",
-     "text": "Put the six rates on the same dashboard as the counts.",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "They're on ours, one row each.",
-     "reply_to": 8
-    },
-    {
-     "by": "nayana",
-     "tone": "differs",
-     "text": "I'd count organic search as its own step before Lead, it behaves differently. 🤔",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "It sits inside Attention for us, as a source. The steps stay the same, the source tells you where they came from.",
-     "reply_to": 10
-    },
-    {
-     "by": "timmy",
-     "tone": "positive",
-     "text": "Nurtured to Qualified is exactly where my outreach leads used to disappear. One owner fixed more than any new tool did.",
-     "reply_to": null
-    },
-    {
-     "by": "adi",
-     "tone": "reply",
-     "text": "Same story here.",
-     "reply_to": 12
-    }
-   ]
-  },
-  {
    "id": "N81",
    "profile": "nelbin",
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "short": "The sheet that finds your worst step",
    "pillar": "Measure and improve",
    "idea": "Divide each stage rate by your own last run; the lowest ratio is the worst step. Change one thing, split the next run in half, keep or revert, log it.",
@@ -12348,26 +12076,26 @@ window.STUDIO = {
     "Fictional example run",
     "Comment WORST and I'll DM it to you"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/N81",
+    "src": "batch-5/N81",
     "title": "The 4-Number Revenue Equation Sheet",
     "files": [
-     "media/batch-8/N81/poster.jpg?v=20261209003100"
+     "media/batch-5/N81/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/N81/tantra-b8-N81-2026-12-18-nelbin.gif?v=20261209003100",
+    "video": "media/batch-5/N81/tantra-b5-N81-2026-12-17-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/N81/tantra-b8-N81-2026-12-18-nelbin.gif?v=20261209003100",
-      "name": "tantra-b8-N81-2026-12-18-nelbin.gif",
+      "href": "media/batch-5/N81/tantra-b5-N81-2026-12-17-nelbin.gif?v=20261209135612",
+      "name": "tantra-b5-N81-2026-12-17-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 624499
+      "bytes": 624498
      }
     ]
    },
@@ -12437,7 +12165,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-N81",
+   "key": "b5-N81",
    "team_comments": [
     {
      "by": "bharath",
@@ -12528,16 +12256,16 @@ window.STUDIO = {
   {
    "id": "N82",
    "profile": "nelbin",
-   "date": "2026-12-21",
+   "date": "2026-12-18",
    "short": "Two sales calls, two jobs",
    "pillar": "Close",
    "idea": "Split the sales call in two: call 1 promises honesty, walks five stages and stops where the drop is worst; the written proposal goes out within a day; call 2 walks it with the person who signs.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "BK16",
-    "creator": "Bharath Krishna Pai",
-    "what": "Animated dark app window: near-black warm canvas, a connection row, a big orange KPI with a per-day bar chart, a live activity feed sliding down a row at a time with status pills, an upcoming list with ticked rows; orange is the only accent",
-    "url": "https://www.linkedin.com/posts/bkp31415_what-did-i-just-unleash-i-connected-claude-activity-7514157999712784384-Styk"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "N82: The Sales Call System, the two-calls angle (Nelbin Joseph). REDESIGNED 9 Dec 2026, original layout (was after BK16, a dark dashboard with a big numeral, day bars and a live feed: Nelbin, no look of the team's other-brand posts). Dark black-and-pink: the two calls as two boarding passes, each with a perforated stub; call 1 finds the leak, call 2 is with the person who signs; a pink pill between them for the proposal. Motion: the passes slide in from opposite sides, the stubs' barcodes wipe on, the pill pops. Facts: EW-43, EW-41.",
+    "replaced": "BK16 (Bharath Krishna Pai): too close to a team member's other-brand post"
    },
    "copy_basis": "BK16 template: ALL CAPS question hook, the setup line, three short proof-style lines (here the rule), 'For a long time...' / 'Not anymore.', 'Now the system runs it in order:' arrows, 'And it all starts with one...', the division of labour, 'For a sales team, that means:' three Less and three More, a thesis pair, 'Test it yourself for FREE'",
    "text": "WHAT HAPPENS WHEN YOU SPLIT THE SALES CALL IN TWO?\n\nI rebuilt our sales calls around one rule.\n\nThe first call finds the fit.\n\nThe second goes through the written proposal and decides.\n\nFor a long time, we asked one call to do all of it.\n\nNot anymore.\n\nNow the system runs it in order:\n\n→ A person confirms every booked call within 5 minutes, between 08:00 and 20:00 their time\n\n→ Call 1 opens with honesty: \"If this isn't a fit, I'll tell you straight.\"\n\n→ We walk five stages in order: traffic, capture, show-up, conversion, follow-up\n\n→ We stop where the drop is worst\n\n→ We ask what fixing that one stage would be worth to them a month\n\n→ We answer only the objection they raise, then ask one question back\n\n→ The written proposal goes out within one business day, with the review call link\n\n→ Call 2 walks the proposal section by section, with the person who signs\n\nAnd it all starts with one booked call.\n\nI don't ask one call to earn trust, find the leak and close anymore.\n\nEach call has one job.\n\nThe system handles the order behind it.\n\nFor a sales team, that means:\n\n→ Less time pitching to the wrong person\n\n→ Less time chasing a \"let me think about it\"\n\n→ Less time guessing what the buyer cares about\n\n→ More time on the stage that actually leaks\n\n→ More time with the person who decides\n\n→ More clear answers, yes or no\n\nThe goal wasn't to add another step to the sales process.\n\nIt was to give every call one clear job.\n\nTest it yourself for FREE.",
@@ -12559,26 +12287,26 @@ window.STUDIO = {
     "Example names and companies",
     "Comment CALLS to test it"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/N82",
+    "src": "batch-5/N82",
     "title": "The Sales Call System",
     "files": [
-     "media/batch-8/N82/poster.jpg?v=20261209003100"
+     "media/batch-5/N82/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/N82/tantra-b8-N82-2026-12-21-nelbin.gif?v=20261209003100",
+    "video": "media/batch-5/N82/tantra-b5-N82-2026-12-18-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/N82/tantra-b8-N82-2026-12-21-nelbin.gif?v=20261209003100",
-      "name": "tantra-b8-N82-2026-12-21-nelbin.gif",
+      "href": "media/batch-5/N82/tantra-b5-N82-2026-12-18-nelbin.gif?v=20261209135612",
+      "name": "tantra-b5-N82-2026-12-18-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 1809510
+      "bytes": 748028
      }
     ]
    },
@@ -12646,7 +12374,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-N82",
+   "key": "b5-N82",
    "team_comments": [
     {
      "by": "adi",
@@ -12737,16 +12465,16 @@ window.STUDIO = {
   {
    "id": "N83",
    "profile": "nelbin",
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "short": "One prompt per funnel piece",
    "pillar": "AI orchestration",
    "idea": "A setup prompt that holds the brief, then one prompt per funnel stage with a slot for a real example and [FILL] gaps where a fact is missing; each piece in its own chat, all reading the same brief.",
    "format": "Image · animated giveaway",
    "sample": {
-    "id": "BK10",
-    "creator": "Bharath Krishna Pai",
-    "what": "Dark code editor (IDE) frame: file tree left, tabs, a README with a two-colour headline and six neon-outlined section boxes, a full-width CTA bar; rebuilt in black and pink with the folders opening one by one",
-    "url": "https://www.linkedin.com/posts/bkp31415_goodbye-traditional-sales-teams-hello-claude-activity-7518597200105369600-b1xl"
+    "id": "ORIGINAL",
+    "creator": "Original Tantra design (redesigned 9 Dec 2026)",
+    "what": "N83: The Claude Funnel Prompt Pack, the one-prompt-per-chat angle (Nelbin Joseph). REDESIGNED 9 Dec 2026, original layout (was after BK10, a dark code editor with a file tree and outlined section boxes: Nelbin, no look of the team's other-brand posts). Light black-and-pink: the pack as seven prompt strips stepped down the page like a stack of tabs, the setup prompt on top in hot pink, the six stage prompts under it in white, each with what it writes; the [FILL] rule as a stamp. Motion: the strips slide in one by one from the top, then the stamp.",
+    "replaced": "BK10 (Bharath Krishna Pai): too close to a team member's other-brand post"
    },
    "copy_basis": "BK10 template: GOODBYE / HELLO caps hook, the claim, the inventory line, the giveaway line, 'Here's what's inside 👇', six titled blocks each starting with a count, 'The idea is simple.', the old way, three imperatives, the summary line, 'The word's on the card 👇'",
    "text": "GOODBYE BLANK CHATS. HELLO PROMPT PACK.\n\nI built a Claude prompt pack for our whole funnel.\n\n1 setup prompt and 6 stage prompts to write every page, email and message from your own facts, and turn them into a funnel that reads as one voice.\n\nAnd I'm giving it all away for free.\n\nHere's what's inside 👇\n\nThe Setup Prompt\n\n1 prompt that holds your brief: the offer, the buyer, the proof, the event and the voice.\n\nTraffic\n\n1 prompt for the cold email thread that earns the visit.\n\nLanding\n\n1 prompt for the registration page that turns a visit into a sign-up.\n\nNurture\n\n1 prompt for the reminders that turn a sign-up into a show-up.\n\nConversion\n\n1 prompt for the live session story that turns a room into booked calls.\n\nRevenue and Long-Term Nurture\n\n2 prompts: the follow-ups after the session, and the email that brings back the people who weren't ready. Plus [FILL] gaps wherever a fact is missing, so Claude never makes one up.\n\nThe idea is simple.\n\nStop pasting the same facts into a blank chat for every page and rewriting every draft by hand.\n\nPaste the setup prompt. Open a new chat for each piece. Let Claude write from the same brief.\n\nYour whole funnel's copy, in one place.\n\nThe word's on the card 👇",
@@ -12769,26 +12497,26 @@ window.STUDIO = {
     "[FILL] gaps: Claude never makes a fact up",
     "Comment PROMPTS and I'll send it over"
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "video",
-    "src": "batch-8/N83",
+    "src": "batch-5/N83",
     "title": "The Claude Funnel Prompt Pack",
     "files": [
-     "media/batch-8/N83/poster.jpg?v=20261209003100"
+     "media/batch-5/N83/poster.jpg?v=20261209135612"
     ],
-    "video": "media/batch-8/N83/tantra-b8-N83-2026-12-23-nelbin.gif?v=20261209003100",
+    "video": "media/batch-5/N83/tantra-b5-N83-2026-12-22-nelbin.gif?v=20261209135612",
     "tall": false,
     "sets": [
      {
-      "href": "media/batch-8/N83/tantra-b8-N83-2026-12-23-nelbin.gif?v=20261209003100",
-      "name": "tantra-b8-N83-2026-12-23-nelbin.gif",
+      "href": "media/batch-5/N83/tantra-b5-N83-2026-12-22-nelbin.gif?v=20261209135612",
+      "name": "tantra-b5-N83-2026-12-22-nelbin.gif",
       "ext": "gif",
       "label": "Download GIF",
-      "bytes": 851266
+      "bytes": 664636
      }
     ]
    },
@@ -12859,7 +12587,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-N83",
+   "key": "b5-N83",
    "team_comments": [
     {
      "by": "bharath",
@@ -12950,7 +12678,7 @@ window.STUDIO = {
   {
    "id": "N84",
    "profile": "nelbin",
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "short": "One tag rule for every link",
    "pillar": "Measure and improve",
    "idea": "Each channel carries its own tagged link, every variant its own utm_content, hidden fields save the tags on the contact, and a channel is judged by booked calls and revenue, not clicks or cost per lead.",
@@ -12980,27 +12708,27 @@ window.STUDIO = {
     "6. One row per source",
     "Last page: We set up the tags in our free live workshop. Link in the first comment."
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "carousel",
-    "src": "batch-8/N84",
+    "src": "batch-5/N84",
     "title": "Which Channel Booked Your Calls",
     "files": [
-     "media/batch-8/N84/p01.jpg?v=20261209003100",
-     "media/batch-8/N84/p02.jpg?v=20261209003100",
-     "media/batch-8/N84/p03.jpg?v=20261209003100",
-     "media/batch-8/N84/p04.jpg?v=20261209003100",
-     "media/batch-8/N84/p05.jpg?v=20261209003100",
-     "media/batch-8/N84/p06.jpg?v=20261209003100",
-     "media/batch-8/N84/p07.jpg?v=20261209003100",
-     "media/batch-8/N84/p08.jpg?v=20261209003100"
+     "media/batch-5/N84/p01.jpg?v=20261209135612",
+     "media/batch-5/N84/p02.jpg?v=20261209135612",
+     "media/batch-5/N84/p03.jpg?v=20261209135612",
+     "media/batch-5/N84/p04.jpg?v=20261209135612",
+     "media/batch-5/N84/p05.jpg?v=20261209135612",
+     "media/batch-5/N84/p06.jpg?v=20261209135612",
+     "media/batch-5/N84/p07.jpg?v=20261209135612",
+     "media/batch-5/N84/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-8/N84/tantra-b8-N84-2026-12-22-nelbin.pdf?v=20261209003100",
-     "name": "tantra-b8-N84-2026-12-22-nelbin.pdf",
+     "href": "media/batch-5/N84/tantra-b5-N84-2026-12-21-nelbin.pdf?v=20261209135612",
+     "name": "tantra-b5-N84-2026-12-21-nelbin.pdf",
      "ext": "pdf",
      "bytes": 5589460,
      "pages": 8,
@@ -13050,7 +12778,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-N84",
+   "key": "b5-N84",
    "team_comments": [
     {
      "by": "ben",
@@ -13139,9 +12867,1344 @@ window.STUDIO = {
    ]
   },
   {
-   "id": "N85",
+   "id": "N86",
    "profile": "nelbin",
    "date": "2026-12-24",
+   "short": "Six reminder timings",
+   "pillar": "Nurture and show-up",
+   "idea": "On registration; 7 days before; the day before at 08:00 their time; 1 hour; 15 minutes; at the start. One link each, and a message that would land more than 6 hours late is dropped.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD08",
+    "creator": "Harry Dry",
+    "what": "Two-mode themed carousel: a blood red and black cover with a huge distressed display title, then white pages with a left text column and a right illustrated tarot card, magenta to orange gradient headers, coloured pill labels and a card-suit footer",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477271770765524992"
+   },
+   "copy_basis": "HD08 template: a 'comes down to X, not Y' opener with an ellipsis, 'Here are N ... you should use:', a numbered list with one short line each, a closing rule, the CTA",
+   "text": "Show-up comes down to timing as much as topic…\n\nHere are 6 reminder timings you should use:\n\n1. The moment they register\nYou're in, the time, and what they'll leave with.\n\n2. 7 days before\nA small exercise that primes the session.\n\n3. The day before, at 08:00 their time\nWhat to bring and what you'll cover. By email, and on WhatsApp if they opted in.\n\n4. 1 hour before\nStarting in an hour. Join on time.\n\n5. 15 minutes before\nOne line: we start in 15 minutes.\n\n6. At the start\nWe're live, and what's happening right now.\n\nTwo rules sit under all six.\n\nOne link in every message: their own join link.\n\nAnd a message that would land more than 6 hours late is dropped, not sent.\n\nWe walk through every reminder in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-08, WS-19",
+    "context/05-funnel-systems.md §2.2 (what each reminder says, its channel)",
+    "BLK-15 (WhatsApp only with consent)"
+   ],
+   "numbers_for_signoff": [
+    "six reminders: on registration, 7 days, the day before at 08:00 their time, 1 hour, 15 minutes, at the start (WS-08, WS-19)",
+    "more than 6 hours late is dropped (WS-08)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: 6 REMINDER TIMINGS that decide who shows up",
+    "I The moment they register",
+    "II 7 days before",
+    "III The day before, 08:00 their time",
+    "IV 1 hour before",
+    "V 15 minutes before",
+    "VI At the start",
+    "Last page: one link each; late means dropped; the free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/N86",
+    "title": "6 Reminder Timings",
+    "files": [
+     "media/batch-5/N86/p01.jpg?v=20261209135612",
+     "media/batch-5/N86/p02.jpg?v=20261209135612",
+     "media/batch-5/N86/p03.jpg?v=20261209135612",
+     "media/batch-5/N86/p04.jpg?v=20261209135612",
+     "media/batch-5/N86/p05.jpg?v=20261209135612",
+     "media/batch-5/N86/p06.jpg?v=20261209135612",
+     "media/batch-5/N86/p07.jpg?v=20261209135612",
+     "media/batch-5/N86/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/N86/tantra-b5-N86-2026-12-24-nelbin.pdf?v=20261209135612",
+     "name": "tantra-b5-N86-2026-12-24-nelbin.pdf",
+     "ext": "pdf",
+     "bytes": 2303045,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-31",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
+    "Dated Fri 25 Dec (Christmas Day): move it if the team won't post that day."
+   ],
+   "first_comment": "We go through all six reminders, and the follow-ups after the session, in a free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86",
+   "followups": {
+    "network": "linkedin",
+    "title": "Six reminder timings",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on the six reminder timings before a live session. We teach the full system in a free live workshop, happy to send you the link. Nelbin"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on the six reminder timings before a live session.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86\n\nIf you'd rather ask me something first, just reply here.\n\nNelbin"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on the six reminder timings before a live session.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86\n\nReply to this email if you have a question first.\n\nNelbin"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Nelbin here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86"
+     }
+    ]
+   },
+   "key": "b5-N86",
+   "team_comments": [
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "The drop rule matters more than people think. A 15 minute reminder that lands an hour after the start just tells someone they missed it. Better to send nothing at all. ⏱️",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Exactly why it's dropped, not sent late.",
+     "reply_to": 0
+    },
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "One link per message. Simple, and it works.",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "The simplest rule on the list 👍",
+     "reply_to": 2
+    },
+    {
+     "by": "bhaskar",
+     "tone": "question",
+     "text": "What goes in the 7 days before one? 🤔",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "A small exercise that primes the session, so they turn up having already thought about their own numbers before we even start.",
+     "reply_to": 4
+    },
+    {
+     "by": "ben",
+     "tone": "differs",
+     "text": "I'd add one more about 3 days out for people who registered weeks ahead.",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "We keep it at six. More reads as noise, and one person never gets more than 10 messages in total.",
+     "reply_to": 6
+    },
+    {
+     "by": "bharath",
+     "tone": "feedback",
+     "text": "Every timing should run on their clock, not yours. 🌍",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Yes, that's why the day-before one goes at 08:00 their time.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "positive",
+     "text": "Dropping a message that would land late is such a considerate rule. ⏰",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Late is worse than none.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "feedback",
+     "text": "The 08:00 their time reminder the day before is the one I'd never cut. In my webinar funnels it's the message people actually act on, because it lands while they're planning their day, not during it.",
+     "reply_to": null
+    },
+    {
+     "by": "nelbin",
+     "tone": "reply",
+     "text": "Agree. It's the one that turns a registration into a calendar block.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "A89",
+   "profile": "adi",
+   "date": "2026-12-23",
+   "short": "One owner across the seven steps",
+   "pillar": "RevOps foundations",
+   "idea": "Marketing counts leads, sales counts deals, nobody owns the path between. One owner and one set of numbers across the seven steps. Gartner's surveys put marketers' use of their stack's capabilities at 33% in 2023 and 49% in 2025.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD36",
+    "creator": "Harry Dry",
+    "what": "Multi-mode sequence: a tall condensed caps cover on teal with corner frame ticks, a polaroid-framed photo page, a dark cinematic sparks title page, a stage breakdown page and a fan of phone mockups, a creator bar",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465331168054292480"
+   },
+   "copy_basis": "HD36 / H68 pattern: a 'No matter how many...' opener with an ellipsis and 'unless:', the stack line with each year stated, the seven steps, where it leaks, one owner, one set of numbers, old way and new way, the CTA",
+   "text": "No matter how many tools are in your stack…\n\nYour funnel will keep leaking unless one person owns the whole path.\n\nThe tools were never the problem. Gartner's surveys found marketers used 33% of their stack's capabilities in 2023, and 49% in 2025.\n\nHere's the path every buyer walks, in seven steps:\n\nStranger → Attention → Lead → Nurtured → Qualified → Buyer → Paid\n\nMarketing counts step 3, the leads.\n\nSales counts step 6, the deals.\n\nNobody owns the walk between them.\n\nAnd the handoff between Nurtured and Qualified is where revenue leaks.\n\nThe fix isn't another tool:\n\nOne owner for the whole path.\n\nOne set of numbers: seven counts, six rates, read the same way by everyone.\n\nThe old way was built to leak. The new way gives every step a number and the whole path an owner.\n\nWe walk through the whole path in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-01, WS-17, RS-13"
+   ],
+   "numbers_for_signoff": [
+    "33% in 2023 and 49% in 2025 (RS-13, Gartner; each year stated, never a trend)",
+    "seven steps, seven counts, six rates (WS-01)",
+    "step 3 leads, step 6 deals; the leak between Nurtured and Qualified (WS-17)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: NO MATTER HOW MANY TOOLS… your funnel will keep leaking unless",
+    "The stack: 33% (2023) · 49% (2025), Gartner",
+    "The path: Stranger → Attention → Lead → Nurtured → Qualified → Buyer → Paid",
+    "Marketing counts leads. Sales counts deals.",
+    "Where it leaks: Nurtured → Qualified",
+    "One owner",
+    "One set of numbers: 7 counts, 6 rates",
+    "Last page: the free live workshop"
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/A89",
+    "title": "Your Funnel Will Keep Leaking Unless",
+    "files": [
+     "media/batch-5/A89/p01.jpg?v=20261209135612",
+     "media/batch-5/A89/p02.jpg?v=20261209135612",
+     "media/batch-5/A89/p03.jpg?v=20261209135612",
+     "media/batch-5/A89/p04.jpg?v=20261209135612",
+     "media/batch-5/A89/p05.jpg?v=20261209135612",
+     "media/batch-5/A89/p06.jpg?v=20261209135612",
+     "media/batch-5/A89/p07.jpg?v=20261209135612",
+     "media/batch-5/A89/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/A89/tantra-b5-A89-2026-12-23-adi.pdf?v=20261209135612",
+     "name": "tantra-b5-A89-2026-12-23-adi.pdf",
+     "ext": "pdf",
+     "bytes": 1345127,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
+    "Dated Thu 24 Dec (Christmas Eve): move it if Adi won't post that day."
+   ],
+   "first_comment": "The seven-step path, and who owns it, is where our free 60-minute live workshop starts. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89",
+   "followups": {
+    "network": "linkedin",
+    "title": "One owner across the seven steps",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on why the funnel leaks between marketing and sales. We teach the full system in a free live workshop, happy to send you the link. Adi"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on why the funnel leaks between marketing and sales.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89\n\nIf you'd rather ask me something first, just reply here.\n\nAdi"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on why the funnel leaks between marketing and sales.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89\n\nReply to this email if you have a question first.\n\nAdi"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Adi here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=A89"
+     }
+    ]
+   },
+   "key": "b5-A89",
+   "team_comments": [
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "One set of numbers is the part teams resist. Marketing likes its dashboard, sales likes its pipeline report. Putting the seven counts on one page was the first time everyone argued about the same thing. 📊",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "And then we stopped arguing about the numbers themselves.",
+     "reply_to": 0
+    },
+    {
+     "by": "bhaskar",
+     "tone": "positive",
+     "text": "Nurtured to Qualified. Every leak I've seen sits right there. 🎯",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Same here 👀",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "question",
+     "text": "Who should own the path in a small team, marketing or sales?",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Whoever will read the seven counts every week and act on the worst one. The title matters much less than the habit.",
+     "reply_to": 4
+    },
+    {
+     "by": "ben",
+     "tone": "differs",
+     "text": "I'd say the tools are part of the problem when nobody set them up properly.",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Fair, set-up matters. But without an owner, even a well set up stack keeps leaking at the handoff.",
+     "reply_to": 6
+    },
+    {
+     "by": "bharath",
+     "tone": "feedback",
+     "text": "Put the six rates on the same dashboard as the counts.",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "They're on ours, one row each.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "differs",
+     "text": "I'd count organic search as its own step before Lead, it behaves differently. 🤔",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "It sits inside Attention for us, as a source. The steps stay the same, the source tells you where they came from.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "positive",
+     "text": "Nurtured to Qualified is exactly where my outreach leads used to disappear. One owner fixed more than any new tool did.",
+     "reply_to": null
+    },
+    {
+     "by": "adi",
+     "tone": "reply",
+     "text": "Same story here.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "E81",
+   "profile": "ben",
+   "date": "2026-12-24",
+   "short": "Score applications before they book",
+   "pillar": "Conversion",
+   "idea": "An application of 3 to 5 questions, one per fit rule, with points per answer so an ideal buyer totals about 100. Over 70 books a call, 40 to 70 gets a reply within a day, under 40 goes to nurture. Never score on country, age or any protected trait. Test with three applications.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "AB42",
+    "creator": "Austin Belcak",
+    "what": "Step-by-step framework deck: numbered steps, one per page, and a worked example",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470159279363293184"
+   },
+   "copy_basis": "AB42 / E70 template: a problem opener, 'Here are 5 steps to ..., so ...', five numbered steps with a title and one line, a labelled made-up example, a closing rule, the CTA",
+   "text": "A form that books everyone fills your week with the wrong calls.\n\nHere are 5 steps to score applications, so the right buyers reach your calendar:\n\n1. One question per fit rule\n3 to 5 questions, each tied to a rule your video states out loud.\n\n2. Points for every answer\nSet them so an ideal buyer totals about 100.\n\n3. Three bands, three routes\nOver 70 goes to the booking page. 40 to 70 gets \"we'll reply within a day\". Under 40 goes to long-term nurture.\n\n4. Never score a protected trait\nNot country, not age, nothing protected.\n\n5. Test with three applications\nAn ideal buyer, a maybe and a poor fit. Check each one lands in the right band.\n\nA made-up example: a cloud cost tool scores role, team size, monthly cloud spend and timing. A VP of Engineering with a team of 50 to 500 engineers, spending over $20,000 a month and buying this quarter, scores 100.\n\nAnswer the middle band fast and personally. That's where you win or lose the most.\n\nWe walk through the application step by step in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-21 (3 to 5 questions, one per fit rule; ideal about 100; never a protected trait; test with three applications)",
+    "content/corpus/facts.md: WS-09 (over 70, 40 to 70, under 40)",
+    "content/corpus/facts.md: FX-03 (the example, fictional, labelled as made up)",
+    "context/05-funnel-systems.md §2.3 ('answer it fast and personally; that is where you win or lose the most')"
+   ],
+   "numbers_for_signoff": [
+    "3 to 5 questions; ideal about 100 (WS-21); over 70, 40 to 70, under 40 (WS-09)",
+    "the example (VP of Engineering 30, 50 to 500 engineers 25, over $20,000 a month 25, this quarter 20, total 100) is fictional (FX-03) and labelled 'a made-up example'"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: Score applications. Book the right calls. (A form that books everyone fills your week with the wrong calls.)",
+    "One question per fit rule: 3 to 5 questions, each tied to a rule your video states out loud.",
+    "Points for every answer: Set them so an ideal buyer totals about 100.",
+    "Three bands, three routes · Over 70 the booking page · 40 to 70 we'll reply within a day · Under 40 long-term nurture",
+    "Never score a protected trait: Not country, not age, nothing protected.",
+    "Test with three applications · Ideal lands over 70 · Maybe lands in the middle · Poor fit lands under 40",
+    "A made-up example: A cloud cost tool: · VP of Eng. 30 · 50 to 500 eng. 25 · Over $20,000 25 a month · This quarter 20 · Total 100",
+    "Last page: Answer the middle band fast and personally. That's where you win or lose the most. We walk through the application step by step in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/E81",
+    "title": "Score applications. Book the right calls.",
+    "files": [
+     "media/batch-5/E81/p01.jpg?v=20261209135612",
+     "media/batch-5/E81/p02.jpg?v=20261209135612",
+     "media/batch-5/E81/p03.jpg?v=20261209135612",
+     "media/batch-5/E81/p04.jpg?v=20261209135612",
+     "media/batch-5/E81/p05.jpg?v=20261209135612",
+     "media/batch-5/E81/p06.jpg?v=20261209135612",
+     "media/batch-5/E81/p07.jpg?v=20261209135612",
+     "media/batch-5/E81/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/E81/tantra-b5-E81-2026-12-24-ben.pdf?v=20261209135612",
+     "name": "tantra-b5-E81-2026-12-24-ben.pdf",
+     "ext": "pdf",
+     "bytes": 1015647,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-31",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
+    "Dated Thu 24 Dec (Christmas Eve): move it if Ben won't post that day.",
+    "The example is fictional (FX-03) and labelled as made up on the page and in the copy."
+   ],
+   "first_comment": "Building and testing the application, question by question, is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=E81",
+   "followups": {
+    "network": "linkedin",
+    "title": "Score applications before they book",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on scoring applications so the right buyers book calls. We teach the full system in a free live workshop, happy to send you the link. Ben"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on scoring applications so the right buyers book calls.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=E81\n\nIf you'd rather ask me something first, just reply here.\n\nBen"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on scoring applications so the right buyers book calls.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=E81\n\nReply to this email if you have a question first.\n\nBen"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Ben here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=E81"
+     }
+    ]
+   },
+   "key": "b5-E81",
+   "team_comments": [
+    {
+     "by": "bharath",
+     "tone": "feedback",
+     "text": "Testing with three applications is the step that catches the boundary bugs. A score of exactly 70 or exactly 40 is where routing code quietly does the wrong thing, so put one test right on each line before you trust it. 🧪",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "Good call. Two more tests on the lines.",
+     "reply_to": 0
+    },
+    {
+     "by": "bhaskar",
+     "tone": "question",
+     "text": "Why not send the middle band straight to the booking page too?",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "Because those calls are maybes. A fast personal reply sorts out who's ready in a day, and your calendar keeps room for the people over 70.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "positive",
+     "text": "Nothing protected in the score. Glad this is spelled out. 🙏",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "It has to be, every time.",
+     "reply_to": 4
+    },
+    {
+     "by": "adi",
+     "tone": "differs",
+     "text": "I'd keep it to three questions at first and add more only when you see who's slipping through.",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "Agreed, start at three.",
+     "reply_to": 6
+    },
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "The middle band is also where the best feedback on your offer comes from 💬",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "Yes, they tell you exactly what's missing.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "positive",
+     "text": "Scoring before the calendar saves so many wasted calls. 👌",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "And everyone's time.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "feedback",
+     "text": "The middle band reply within a day is where the outreach side matters most. A personal note that answers their actual application wins far more of those than any automated sequence ever will. ✉️",
+     "reply_to": null
+    },
+    {
+     "by": "ben",
+     "tone": "reply",
+     "text": "That's exactly why nothing replies to that band automatically.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "H81",
+   "profile": "bhaskar",
+   "date": "2026-12-21",
+   "short": "The offer sentence in 6 parts",
+   "pillar": "Offer",
+   "idea": "I help {who} go from {before} to {after} using {mechanism}, in {time}, or {guarantee}. The after is a number with a unit and a period. Any tool goes in the mechanism, never in the outcome. With a labelled fictional example.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "AB48",
+    "creator": "Austin Belcak",
+    "what": "Step-by-step framework deck: numbered parts, one per page, with a short explanation",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7468649329860464640"
+   },
+   "copy_basis": "AB48 template: a problem opener, 'Here's the sentence that fixes that, in 6 parts', the template line, six numbered parts with one line each, a labelled made-up example, the CTA",
+   "text": "If a buyer can't repeat your offer back to you, they can't sell it to their boss.\n\nHere's the sentence that fixes that, in 6 parts:\n\nI help {who} go from {before} to {after} using {mechanism}, in {time}, or {guarantee}.\n\n1. Who\nOne buyer you can picture. A team, a size, an industry.\n\n2. Before\nWhere they are today, in their words.\n\n3. After\nA number, with a unit and a period. Not \"better\" or \"more\".\n\n4. Mechanism\nHow you get them there. Any tool goes here, never in the outcome.\n\n5. Time\nHow long it takes.\n\n6. Guarantee\nWhat happens if it doesn't work.\n\nA made-up example, to show the shape:\n\n\"I help finance teams of 10 to 40 staff at UK logistics companies go from 12 working days to close the month to 5, using the Five-Step Close, in 45 days, or we keep working at no charge until you get there.\"\n\nWe write the offer sentence step by step in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-05 (the offer sentence)",
+    "content/corpus/facts.md: FX-01 (the example, fictional, labelled as made up)"
+   ],
+   "numbers_for_signoff": [
+    "the example's 10 to 40 staff, 12 working days to 5, 45 days are fictional (FX-01) and labelled 'a made-up example'"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: 6 parts buyers can repeat back (I help {who} go from {before} to {after} using {mechanism}, in {time}, or {guarantee}.)",
+    "Who: One buyer you can picture. A team, a size, an industry.",
+    "Before: Where they are today, in their words.",
+    "After: A number, with a unit and a period. · NOT better · NOT more",
+    "Mechanism: How you get them there. Any tool goes here, never in the outcome.",
+    "Time: How long it takes.",
+    "Guarantee: What happens if it doesn't work.",
+    "Last page: All six, in one line I help finance teams of 10 to 40 staff at UK logistics companies go from 12 working days to close the month to 5, using the Five-Step Close, in 45 days, or we keep working at no charge until you get there. We write the offer sentence step by step in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/H81",
+    "title": "6 parts buyers can repeat back",
+    "files": [
+     "media/batch-5/H81/p01.jpg?v=20261209135612",
+     "media/batch-5/H81/p02.jpg?v=20261209135612",
+     "media/batch-5/H81/p03.jpg?v=20261209135612",
+     "media/batch-5/H81/p04.jpg?v=20261209135612",
+     "media/batch-5/H81/p05.jpg?v=20261209135612",
+     "media/batch-5/H81/p06.jpg?v=20261209135612",
+     "media/batch-5/H81/p07.jpg?v=20261209135612",
+     "media/batch-5/H81/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/H81/tantra-b5-H81-2026-12-21-bhaskar.pdf?v=20261209135612",
+     "name": "tantra-b5-H81-2026-12-21-bhaskar.pdf",
+     "ext": "pdf",
+     "bytes": 1025708,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "Writing your own offer sentence, part by part, is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H81",
+   "followups": {
+    "network": "linkedin",
+    "title": "The offer sentence in 6 parts",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on writing an offer sentence buyers can repeat. We teach the full system in a free live workshop, happy to send you the link. Bhaskar"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on writing an offer sentence buyers can repeat.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H81\n\nIf you'd rather ask me something first, just reply here.\n\nBhaskar"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on writing an offer sentence buyers can repeat.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H81\n\nReply to this email if you have a question first.\n\nBhaskar"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bhaskar here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H81"
+     }
+    ]
+   },
+   "key": "b5-H81",
+   "team_comments": [
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "The after being a number with a unit and a period is the part that changes the most offers I read. \"Better pipeline\" becomes something a buyer can check in a quarter, and suddenly the whole page has to back it up. 🎯",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "That's the test: could they check it later?",
+     "reply_to": 0
+    },
+    {
+     "by": "ben",
+     "tone": "question",
+     "text": "Where does the sentence go on the page, the headline or under it?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "The after usually becomes the headline. The full sentence sits right under it, so the buyer reads the promise and then the whole shape of it in a few seconds.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "positive",
+     "text": "Tools in the mechanism, never the outcome. Saving that. 📌",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "It keeps the promise about them.",
+     "reply_to": 4
+    },
+    {
+     "by": "bharath",
+     "tone": "differs",
+     "text": "I'd leave the guarantee out until you have a few results to stand on.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Fair. A guarantee you can't keep is worse than none.",
+     "reply_to": 6
+    },
+    {
+     "by": "adi",
+     "tone": "feedback",
+     "text": "If two people on your team write this sentence and get different answers, that's the real problem to fix first.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Yes, one sentence the whole team agrees on 👍",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "positive",
+     "text": "The after as a number also makes the page easier to quote. 👌",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "And harder to argue with.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "feedback",
+     "text": "The same sentence makes the first cold email much easier to write. When the who and the after are clear, the subject line and the first two lines almost write themselves, and the reply rate shows it. ✍️",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "That's the idea, one sentence everywhere.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "H82",
+   "profile": "bhaskar",
+   "date": "2026-12-22",
+   "short": "A 60-minute session on a clock",
+   "pillar": "Conversion",
+   "idea": "Hold 5, why 5, teach 35, Q&A 15. Promise, problem, method and proof, invitation, Q&A. The offer once near minute 45. The link in chat every 5 minutes after. Blame the method, never the buyer. A dry run 2 to 3 days before.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD24",
+    "creator": "Harry Dry",
+    "what": "Checklist deck: one rule per page, a short title and one line",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470373889160921089"
+   },
+   "copy_basis": "HD24 / H70 pattern: 'Rules for ...' opener, six numbered rules with a title and one line, a payoff line, the CTA",
+   "text": "A 60-minute session that books calls runs on a clock.\n\nHere are the rules we follow:\n\n1. The clock\nHold 5, why 5, teach 35, Q&A 15.\n\n2. The order\nPromise, problem, method and proof, the invitation, then Q&A.\n\n3. The offer, once\nNear minute 45. Never before the teaching is done.\n\n4. The link, on repeat\nOnce the offer is out, the booking link goes in the chat every 5 minutes.\n\n5. Blame the method, never the buyer\nIf they haven't got the result yet, the old way failed them. Not their effort.\n\n6. A dry run first\n2 to 3 days before, on the same computer and network.\n\nPeople don't book because you pitched harder. They book because the teaching made the next step obvious.\n\nWe cover the session, minute by minute, in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-16 (hold 5, why 5, teach 35, Q&A 15; the offer once near minute 45; the link every 5 minutes; a dry run 2 to 3 days before)",
+    "content/corpus/facts.md: EW-28 ('Blame the method, never the buyer'), EW-33 (the order)"
+   ],
+   "numbers_for_signoff": [
+    "hold 5, why 5, teach 35, Q&A 15; offer near minute 45; link every 5 minutes; dry run 2 to 3 days before (WS-16)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: 60 minutes that book calls (Six rules for the session itself)",
+    "The clock: Every minute has a job. · HOLD 5 minutes · WHY 5 minutes · TEACH 35 minutes · Q&A 15 minutes",
+    "The order: Promise, problem, method and proof, the invitation, then Q&A.",
+    "The offer, once: Near minute 45. Never before the teaching is done.",
+    "The link, on repeat: Once the offer is out, the booking link goes in the chat every 5 minutes.",
+    "Blame the method, never the buyer: If they haven't got the result yet, the old way failed them. Not their effort.",
+    "A dry run first: 2 to 3 days before, on the same computer and network.",
+    "Last page: The teaching makes the next step obvious. People don't book because you pitched harder. We cover the session, minute by minute, in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/H82",
+    "title": "60 minutes that book calls",
+    "files": [
+     "media/batch-5/H82/p01.jpg?v=20261209135612",
+     "media/batch-5/H82/p02.jpg?v=20261209135612",
+     "media/batch-5/H82/p03.jpg?v=20261209135612",
+     "media/batch-5/H82/p04.jpg?v=20261209135612",
+     "media/batch-5/H82/p05.jpg?v=20261209135612",
+     "media/batch-5/H82/p06.jpg?v=20261209135612",
+     "media/batch-5/H82/p07.jpg?v=20261209135612",
+     "media/batch-5/H82/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/H82/tantra-b5-H82-2026-12-22-bhaskar.pdf?v=20261209135612",
+     "name": "tantra-b5-H82-2026-12-22-bhaskar.pdf",
+     "ext": "pdf",
+     "bytes": 1090124,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "We walk through the session, minute by minute, in our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H82",
+   "followups": {
+    "network": "linkedin",
+    "title": "A 60-minute session on a clock",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on running a 60-minute session that books calls. We teach the full system in a free live workshop, happy to send you the link. Bhaskar"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on running a 60-minute session that books calls.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H82\n\nIf you'd rather ask me something first, just reply here.\n\nBhaskar"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on running a 60-minute session that books calls.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H82\n\nReply to this email if you have a question first.\n\nBhaskar"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bhaskar here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H82"
+     }
+    ]
+   },
+   "key": "b5-H82",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "feedback",
+     "text": "Blame the method, never the buyer is the line I'd frame. The moment a session makes the room feel stupid for not having the result yet, nobody books, however good the offer is. 🙏",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "It's the one rule that changes the tone of everything else.",
+     "reply_to": 0
+    },
+    {
+     "by": "aquila",
+     "tone": "question",
+     "text": "Who posts the link every 5 minutes while the host is talking?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "The chat moderator. The host never touches the chat during the session, so the link goes out on time without breaking the flow of the teaching.",
+     "reply_to": 2
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "Same computer, same network for the dry run. So true 😅",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Learned that one the hard way.",
+     "reply_to": 4
+    },
+    {
+     "by": "nelbin",
+     "tone": "differs",
+     "text": "I'd make the offer a little earlier for a warm room that already knows you.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Possible, but never before the teaching is done. A warm room still came to learn.",
+     "reply_to": 6
+    },
+    {
+     "by": "bharath",
+     "tone": "feedback",
+     "text": "Worth testing the booking link from the chat on a phone during the dry run. Half the room might be on mobile 📱",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Good one. Adding it to the dry run list.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "question",
+     "text": "Do you reuse the teaching section as content afterwards?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Yes, the 35 minutes of teaching is the best source we have for posts the following weeks.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "feedback",
+     "text": "The dry run on the same network is the one I'd underline. Every session problem I've seen came from a setup nobody tested, never from the slides. Run the whole thing once, including the booking link. 🎙️",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Exactly, the whole session, not just the slides.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "H83",
+   "profile": "bhaskar",
+   "date": "2026-12-23",
+   "short": "One pillar post, a month of posts",
+   "pillar": "Content",
+   "idea": "One pillar idea from one real buyer pain. Post 1 is the long pillar post; the rest are cut from it: the problem, the method, the worked example, the mistake to avoid, the invite. Dated posts point at the next session with the link in the first comment. Up to 12 posts over four weeks, at most one a day.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD07",
+    "creator": "Harry Dry",
+    "what": "Illustrated story carousel: one short line per page, building to a point",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477622555948826624"
+   },
+   "copy_basis": "HD07 pattern: a 'Not X from X blank pages' opener, the one-line promise, 'Here's how it works', five numbered steps with one line each, a closing aphorism, the CTA",
+   "text": "Not 12 posts from 12 blank pages.\n\nOne pillar post, and a month of posts cut from it.\n\nHere's how it works:\n\n1. Start from one real buyer pain\nSomething a buyer said to you, in their words. Not a topic you picked from a list.\n\n2. Write the long pillar post first\nEverything you know about that one pain, in one place.\n\n3. Cut the rest from it\nThe problem. The method. A worked example. The mistake to avoid. The invite.\n\n4. Date every post\nEach one points at the next session, with the link in the first comment.\n\n5. Spread them out\nUp to 12 posts over four weeks, never more than one a day.\n\nOne idea, said well, beats a dozen said once.\n\nWe plan the content step by step in our free live workshop. Link in the first comment.",
+   "sources": [
+    "context/05-funnel-systems.md §3.8 (one pillar idea from one real buyer pain; post 1 is the pillar; the clips; up to 12 posts over four weeks)",
+    "content/corpus/facts.md: EW-37 (up to 12 posts over four weeks; the link in the first comment), EW-46 (at most one post a day)"
+   ],
+   "numbers_for_signoff": [
+    "up to 12 posts over four weeks (EW-37); at most one post a day (EW-46)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: One post. A month of posts. (Not 12 posts from 12 blank pages)",
+    "Why one pillar: A month of blank pages means a month of half ideas. One pillar means every post says the same thing, well.",
+    "One real buyer pain: Something a buyer said to you, in their words. Not a topic from a list.",
+    "The long pillar post first: Everything you know about that one pain, in one place.",
+    "Cut the rest from it · CUT the problem · CUT the method · CUT a worked example · CUT the mistake to avoid · CUT the invite",
+    "Date every post: Each one points at the next session, with the link in the first comment.",
+    "Spread them out: Up to 12 posts over four weeks. Never more than one a day.",
+    "Last page: One idea, said well, beats a dozen said once. Start from the pain. Write it long once. Cut the month from it. We plan the content step by step in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/H83",
+    "title": "One post. A month of posts.",
+    "files": [
+     "media/batch-5/H83/p01.jpg?v=20261209135612",
+     "media/batch-5/H83/p02.jpg?v=20261209135612",
+     "media/batch-5/H83/p03.jpg?v=20261209135612",
+     "media/batch-5/H83/p04.jpg?v=20261209135612",
+     "media/batch-5/H83/p05.jpg?v=20261209135612",
+     "media/batch-5/H83/p06.jpg?v=20261209135612",
+     "media/batch-5/H83/p07.jpg?v=20261209135612",
+     "media/batch-5/H83/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/H83/tantra-b5-H83-2026-12-23-bhaskar.pdf?v=20261209135612",
+     "name": "tantra-b5-H83-2026-12-23-bhaskar.pdf",
+     "ext": "pdf",
+     "bytes": 1158128,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "Planning a month of posts from one pillar idea is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H83",
+   "followups": {
+    "network": "linkedin",
+    "title": "One pillar post, a month of posts",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on turning one pillar post into a month of posts. We teach the full system in a free live workshop, happy to send you the link. Bhaskar"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on turning one pillar post into a month of posts.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H83\n\nIf you'd rather ask me something first, just reply here.\n\nBhaskar"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on turning one pillar post into a month of posts.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H83\n\nReply to this email if you have a question first.\n\nBhaskar"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bhaskar here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H83"
+     }
+    ]
+   },
+   "key": "b5-H83",
+   "team_comments": [
+    {
+     "by": "nelbin",
+     "tone": "positive",
+     "text": "\"In their words\" is doing a lot of work here. ✍️",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "It's where the best hooks come from.",
+     "reply_to": 0
+    },
+    {
+     "by": "adi",
+     "tone": "feedback",
+     "text": "The cut list is the useful part for me. When the pillar is good, the worked example and the mistake to avoid are usually the two posts that get the most replies, because they're the ones people recognise themselves in. 💬",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Same pattern on ours. The mistake post always starts conversations.",
+     "reply_to": 2
+    },
+    {
+     "by": "bharath",
+     "tone": "question",
+     "text": "Do you write all the cuts on day one, or as the month goes?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "The pillar and the cuts on day one, then a light edit before each one goes out, so the dates and the next session are right.",
+     "reply_to": 4
+    },
+    {
+     "by": "aquila",
+     "tone": "differs",
+     "text": "I'd keep at least one post a week that isn't from the pillar, so the feed doesn't feel repetitive.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Fair. The pillar sets the month, not every single post.",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "feedback",
+     "text": "Give each cut its own tagged link. Then you know which angle actually sent people to the page 🔗",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Yes, every post gets its own tag.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "feedback",
+     "text": "The long pillar can also become the article. Same idea, same words, one more place people find it, and the posts point back to something solid. 📝",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Good one. The pillar works as both.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "positive",
+     "text": "A dozen posts from one idea is a much calmer month.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Much calmer 😄",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "H84",
+   "profile": "bhaskar",
+   "date": "2026-12-24",
+   "short": "The challenge funnel's daily loop",
+   "pillar": "Conversion",
+   "idea": "Three days at the same hour, 45 minutes of teaching and 15 of Q&A. After each day: a 3-question survey, an AI-written output from only what the person wrote, attendance pulled 30 minutes after, and a chase that evening for anyone who didn't finish Day 2. The offer on Day 3 only.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD16",
+    "creator": "Harry Dry",
+    "what": "Step-by-step framework deck: numbered steps, one per page, a short title and a line",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7473627794359607298"
+   },
+   "copy_basis": "HD16 / Q70 pattern: a two-sentence belief opener, 'Here's the daily loop ... in 6 steps', six numbered steps with a title and one line, the number that matters, the CTA",
+   "text": "In a challenge, commitment grows every day. But only if every person leaves each day with something built.\n\nHere's the daily loop that makes that happen, in 6 steps:\n\n1. Same hour, three days\n45 minutes of teaching and 15 of Q&A, every day.\n\n2. A 3-question survey after each day\nWhat did you get done? Where are you stuck? What should the next day cover?\n\n3. An output written from their answers\nAI writes each person's next steps using only what they wrote. Nothing invented.\n\n4. Attendance, 30 minutes after\nPull who came, and tag who missed.\n\n5. Chase Day 2 that evening\nAnyone who doesn't finish Day 2 is your early warning.\n\n6. The offer on Day 3 only\nIt lands on people who've already done the work.\n\nThe number that matters: people who attend a day and a half or more.\n\nWe cover the challenge funnel in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-23 (three days at the same hour, 45 minutes plus 15 of Q&A; attending a day and a half or more)",
+    "context/05-funnel-systems.md §2.4 (the 3-question survey, the AI output from only what the person wrote, attendance 30 minutes after, the Day 2 chase, the offer on Day 3 only)"
+   ],
+   "numbers_for_signoff": [
+    "45 minutes teaching plus 15 Q&A, three days; a day and a half or more (WS-23)",
+    "3-question survey; attendance 30 minutes after each day; offer on Day 3 only (context 05 §2.4)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: The daily loop, 3 days running (Every person leaves each day with something built)",
+    "Same hour, three days: Every day, the same time. · TEACH 45 minutes · Q&A 15 minutes",
+    "A 3-question survey · Q1 What did you get done? · Q2 Where are you stuck? · Q3 What should the next day cover?",
+    "An output from their answers: AI writes each person's next steps using only what they wrote. Nothing invented.",
+    "Attendance, 30 minutes after: Pull who came, and tag who missed.",
+    "Chase Day 2 that evening: Anyone who doesn't finish Day 2 is your early warning.",
+    "The offer on Day 3 only: It lands on people who've already done the work.",
+    "Last page: The number that matters People who attend a day and a half or more. We cover the challenge funnel in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/H84",
+    "title": "The daily loop, 3 days running",
+    "files": [
+     "media/batch-5/H84/p01.jpg?v=20261209135612",
+     "media/batch-5/H84/p02.jpg?v=20261209135612",
+     "media/batch-5/H84/p03.jpg?v=20261209135612",
+     "media/batch-5/H84/p04.jpg?v=20261209135612",
+     "media/batch-5/H84/p05.jpg?v=20261209135612",
+     "media/batch-5/H84/p06.jpg?v=20261209135612",
+     "media/batch-5/H84/p07.jpg?v=20261209135612",
+     "media/batch-5/H84/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/H84/tantra-b5-H84-2026-12-24-bhaskar.pdf?v=20261209135612",
+     "name": "tantra-b5-H84-2026-12-24-bhaskar.pdf",
+     "ext": "pdf",
+     "bytes": 1141765,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-31",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
+    "Dated Thu 24 Dec (Christmas Eve): move it if Bhaskar won't post that day."
+   ],
+   "first_comment": "The challenge funnel, day by day, is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H84",
+   "followups": {
+    "network": "linkedin",
+    "title": "The challenge funnel's daily loop",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on running a challenge funnel's daily loop. We teach the full system in a free live workshop, happy to send you the link. Bhaskar"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on running a challenge funnel's daily loop.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H84\n\nIf you'd rather ask me something first, just reply here.\n\nBhaskar"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on running a challenge funnel's daily loop.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H84\n\nReply to this email if you have a question first.\n\nBhaskar"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bhaskar here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=H84"
+     }
+    ]
+   },
+   "key": "b5-H84",
+   "team_comments": [
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "The Day 2 chase is the automation I'd build first. By the evening of Day 2 you can already see who's drifting, and one personal message then does more than three reminders on Day 3. ⏰",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Exactly. Day 2 is where the cohort is won or lost.",
+     "reply_to": 0
+    },
+    {
+     "by": "bharath",
+     "tone": "question",
+     "text": "Does the AI output wait for the survey, or go out on a timer?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "It waits for the survey. No answers, no output, because it's written only from what that person told us.",
+     "reply_to": 2
+    },
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "Something built every day is the whole idea. 🛠️",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "That's what makes Day 3 land.",
+     "reply_to": 4
+    },
+    {
+     "by": "nelbin",
+     "tone": "differs",
+     "text": "I'd be tempted to mention the offer on Day 1, so nobody feels surprised on Day 3.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "We name that an offer comes at the end, just never the offer itself before Day 3.",
+     "reply_to": 6
+    },
+    {
+     "by": "ben",
+     "tone": "feedback",
+     "text": "Give every participant the same personal link for all three days. It keeps attendance clean.",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Yes, one link, three days 👍",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "positive",
+     "text": "An output written only from what they wrote. That's the right rule. 👏",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Nothing invented, ever.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "question",
+     "text": "Do you still send reminders before each day, or is the Day 2 chase enough?",
+     "reply_to": null
+    },
+    {
+     "by": "bhaskar",
+     "tone": "reply",
+     "text": "Both. A reminder an hour before each day, and the chase that evening for anyone who didn't finish Day 2 🔔",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "N85",
+   "profile": "nelbin",
+   "date": "2026-12-23",
    "short": "Six rules for funnel experiments",
    "pillar": "Measure and improve",
    "idea": "Name the element, the deciding number and the read date before the run; split the next run in half; never end a test early; keep the winner, revert the loser, log it.",
@@ -13173,27 +14236,27 @@ window.STUDIO = {
     "6. Keep, Revert, Log (about a third of ideas, Kohavi et al., 2009)",
     "Last page: We run the experiment loop in our free live workshop."
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "carousel",
-    "src": "batch-8/N85",
+    "src": "batch-5/N85",
     "title": "6 Rules For Funnel Experiments",
     "files": [
-     "media/batch-8/N85/p01.jpg?v=20261209003100",
-     "media/batch-8/N85/p02.jpg?v=20261209003100",
-     "media/batch-8/N85/p03.jpg?v=20261209003100",
-     "media/batch-8/N85/p04.jpg?v=20261209003100",
-     "media/batch-8/N85/p05.jpg?v=20261209003100",
-     "media/batch-8/N85/p06.jpg?v=20261209003100",
-     "media/batch-8/N85/p07.jpg?v=20261209003100",
-     "media/batch-8/N85/p08.jpg?v=20261209003100"
+     "media/batch-5/N85/p01.jpg?v=20261209135612",
+     "media/batch-5/N85/p02.jpg?v=20261209135612",
+     "media/batch-5/N85/p03.jpg?v=20261209135612",
+     "media/batch-5/N85/p04.jpg?v=20261209135612",
+     "media/batch-5/N85/p05.jpg?v=20261209135612",
+     "media/batch-5/N85/p06.jpg?v=20261209135612",
+     "media/batch-5/N85/p07.jpg?v=20261209135612",
+     "media/batch-5/N85/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-8/N85/tantra-b8-N85-2026-12-24-nelbin.pdf?v=20261209003100",
-     "name": "tantra-b8-N85-2026-12-24-nelbin.pdf",
+     "href": "media/batch-5/N85/tantra-b5-N85-2026-12-23-nelbin.pdf?v=20261209135612",
+     "name": "tantra-b5-N85-2026-12-23-nelbin.pdf",
      "ext": "pdf",
      "bytes": 3801388,
      "pages": 8,
@@ -13202,7 +14265,7 @@ window.STUDIO = {
     }
    },
    "cta": "event",
-   "cta_date": "2026-12-31",
+   "cta_date": "2026-12-24",
    "flags": [
     "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
     "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
@@ -13240,7 +14303,7 @@ window.STUDIO = {
      }
     ]
    },
-   "key": "b8-N85",
+   "key": "b5-N85",
    "team_comments": [
     {
      "by": "bhaskar",
@@ -13329,64 +14392,251 @@ window.STUDIO = {
    ]
   },
   {
-   "id": "N86",
-   "profile": "nelbin",
-   "date": "2026-12-25",
-   "short": "Six reminder timings",
+   "id": "Q81",
+   "profile": "aquila",
+   "date": "2026-12-23",
+   "short": "3 messages to win back no-shows",
    "pillar": "Nurture and show-up",
-   "idea": "On registration; 7 days before; the day before at 08:00 their time; 1 hour; 15 minutes; at the start. One link each, and a message that would land more than 6 hours late is dropped.",
+   "idea": "A no-show registered, so they are not cold. Three messages: the replay a day after, the one idea they missed two days after, and the day the replay closes. One link each. Then nurture.",
    "format": "Carousel · 8 pages",
    "sample": {
-    "id": "HD08",
-    "creator": "Harry Dry",
-    "what": "Two-mode themed carousel: a blood red and black cover with a huge distressed display title, then white pages with a left text column and a right illustrated tarot card, magenta to orange gradient headers, coloured pill labels and a card-suit footer",
-    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477271770765524992"
+    "id": "AB30",
+    "creator": "Austin Belcak",
+    "what": "Step-by-step framework deck: a promise cover, then numbered tips with a title and a short paragraph",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7478071414449782784"
    },
-   "copy_basis": "HD08 template: a 'comes down to X, not Y' opener with an ellipsis, 'Here are N ... you should use:', a numbered list with one short line each, a closing rule, the CTA",
-   "text": "Show-up comes down to timing as much as topic…\n\nHere are 6 reminder timings you should use:\n\n1. The moment they register\nYou're in, the time, and what they'll leave with.\n\n2. 7 days before\nA small exercise that primes the session.\n\n3. The day before, at 08:00 their time\nWhat to bring and what you'll cover. By email, and on WhatsApp if they opted in.\n\n4. 1 hour before\nStarting in an hour. Join on time.\n\n5. 15 minutes before\nOne line: we start in 15 minutes.\n\n6. At the start\nWe're live, and what's happening right now.\n\nTwo rules sit under all six.\n\nOne link in every message: their own join link.\n\nAnd a message that would land more than 6 hours late is dropped, not sent.\n\nWe walk through every reminder in our free live workshop. Link in the first comment.",
+   "copy_basis": "AB30 / Q67 template: a reframe opener, 'Here are 3 messages to ..., without ...', numbered points each with a title and one short line, a closing line, the CTA",
+   "text": "A no-show isn't a cold lead. They registered.\n\nHere are 3 messages to win them back, without chasing:\n\n1. Why a no-show isn't cold\nThey gave you their email for this topic. Something came up. The interest didn't go anywhere.\n\n2. Message 1: the replay, a day after\nThe recording, when it closes, and the minute worth starting at.\n\n3. Message 2: the idea they missed, two days after\nOne idea from the session, written out. Enough to make the replay worth opening.\n\n4. Message 3: the day the replay closes\nA plain last call, with the real deadline.\n\n5. One link in each\nThe replay. Nothing else to decide.\n\n6. Then nurture\nIf they still don't watch, they move to the weekly letters. No fourth chase.\n\nThree messages. Then let them be.\n\nWe walk through the no-show follow-up in our free live workshop. Link in the first comment.",
    "sources": [
-    "content/corpus/facts.md: WS-08, WS-19",
-    "context/05-funnel-systems.md §2.2 (what each reminder says, its channel)",
-    "BLK-15 (WhatsApp only with consent)"
+    "content/corpus/facts.md: WS-08 (no-show: +1 day replay, +2 days the idea they missed, the day the replay closes; one link each)",
+    "context/05-funnel-systems.md §2.2"
    ],
    "numbers_for_signoff": [
-    "six reminders: on registration, 7 days, the day before at 08:00 their time, 1 hour, 15 minutes, at the start (WS-08, WS-19)",
-    "more than 6 hours late is dropped (WS-08)"
+    "three no-show messages: a day after, two days after, the day the replay closes; one link each (WS-08)"
    ],
    "visual_label": "On the carousel (8 pages, 4:5)",
    "visual_copy": [
-    "Cover: 6 REMINDER TIMINGS that decide who shows up",
-    "I The moment they register",
-    "II 7 days before",
-    "III The day before, 08:00 their time",
-    "IV 1 hour before",
-    "V 15 minutes before",
-    "VI At the start",
-    "Last page: one link each; late means dropped; the free live workshop."
+    "Cover: 3 messages to win back no-shows (Without chasing them)",
+    "A no-show isn't cold: They gave you their email for this topic. Something came up. The interest didn't go anywhere.",
+    "A day after: the replay: The recording, when it closes, and the minute worth starting at.",
+    "Two days after: the idea they missed: One idea from the session, written out. Enough to make the replay worth opening.",
+    "The day it closes: last call: A plain last call, with the real deadline.",
+    "One link in each: The replay. Nothing else to decide.",
+    "Then nurture: If they still don't watch, they move to the weekly letters. No fourth chase.",
+    "Last page: Three messages. Then let them be. They registered once. Treat them like it. We walk through the no-show follow-up in our free live workshop."
    ],
-   "batch": "8",
+   "batch": "5",
    "platform": "linkedin",
    "status": "ready",
    "time": "08:30",
    "media": {
     "type": "carousel",
-    "src": "batch-8/N86",
-    "title": "6 Reminder Timings",
+    "src": "batch-5/Q81",
+    "title": "3 messages to win back no-shows",
     "files": [
-     "media/batch-8/N86/p01.jpg?v=20261209003100",
-     "media/batch-8/N86/p02.jpg?v=20261209003100",
-     "media/batch-8/N86/p03.jpg?v=20261209003100",
-     "media/batch-8/N86/p04.jpg?v=20261209003100",
-     "media/batch-8/N86/p05.jpg?v=20261209003100",
-     "media/batch-8/N86/p06.jpg?v=20261209003100",
-     "media/batch-8/N86/p07.jpg?v=20261209003100",
-     "media/batch-8/N86/p08.jpg?v=20261209003100"
+     "media/batch-5/Q81/p01.jpg?v=20261209135612",
+     "media/batch-5/Q81/p02.jpg?v=20261209135612",
+     "media/batch-5/Q81/p03.jpg?v=20261209135612",
+     "media/batch-5/Q81/p04.jpg?v=20261209135612",
+     "media/batch-5/Q81/p05.jpg?v=20261209135612",
+     "media/batch-5/Q81/p06.jpg?v=20261209135612",
+     "media/batch-5/Q81/p07.jpg?v=20261209135612",
+     "media/batch-5/Q81/p08.jpg?v=20261209135612"
     ],
     "download": {
-     "href": "media/batch-8/N86/tantra-b8-N86-2026-12-25-nelbin.pdf?v=20261209003100",
-     "name": "tantra-b8-N86-2026-12-25-nelbin.pdf",
+     "href": "media/batch-5/Q81/tantra-b5-Q81-2026-12-23-aquila.pdf?v=20261209135612",
+     "name": "tantra-b5-Q81-2026-12-23-aquila.pdf",
      "ext": "pdf",
-     "bytes": 2303045,
+     "bytes": 1374486,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "The no-show follow-up, message by message, is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q81",
+   "followups": {
+    "network": "linkedin",
+    "title": "3 messages to win back no-shows",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on winning back people who registered but never showed up. We teach the full system in a free live workshop, happy to send you the link. Aquila"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on winning back people who registered but never showed up.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q81\n\nIf you'd rather ask me something first, just reply here.\n\nAquila"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on winning back people who registered but never showed up.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q81\n\nReply to this email if you have a question first.\n\nAquila"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Aquila here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q81"
+     }
+    ]
+   },
+   "key": "b5-Q81",
+   "team_comments": [
+    {
+     "by": "bhaskar",
+     "tone": "feedback",
+     "text": "The minute worth starting at is such a small detail with a big effect. Nobody opens a 60-minute replay from the top on a Tuesday, but they'll happily jump to the part that answers their question. ▶️",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "Exactly. Make the replay easy to start, not just easy to find.",
+     "reply_to": 0
+    },
+    {
+     "by": "ben",
+     "tone": "question",
+     "text": "Does the replay page need its own expiry, or just the emails saying it?",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "The page too. If the email says it closes and the page stays open forever, the last call stops meaning anything the next time you send one.",
+     "reply_to": 2
+    },
+    {
+     "by": "nelbin",
+     "tone": "positive",
+     "text": "\"No fourth chase\" is the rule I needed today. 😄",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "It's harder to keep than it sounds.",
+     "reply_to": 4
+    },
+    {
+     "by": "adi",
+     "tone": "differs",
+     "text": "I'd add a short personal note from the host to the first message, not just the replay link.",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "Nice touch, as long as it stays one link.",
+     "reply_to": 6
+    },
+    {
+     "by": "bharath",
+     "tone": "feedback",
+     "text": "None of this works if the no-show tag is wrong, so the attendance pull has to land before message 1 goes 🔧",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "Yes, the tag picks the branch.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "feedback",
+     "text": "The idea they missed, written out, could also live as a short article. People searching for that idea later find it and land on the next session. 🔎",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "Nice. One idea, two jobs.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "positive",
+     "text": "Three messages, then stop. That's how you keep goodwill.",
+     "reply_to": null
+    },
+    {
+     "by": "aquila",
+     "tone": "reply",
+     "text": "And they come back next time 🙂",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "Q82",
+   "profile": "aquila",
+   "date": "2026-12-24",
+   "short": "8 decisions before you build",
+   "pillar": "Funnel strategy",
+   "idea": "Offer, method, value, buyer, list, funnel, date, channels: decided in one strategy doc before a page or email exists.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD20",
+    "creator": "Harry Dry",
+    "what": "Step-by-step framework deck: numbered decisions, a short title and one line each",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7472173620426113024"
+   },
+   "copy_basis": "HD20 / I67 pattern: a 'Most funnels get rebuilt because ...' opener, 'Here are 8 decisions to make before you build anything', eight numbered decisions with one line each, the strategy doc line, the CTA",
+   "text": "Most funnels get rebuilt because a decision was skipped, not because a page was wrong.\n\nHere are 8 decisions to make before you build anything:\n\n1. Offer\nWhat they get, and at what price.\n\n2. Method\nThe named way you get them the result.\n\n3. Value\nWhat the result is worth to them, as a number.\n\n4. Buyer\nThe one person the whole funnel is written for.\n\n5. List\nWhere those people come from, by name.\n\n6. Funnel\nA live session, a challenge or a recorded video, picked by what the buyer already believes.\n\n7. Date\nWhen it runs. Every message is timed from it.\n\n8. Channels\nHow you'll reach the list: email, LinkedIn, calendar invites, WhatsApp.\n\nWrite all eight in one strategy doc. Then build the pages, emails and invites from it.\n\nWe make all eight decisions in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: CO-05 (8 decisions: offer, method, value, buyer, list, funnel, date, channels, in one strategy doc)",
+    "context/05-funnel-systems.md §2.5 (the funnel picked by what the buyer believes)"
+   ],
+   "numbers_for_signoff": [
+    "8 decisions in one strategy doc (CO-05)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: 8 decisions first (Most funnels get rebuilt because a decision was skipped, not because a page was wrong.)",
+    "What you sell · 1 · Offer What they get, and at what price. · 2 · Method The named way you get them the result.",
+    "Value: What the result is worth to them, as a number.",
+    "Buyer: The one person the whole funnel is written for.",
+    "List: Where those people come from, by name.",
+    "Funnel: A live session, a challenge or a recorded video, picked by what the buyer already believes.",
+    "When and where · 7 · Date When it runs. Every message is timed from it. · 8 · Channels Email, LinkedIn, calendar invites, WhatsApp.",
+    "Last page: One strategy doc. Then build. Write all eight down first. The pages, emails and invites all come from it. We make all eight decisions in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/Q82",
+    "title": "8 decisions first",
+    "files": [
+     "media/batch-5/Q82/p01.jpg?v=20261209135612",
+     "media/batch-5/Q82/p02.jpg?v=20261209135612",
+     "media/batch-5/Q82/p03.jpg?v=20261209135612",
+     "media/batch-5/Q82/p04.jpg?v=20261209135612",
+     "media/batch-5/Q82/p05.jpg?v=20261209135612",
+     "media/batch-5/Q82/p06.jpg?v=20261209135612",
+     "media/batch-5/Q82/p07.jpg?v=20261209135612",
+     "media/batch-5/Q82/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/Q82/tantra-b5-Q82-2026-12-24-aquila.pdf?v=20261209135612",
+     "name": "tantra-b5-Q82-2026-12-24-aquila.pdf",
+     "ext": "pdf",
+     "bytes": 1182856,
      "pages": 8,
      "w": 1080,
      "h": 1350
@@ -13397,125 +14647,1072 @@ window.STUDIO = {
    "flags": [
     "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
     "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
-    "Dated Fri 25 Dec (Christmas Day): move it if the team won't post that day."
+    "Dated Thu 24 Dec (Christmas Eve): move it if Aquila won't post that day."
    ],
-   "first_comment": "We go through all six reminders, and the follow-ups after the session, in a free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86",
+   "first_comment": "We make all eight decisions, one by one, in our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q82",
    "followups": {
     "network": "linkedin",
-    "title": "Six reminder timings",
+    "title": "8 decisions before you build",
     "enabled": true,
     "messages": [
      {
       "category": "engaged_invite",
       "wait_days": 0,
       "enabled": true,
-      "body": "Hi {{firstName}}, thanks for engaging with my post on the six reminder timings before a live session. We teach the full system in a free live workshop, happy to send you the link. Nelbin"
+      "body": "Hi {{firstName}}, thanks for engaging with my post on the decisions to make before building a funnel. We teach the full system in a free live workshop, happy to send you the link. Aquila"
      },
      {
       "category": "engaged_message",
       "wait_days": 0,
       "enabled": true,
-      "body": "Hi {{firstName}}, thanks for engaging with my post on the six reminder timings before a live session.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86\n\nIf you'd rather ask me something first, just reply here.\n\nNelbin"
+      "body": "Hi {{firstName}}, thanks for engaging with my post on the decisions to make before building a funnel.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q82\n\nIf you'd rather ask me something first, just reply here.\n\nAquila"
      },
      {
       "category": "email_follow_up",
       "wait_days": 3,
       "enabled": false,
       "subject": "The workshop link from my post",
-      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on the six reminder timings before a live session.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86\n\nReply to this email if you have a question first.\n\nNelbin"
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on the decisions to make before building a funnel.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q82\n\nReply to this email if you have a question first.\n\nAquila"
      },
      {
       "category": "whatsapp_follow_up",
       "wait_days": 2,
       "enabled": false,
-      "body": "Hi {{firstName}}, Nelbin here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=N86"
+      "body": "Hi {{firstName}}, Aquila here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=Q82"
      }
     ]
    },
-   "key": "b8-N86",
+   "key": "b5-Q82",
    "team_comments": [
     {
-     "by": "aquila",
+     "by": "adi",
      "tone": "feedback",
-     "text": "The drop rule matters more than people think. A 15 minute reminder that lands an hour after the start just tells someone they missed it. Better to send nothing at all. ⏱️",
+     "text": "Value as a number is the decision teams skip most, and it's the one the whole page leans on. If you can't say what the result is worth to the buyer, every price you put on the offer feels like a guess. 💡",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "Exactly why it's dropped, not sent late.",
+     "text": "And the buyer can tell when it's a guess.",
      "reply_to": 0
     },
     {
-     "by": "adi",
+     "by": "bhaskar",
      "tone": "positive",
-     "text": "One link per message. Simple, and it works.",
+     "text": "The date deciding every message timing is so underrated. 📆",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "The simplest rule on the list 👍",
+     "text": "Everything counts back from it.",
      "reply_to": 2
     },
     {
-     "by": "bhaskar",
+     "by": "ben",
      "tone": "question",
-     "text": "What goes in the 7 days before one? 🤔",
+     "text": "Do you lock the doc once building starts, or keep editing it?",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "A small exercise that primes the session, so they turn up having already thought about their own numbers before we even start.",
+     "text": "It stays editable, but any change to it means checking every page and message that came from it. That's usually enough to make people think twice.",
      "reply_to": 4
     },
     {
-     "by": "ben",
+     "by": "bharath",
      "tone": "differs",
-     "text": "I'd add one more about 3 days out for people who registered weeks ahead.",
+     "text": "I'd put the list before the buyer. You can only write for people you can actually reach.",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "We keep it at six. More reads as noise, and one person never gets more than 10 messages in total.",
+     "text": "Fair point. They're decided together in practice.",
      "reply_to": 6
     },
     {
-     "by": "bharath",
+     "by": "nelbin",
      "tone": "feedback",
-     "text": "Every timing should run on their clock, not yours. 🌍",
+     "text": "One doc also means one place for new teammates to read before touching anything 👍",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "Yes, that's why the day-before one goes at 08:00 their time.",
+     "text": "Yes, it's the onboarding doc too.",
      "reply_to": 8
     },
     {
      "by": "nayana",
-     "tone": "positive",
-     "text": "Dropping a message that would land late is such a considerate rule. ⏰",
+     "tone": "question",
+     "text": "Where does content and search sit in the channel decision?",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "Late is worse than none.",
+     "text": "It's one of the channels on the list. The doc names which ones you'll run this time 👍",
      "reply_to": 10
     },
     {
      "by": "timmy",
      "tone": "feedback",
-     "text": "The 08:00 their time reminder the day before is the one I'd never cut. In my webinar funnels it's the message people actually act on, because it lands while they're planning their day, not during it.",
+     "text": "The list decision is the one I'd do first from the outreach side. Who you can actually reach by name decides which channels make sense, and that saves a lot of rework later. 📋",
      "reply_to": null
     },
     {
-     "by": "nelbin",
+     "by": "aquila",
      "tone": "reply",
-     "text": "Agree. It's the one that turns a registration into a calendar block.",
+     "text": "Agreed, the list shapes the rest.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "R81",
+   "profile": "bharath",
+   "date": "2026-12-18",
+   "short": "Know who actually attended",
+   "pillar": "Measure and improve",
+   "idea": "Every registrant gets a personal join link. WebinarGeek reports attendance by webhook 1 to 2 hours after the session; Zoom has no attendance webhook, so the participant pull runs within 3 hours of the end, always before the first no-show email at +24 hours. The tags then pick each message.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD35",
+    "creator": "Harry Dry",
+    "what": "Step-by-step framework deck: one step per page, a short title and one line under it",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7465660720576094208"
+   },
+   "copy_basis": "HD35 pattern: a two-line problem opener, 'Here's how ... in 5 steps', numbered steps each with a title and one line, a consequence line, the CTA",
+   "text": "If everyone joins through the same link, nobody can tell you who attended.\n\nAnd every message after the session depends on that one answer.\n\nHere's how to get attendance right, in 5 steps:\n\n1. A personal join link for every registrant\nNever the generic session link. The link is how the system knows it was them.\n\n2. Know how your platform reports\nWebinarGeek sends attendance by webhook 1 to 2 hours after the session. Zoom has no attendance webhook.\n\n3. On Zoom, pull the participants yourself\nRun the pull within 3 hours of the end.\n\n4. Tag before anything sends\nAttended or no-show goes on every contact before the first no-show email at +24 hours.\n\n5. Then let the tags pick the message\nAttendees get the next step. No-shows get the replay. Nobody gets the wrong one.\n\nGet the tags wrong and you thank people who never came.\n\nWe set up the attendance tags step by step in our free live workshop. Link in the first comment.",
+   "sources": [
+    "context/05-funnel-systems.md §2.2 (personal join links; WebinarGeek webhook 1 to 2 hours after; Zoom pull within 3 hours; first no-show email at +24 hours; K:funnels/webinar.md:42-49)",
+    "content/corpus/facts.md: WS-08, PR-14"
+   ],
+   "numbers_for_signoff": [
+    "WebinarGeek webhook 1 to 2 hours after the session; Zoom participant pull within 3 hours of the end; first no-show email at +24 hours (context 05 §2.2)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: Who actually attended? (5 steps to attendance tags you can trust)",
+    "Why one answer matters: Every message after the session reads one tag: attended or no-show. Get it wrong and each one goes to the wrong person.",
+    "A personal join link each: Never the generic session link. The link is how the system knows it was them. · LINK one per registrant",
+    "Know how your platform reports: Some platforms send attendance for you. Zoom doesn't. · WEBINARGEEK webhook, 1 to 2 hours after · ZOOM no attendance webhook",
+    "On Zoom, pull it yourself: Run the participant pull within 3 hours of the end. · DEADLINE end + 3 hours",
+    "Tag before anything sends: Attended or no-show goes on every contact before the first no-show email. · FIRST NO-SHOW EMAIL +24 hours",
+    "Let the tags pick the message: Attendees get the next step. No-shows get the replay. Nobody gets the wrong one.",
+    "Last page: Wrong tags thank people who never came. One link per person, one pull before the first email, and every message after reads the tag. We set up the attendance tags step by step in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/R81",
+    "title": "Who actually attended?",
+    "files": [
+     "media/batch-5/R81/p01.jpg?v=20261209135612",
+     "media/batch-5/R81/p02.jpg?v=20261209135612",
+     "media/batch-5/R81/p03.jpg?v=20261209135612",
+     "media/batch-5/R81/p04.jpg?v=20261209135612",
+     "media/batch-5/R81/p05.jpg?v=20261209135612",
+     "media/batch-5/R81/p06.jpg?v=20261209135612",
+     "media/batch-5/R81/p07.jpg?v=20261209135612",
+     "media/batch-5/R81/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/R81/tantra-b5-R81-2026-12-18-bharath.pdf?v=20261209135612",
+     "name": "tantra-b5-R81-2026-12-18-bharath.pdf",
+     "ext": "pdf",
+     "bytes": 1442379,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "The attendance tags, and every message they trigger after the session, are part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R81",
+   "followups": {
+    "network": "linkedin",
+    "title": "Know who actually attended",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on knowing who actually attended a live session. We teach the full system in a free live workshop, happy to send you the link. Bharath"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on knowing who actually attended a live session.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R81\n\nIf you'd rather ask me something first, just reply here.\n\nBharath"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on knowing who actually attended a live session.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R81\n\nReply to this email if you have a question first.\n\nBharath"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bharath here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R81"
+     }
+    ]
+   },
+   "key": "b5-R81",
+   "team_comments": [
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "The order in step 4 is the one that bites. If the no-show email runs before the attendance pull lands, the people who were actually in the room get a 'sorry we missed you' message. I've seen that happen once and never want to see it again 😬",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Exactly why the pull has a deadline and not just a reminder.",
+     "reply_to": 0
+    },
+    {
+     "by": "ben",
+     "tone": "question",
+     "text": "Do you send the personal link in every reminder, or only the confirmation?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Every reminder carries the same personal link. If someone digs out an old email an hour before, it still has to be theirs, or the attendance record breaks.",
+     "reply_to": 2
+    },
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "Personal links are the quiet fix most teams skip. 👌",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "And it costs nothing to set up.",
+     "reply_to": 4
+    },
+    {
+     "by": "nelbin",
+     "tone": "differs",
+     "text": "I'd still keep a manual check of the first run's tags. Automation is great until a webhook silently fails on a Friday evening.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Fair. First run, check it by hand.",
+     "reply_to": 6
+    },
+    {
+     "by": "bhaskar",
+     "tone": "feedback",
+     "text": "From the marketing side, this is also what makes the session numbers honest. Show-up rate means nothing if half the attendees were tagged as no-shows. 📊",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Yes, every rate downstream reads from these tags.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "positive",
+     "text": "Personal join links also make the replay stats honest. 👍",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "One link, one person, every time.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "feedback",
+     "text": "From the webinar side, the +24 hour no-show email is the one that goes wrong most often when the pull is late. Attendees get the replay pitch, feel ignored, and you lose the warmest people in the room.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Exactly why the pull runs within 3 hours.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "R82",
+   "profile": "bharath",
+   "date": "2026-12-21",
+   "short": "Dated page or evergreen page",
+   "pillar": "Traffic",
+   "idea": "A dated event expires, so every link to it stops working after the session. An evergreen page (a recorded video that plays first, no form in front of it) keeps working for months. Content read for months should point at the page that lasts.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD39",
+    "creator": "Harry Dry",
+    "what": "Comparison slide deck: the same template stamped on every page, colour as the verdict",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463822549735460864"
+   },
+   "copy_basis": "HD39 pattern: a 'the simple truth about' opener, the question, a two-way split with one short line each, a matching rule, a check, a closing line, the CTA",
+   "text": "A link to a dated event stops working the day after the session.\n\nYour posts and articles keep getting read for months.\n\nSo where should they send people?\n\nHere's the simple split:\n\n1. A dated event page\nOne session, one date. Right for invites, reminders and posts in the weeks before it. After the session, every link to it is dead.\n\n2. An evergreen page\nA recorded video that plays first, with no form in front of it. It keeps working for months.\n\n3. Match the link to the content's life\nA post about this week's session points at the event page. An article people will find for months points at the page that lasts.\n\n4. Check your old links\nOpen your most-read pages and click every call to action. Any link to a past session is sending readers to a dead end.\n\nOne question decides it: will someone still read this after the session?\n\nContent that lives for months needs a page that lives as long.\n\nWe cover which page each piece of content should point at in our free live workshop. Link in the first comment.",
+   "sources": [
+    "context/05-funnel-systems.md §2.3 (reverse squeeze: the video plays first, no opt-in wall; traffic points at Part 1)",
+    "context/05-funnel-systems.md §3.8 (webinar posts are dated and point at registration; reverse squeeze posts point at Part 1)"
+   ],
+   "numbers_for_signoff": [
+    "no numbers"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: Dated page or evergreen page? (Where content that lives for months should send people)",
+    "Two pages, two lifespans: Posts and articles keep getting read for months. A link to a dated session doesn't last that long.",
+    "A dated event page: One session, one date. Right for invites and posts in the weeks before it. · WORKS until the session · AFTER every link is dead",
+    "An evergreen page: A recorded video that plays first, with no form in front of it. · WORKS for months",
+    "Match the link to the content: A post about this week's session: the event page. An article found for months: the page that lasts.",
+    "Check your old links: Click every call to action on your most-read pages. A link to a past session is a dead end.",
+    "One question before you publish: Will someone still read this after the session? If yes, it points at the page that lasts.",
+    "Last page: Content that lives for months needs a page that lives as long. Dated content to the dated page. Everything else to the page that lasts. We cover which page each piece should point at in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/R82",
+    "title": "Dated page or evergreen page?",
+    "files": [
+     "media/batch-5/R82/p01.jpg?v=20261209135612",
+     "media/batch-5/R82/p02.jpg?v=20261209135612",
+     "media/batch-5/R82/p03.jpg?v=20261209135612",
+     "media/batch-5/R82/p04.jpg?v=20261209135612",
+     "media/batch-5/R82/p05.jpg?v=20261209135612",
+     "media/batch-5/R82/p06.jpg?v=20261209135612",
+     "media/batch-5/R82/p07.jpg?v=20261209135612",
+     "media/batch-5/R82/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/R82/tantra-b5-R82-2026-12-21-bharath.pdf?v=20261209135612",
+     "name": "tantra-b5-R82-2026-12-21-bharath.pdf",
+     "ext": "pdf",
+     "bytes": 1421362,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "Which page each post, article and invite should point at is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R82",
+   "followups": {
+    "network": "linkedin",
+    "title": "Dated page or evergreen page",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on where long-lived content should send people. We teach the full system in a free live workshop, happy to send you the link. Bharath"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on where long-lived content should send people.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R82\n\nIf you'd rather ask me something first, just reply here.\n\nBharath"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on where long-lived content should send people.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R82\n\nReply to this email if you have a question first.\n\nBharath"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bharath here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R82"
+     }
+    ]
+   },
+   "key": "b5-R82",
+   "team_comments": [
+    {
+     "by": "ben",
+     "tone": "feedback",
+     "text": "Step 4 is a five-minute job with a big payoff. I'd add one thing: when a session ends, redirect its old page to the evergreen one instead of letting it die. Then even the links you forgot about still land somewhere useful 🔁",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Good one. A redirect beats a dead page every time.",
+     "reply_to": 0
+    },
+    {
+     "by": "bhaskar",
+     "tone": "question",
+     "text": "Does an evergreen page still need a date anywhere on it?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "No date on the page itself. It's built to work whenever someone finds it, so the only thing that changes is the next step it offers.",
+     "reply_to": 2
+    },
+    {
+     "by": "nelbin",
+     "tone": "positive",
+     "text": "Dead links from old posts are such a quiet leak. 👀",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Quiet and easy to fix.",
+     "reply_to": 4
+    },
+    {
+     "by": "aquila",
+     "tone": "differs",
+     "text": "I'd keep the dated page for nurture emails, even old ones, because the next session usually replaces it.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Makes sense for emails you control. Posts and articles you can't edit later are where the evergreen page earns its keep.",
+     "reply_to": 6
+    },
+    {
+     "by": "adi",
+     "tone": "feedback",
+     "text": "This is also why every session needs its own tagged link. You can see which old post is still sending people, and to where.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Yes, the tags tell you which links still matter 👍",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "feedback",
+     "text": "This matters a lot for search. An article keeps ranking long after the session, so a dead event link on a page that still gets found every week is a slow leak nobody notices until someone checks the clicks. 🔎",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "That's the check in step 4, made a habit.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "question",
+     "text": "Do the cold email links point at the dated page or the evergreen one?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "The dated page while the session is coming up, because the invite is about that date.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "R83",
+   "profile": "bharath",
+   "date": "2026-12-22",
+   "short": "Every number from a count",
+   "pillar": "Measure and improve",
+   "idea": "Where each number comes from: reached per channel from campaign analytics, page visits from the dashboard or GA4, registrants by source and variant, attendance from tags, calls from bookings, buyers and revenue from the payment webhook. Test contacts stay out; a blank is 'unknown, will measure'.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD31",
+    "creator": "Harry Dry",
+    "what": "Product-walkthrough carousel: one object per page, the label on the left and the thing itself on the right",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467472396409626624"
+   },
+   "copy_basis": "HD31 / R67 pattern: a 'Bye, bye ...' opener with an ellipsis, a rule line, 'Here's where each one comes from', six numbered sources with one line each, two closing rules, the CTA",
+   "text": "Bye, bye funnel reports built by hand…\n\nEvery number on your dashboard should come from a count, never a guess.\n\nHere's where each one comes from:\n\n1. People reached\nPer channel, from your campaign analytics.\n\n2. Page visits\nFrom the funnel dashboard or GA4, by source.\n\n3. Registrants\nFrom the funnel itself, split by source and by variant.\n\n4. Attended and no-show\nFrom the tags on each contact, never from memory.\n\n5. Calls booked\nFrom the bookings your calendar tool records.\n\n6. Buyers and revenue\nFrom the payment webhook, never from a spreadsheet someone updates.\n\nTwo rules sit under all six.\n\nTest contacts stay out of every count.\n\nAnd a number you couldn't read is \"unknown, will measure\". Never zero.\n\nWe set up the dashboard step by step in our free live workshop. Link in the first comment.",
+   "sources": [
+    "context/05-funnel-systems.md §6.2 (where each number comes from, fetch never estimate; test contacts excluded; a blank is 'unknown, will measure')",
+    "context/05-funnel-systems.md §14 (the dashboard)"
+   ],
+   "numbers_for_signoff": [
+    "no numbers (GA4 is a product name)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: Every number from a count. (Never a guess. Here's where each one comes from.)",
+    "People reached: Per channel. · SOURCE campaign analytics",
+    "Page visits: By source. · SOURCE funnel dashboard or GA4",
+    "Registrants: From the funnel itself. · SPLIT BY source and variant",
+    "Attended and no-show: Never from memory. · SOURCE tags on each contact",
+    "Calls booked: As they happen. · SOURCE your calendar tool's bookings",
+    "Buyers and revenue: Never a spreadsheet someone updates. · SOURCE the payment webhook",
+    "Last page: A blank is not a zero. Test contacts stay out of every count. A number you couldn't read says unknown, will measure. We set up the dashboard step by step in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/R83",
+    "title": "Every number from a count.",
+    "files": [
+     "media/batch-5/R83/p01.jpg?v=20261209135612",
+     "media/batch-5/R83/p02.jpg?v=20261209135612",
+     "media/batch-5/R83/p03.jpg?v=20261209135612",
+     "media/batch-5/R83/p04.jpg?v=20261209135612",
+     "media/batch-5/R83/p05.jpg?v=20261209135612",
+     "media/batch-5/R83/p06.jpg?v=20261209135612",
+     "media/batch-5/R83/p07.jpg?v=20261209135612",
+     "media/batch-5/R83/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/R83/tantra-b5-R83-2026-12-22-bharath.pdf?v=20261209135612",
+     "name": "tantra-b5-R83-2026-12-22-bharath.pdf",
+     "ext": "pdf",
+     "bytes": 1111689,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL."
+   ],
+   "first_comment": "Setting up a dashboard where every number is a count is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R83",
+   "followups": {
+    "network": "linkedin",
+    "title": "Every number from a count",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on where every number on a funnel dashboard comes from. We teach the full system in a free live workshop, happy to send you the link. Bharath"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on where every number on a funnel dashboard comes from.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R83\n\nIf you'd rather ask me something first, just reply here.\n\nBharath"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on where every number on a funnel dashboard comes from.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R83\n\nReply to this email if you have a question first.\n\nBharath"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bharath here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R83"
+     }
+    ]
+   },
+   "key": "b5-R83",
+   "team_comments": [
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "\"Unknown, will measure\" is the rule I push hardest in reviews. A zero in the wrong cell changes every rate after it, and someone ends up fixing a stage that was never broken. 📉",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "That's the reason it's a rule, not a preference.",
+     "reply_to": 0
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "Revenue from the webhook, not a sheet. Yes. 🙌",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "One source, no copy and paste.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "question",
+     "text": "How do you keep test contacts out when the automations need them to run?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "They carry a test tag from the start, and every count filters that tag out. They run through every automation, they just never show up in a number.",
+     "reply_to": 4
+    },
+    {
+     "by": "adi",
+     "tone": "differs",
+     "text": "For a very early team I'd accept a hand count for calls booked until the booking tool is wired in.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Fine for a week or two. Just label it as a hand count.",
+     "reply_to": 6
+    },
+    {
+     "by": "bhaskar",
+     "tone": "feedback",
+     "text": "Registrants by variant is the row marketing forgets. Without it you can't tell which headline did the work 🎯",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Exactly, it's what turns a test into an answer.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "feedback",
+     "text": "GA4 by source is the row I'd check first. If the tagged links aren't consistent, organic and social get mixed together and the content looks worse or better than it really is.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Same source names everywhere, or the split lies 📊",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "positive",
+     "text": "Calls from bookings, not from the rep's memory. Yes. 🙌",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "One count, no debate.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "R84",
+   "profile": "bharath",
+   "date": "2026-12-23",
+   "short": "Three numbers, one move",
+   "pillar": "Measure and improve",
+   "idea": "Three numbers per channel, once a week (daily on the first run), then one move each: bounces over 5% pause today; click-through under 1% rewrite the offer; scale at 3% click-through, 1.5% conversion and 2% bounces or less; anything in between, change one thing. A blank is not zero.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD13",
+    "creator": "Harry Dry",
+    "what": "Step-by-step framework deck: marker-on-paper notes, one rule per page",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475061926721548288"
+   },
+   "copy_basis": "HD13 / N67 pattern: a one-line promise, 'Not a meeting. Not a new dashboard.', 'Here's the check', six numbered rules with a title and one line, a caveat line, the CTA",
+   "text": "Once a week, every channel gets three numbers and one move.\n\nNot a meeting. Not a new dashboard. One move.\n\nHere's the check:\n\n1. Read three numbers per channel\nBounces, click-through and conversion. Once a week, daily on the first run.\n\n2. Bounces over 5%: pause it today\nA bouncing inbox burns the domain you warmed for two weeks.\n\n3. Click-through under 1%: rewrite the offer\nDelivery is fine. The message is wrong.\n\n4. Scale only past all three lines\n3% click-through, 1.5% conversion, 2% bounces or less. Add inboxes or budget, not new ideas.\n\n5. Anything in between: change one thing\nThen read it again next week.\n\n6. A blank is not a zero\nCalendar invites report no bounces. Write \"unknown\", never a zero.\n\nThese are starting points, not industry benchmarks. Swap in your own baseline after a few weeks.\n\nWe run the channel check in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: WS-10",
+    "context/05-funnel-systems.md §10 (the weekly channel check; starting points, not industry benchmarks)"
+   ],
+   "numbers_for_signoff": [
+    "bounces over 5% pause today; click-through under 1% rewrite; scale at 3% click-through, 1.5% conversion, 2% bounces or less; a domain warmed for two weeks (WS-10)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: Three numbers. One move. (Per channel, once a week)",
+    "Read three numbers: Once a week, daily on the first run. · READ bounces · READ click-through · READ conversion",
+    "Bounces over 5%: A bouncing inbox burns the domain you warmed for two weeks. · MOVE pause it today",
+    "Click-through under 1%: Delivery is fine. The message is wrong. · MOVE rewrite the offer",
+    "Past all three lines: 3% click-through, 1.5% conversion, 2% bounces or less. · MOVE add inboxes or budget",
+    "Anything in between: Then read it again next week. · MOVE change one thing",
+    "A blank is not a zero: Calendar invites report no bounces. Write unknown, never a zero.",
+    "Last page: Starting points, not benchmarks. Swap in your own baseline after a few weeks. We run the channel check in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/R84",
+    "title": "Three numbers. One move.",
+    "files": [
+     "media/batch-5/R84/p01.jpg?v=20261209135612",
+     "media/batch-5/R84/p02.jpg?v=20261209135612",
+     "media/batch-5/R84/p03.jpg?v=20261209135612",
+     "media/batch-5/R84/p04.jpg?v=20261209135612",
+     "media/batch-5/R84/p05.jpg?v=20261209135612",
+     "media/batch-5/R84/p06.jpg?v=20261209135612",
+     "media/batch-5/R84/p07.jpg?v=20261209135612",
+     "media/batch-5/R84/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/R84/tantra-b5-R84-2026-12-23-bharath.pdf?v=20261209135612",
+     "name": "tantra-b5-R84-2026-12-23-bharath.pdf",
+     "ext": "pdf",
+     "bytes": 1199086,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-24",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
+    "Dated Wed 23 Dec, the day before Christmas Eve."
+   ],
+   "first_comment": "We run the weekly channel check, channel by channel, in our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R84",
+   "followups": {
+    "network": "linkedin",
+    "title": "Three numbers, one move",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on the weekly channel check. We teach the full system in a free live workshop, happy to send you the link. Bharath"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on the weekly channel check.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R84\n\nIf you'd rather ask me something first, just reply here.\n\nBharath"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on the weekly channel check.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R84\n\nReply to this email if you have a question first.\n\nBharath"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bharath here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R84"
+     }
+    ]
+   },
+   "key": "b5-R84",
+   "team_comments": [
+    {
+     "by": "adi",
+     "tone": "positive",
+     "text": "One move per channel keeps the weekly review short. ⏱️",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "And nobody argues for an hour.",
+     "reply_to": 0
+    },
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "The scale rule is the one I'd underline. Most teams scale the channel they like, not the one past all three lines, and then wonder why more budget made the numbers worse.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Yes, the lines decide, not the favourite.",
+     "reply_to": 2
+    },
+    {
+     "by": "aquila",
+     "tone": "question",
+     "text": "Do you read the numbers per campaign or per channel when one channel runs several campaigns?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Per campaign first, because the pause happens there. Then the channel row is just the sum, so a weak campaign can't hide inside a healthy average 🔍",
+     "reply_to": 4
+    },
+    {
+     "by": "ben",
+     "tone": "differs",
+     "text": "I'd add opens back for email, even if they're noisy.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "We leave them out on purpose. Opens aren't reliable enough to pause or scale anything on.",
+     "reply_to": 6
+    },
+    {
+     "by": "bhaskar",
+     "tone": "feedback",
+     "text": "Rewriting the offer when click-through is low and delivery is fine saves a lot of wasted inbox swaps 👍",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Right, fix the message before the plumbing.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "question",
+     "text": "Would you run the same check on organic content, with clicks instead of bounces?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "The idea carries over: a few numbers, one move each. The lines are different for content.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "feedback",
+     "text": "The bounce line is the one I'd never skip. Over 5% for a week and the domain you spent two weeks warming is in trouble, and the fix takes far longer than the pause would have. 📬",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Pause first, ask questions after.",
+     "reply_to": 12
+    }
+   ]
+  },
+  {
+   "id": "R85",
+   "profile": "bharath",
+   "date": "2026-12-24",
+   "short": "Nobody leaves the funnel",
+   "pillar": "Nurture and show-up",
+   "idea": "Nobody leaves the funnel: everyone who did not buy enters one nurture tag, gets a welcome series, then one letter a week on the same send day for a year, about four useful sends for every one that asks, a WhatsApp twin only for people who opted in; a reply goes back to the pipeline and buyers come off.",
+   "format": "Carousel · 8 pages",
+   "sample": {
+    "id": "HD15",
+    "creator": "Harry Dry",
+    "what": "Checklist deck: one rule per page with a tick, a short line under it",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7473968208572624896"
+   },
+   "copy_basis": "HD15 pattern: a reframe opener in two lines, 'Here's how ours ...', six numbered rules with a title and one line, a payoff line, the CTA",
+   "text": "Not everyone who registers buys this time.\n\nThat's not a lost lead. That's next quarter's pipeline, as long as nobody leaves the funnel.\n\nHere's how ours keeps everyone warm:\n\n1. One tag for everyone who didn't buy\nEvery non-buyer enters the same nurture list.\n\n2. A welcome series first\nShort emails that each teach one step of the method, with one link at the end.\n\n3. Then one letter a week, for a year\nSame send day, same time, never moved.\n\n4. Teach more than you ask\nAbout four useful sends for every one that asks.\n\n5. WhatsApp only with a yes\nA short twin of the email, an hour later, only for people who opted in.\n\n6. Replies and buyers come off\nA reply goes straight back to the pipeline. A buyer leaves the list.\n\nThe next session invite then lands on people who've heard from you every week.\n\nWe walk through the year-long nurture in our free live workshop. Link in the first comment.",
+   "sources": [
+    "content/corpus/facts.md: EW-47",
+    "context/05-funnel-systems.md §12 (the 52-week engine: one tag, welcome series, one letter a week on the same send day, about four useful sends for every one that asks, WhatsApp twin an hour later with consent, a reply back to the pipeline, buyers removed)"
+   ],
+   "numbers_for_signoff": [
+    "about four useful sends for every one that asks; one letter a week for a year; WhatsApp twin an hour later, opt-in only (EW-47, context 05 §12)"
+   ],
+   "visual_label": "On the carousel (8 pages, 4:5)",
+   "visual_copy": [
+    "Cover: Nobody leaves the funnel. (A letter a week, for a year, for everyone who didn't buy)",
+    "One tag for every non-buyer: Everyone who didn't buy enters the same nurture list.",
+    "A welcome series first: Short emails that each teach one step of the method. · LINKS one, at the end",
+    "Then one letter a week: For a year. · SEND DAY the same, never moved · TIME the same",
+    "Teach more than you ask: About four useful sends for every one that asks.",
+    "WhatsApp only with a yes: A short twin of the email, an hour later, only for people who opted in.",
+    "Replies and buyers come off: Nobody gets a letter they no longer need. · A REPLY back to the pipeline · A BUYER leaves the list",
+    "Last page: The next invite lands warm. It reaches people who've heard from you every week. We walk through the year-long nurture in our free live workshop."
+   ],
+   "batch": "5",
+   "platform": "linkedin",
+   "status": "ready",
+   "time": "08:30",
+   "media": {
+    "type": "carousel",
+    "src": "batch-5/R85",
+    "title": "Nobody leaves the funnel.",
+    "files": [
+     "media/batch-5/R85/p01.jpg?v=20261209135612",
+     "media/batch-5/R85/p02.jpg?v=20261209135612",
+     "media/batch-5/R85/p03.jpg?v=20261209135612",
+     "media/batch-5/R85/p04.jpg?v=20261209135612",
+     "media/batch-5/R85/p05.jpg?v=20261209135612",
+     "media/batch-5/R85/p06.jpg?v=20261209135612",
+     "media/batch-5/R85/p07.jpg?v=20261209135612",
+     "media/batch-5/R85/p08.jpg?v=20261209135612"
+    ],
+    "download": {
+     "href": "media/batch-5/R85/tantra-b5-R85-2026-12-24-bharath.pdf?v=20261209135612",
+     "name": "tantra-b5-R85-2026-12-24-bharath.pdf",
+     "ext": "pdf",
+     "bytes": 1221499,
+     "pages": 8,
+     "w": 1080,
+     "h": 1350
+    }
+   },
+   "cta": "event",
+   "cta_date": "2026-12-31",
+   "flags": [
+    "The workshop is named without a date or \"webinar\"; the registration link sits in the first comment.",
+    "Links: Nelbin said the links have changed (2026-12-08); the registration link comes from posts.json batch 8 cta.url and b8_common.WORKSHOP_URL.",
+    "Dated Thu 24 Dec (Christmas Eve): move it if Bharath won't post that day."
+   ],
+   "first_comment": "The year-long nurture, from the welcome series to the weekly letter, is part of our free 60-minute live workshop. Register here:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R85",
+   "followups": {
+    "network": "linkedin",
+    "title": "Nobody leaves the funnel",
+    "enabled": true,
+    "messages": [
+     {
+      "category": "engaged_invite",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on keeping everyone who didn't buy warm for a year. We teach the full system in a free live workshop, happy to send you the link. Bharath"
+     },
+     {
+      "category": "engaged_message",
+      "wait_days": 0,
+      "enabled": true,
+      "body": "Hi {{firstName}}, thanks for engaging with my post on keeping everyone who didn't buy warm for a year.\n\nWe walk through the whole system it comes from in a free 60-minute live workshop. Here's the link:\nhttps://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R85\n\nIf you'd rather ask me something first, just reply here.\n\nBharath"
+     },
+     {
+      "category": "email_follow_up",
+      "wait_days": 3,
+      "enabled": false,
+      "subject": "The workshop link from my post",
+      "body": "Hi {{firstName}},\n\nThanks for engaging with my LinkedIn post on keeping everyone who didn't buy warm for a year.\n\nHere's the free live workshop where we teach it: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R85\n\nReply to this email if you have a question first.\n\nBharath"
+     },
+     {
+      "category": "whatsapp_follow_up",
+      "wait_days": 2,
+      "enabled": false,
+      "body": "Hi {{firstName}}, Bharath here. Thanks for engaging with my post. Here's the free workshop link: https://jointantra.com/?utm_source=linkedin&utm_medium=social&utm_campaign=enterprise-webinar&utm_content=R85"
+     }
+    ]
+   },
+   "key": "b5-R85",
+   "team_comments": [
+    {
+     "by": "aquila",
+     "tone": "feedback",
+     "text": "\"Same send day, never moved\" sounds rigid, but it's what makes the letter feel like a habit instead of a campaign. The weeks we moved it were the weeks replies dropped. 📅",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Consistency is most of the trick.",
+     "reply_to": 0
+    },
+    {
+     "by": "bhaskar",
+     "tone": "question",
+     "text": "What goes in the letters once the welcome series ends?",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "A rotation: the problem restated, the method one step at a time, a customer story, a common mistake, a tool, and an invitation back in. One theme a month.",
+     "reply_to": 2
+    },
+    {
+     "by": "ben",
+     "tone": "positive",
+     "text": "Buyers coming off the list is the part people forget. ✅",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Nobody wants a pitch after paying.",
+     "reply_to": 4
+    },
+    {
+     "by": "adi",
+     "tone": "differs",
+     "text": "I'd shorten it to 12 weeks for buyers with a short buying cycle.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Agreed. The year is the default, and a short cycle collapses it to 12 weeks.",
+     "reply_to": 6
+    },
+    {
+     "by": "nelbin",
+     "tone": "feedback",
+     "text": "Four useful sends for every one that asks is a good test to run on your last month of emails. Most teams who check honestly find it's the other way round 😅",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "That check is uncomfortable and useful.",
+     "reply_to": 8
+    },
+    {
+     "by": "nayana",
+     "tone": "feedback",
+     "text": "A weekly letter on the same day is also a good place to reuse your best article each month. It keeps the teaching consistent and gives older content a second life with people who already know you. ✉️",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "Good one. The tool and template weeks fit that well.",
+     "reply_to": 10
+    },
+    {
+     "by": "timmy",
+     "tone": "positive",
+     "text": "A reply going straight back to the pipeline is the bit people miss.",
+     "reply_to": null
+    },
+    {
+     "by": "bharath",
+     "tone": "reply",
+     "text": "It's the warmest signal there is 🔥",
      "reply_to": 12
     }
    ]
